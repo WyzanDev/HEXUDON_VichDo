@@ -1,0 +1,254 @@
+#!/usr/bin/env python3
+"""Entry point of the HEXUDON m2 + v2 package: connects client/online_pvp_client.py to the C++ solver m2_solve.
+
+Client side: one JSON payload on stdin {game_id, responses: {config, day}, x_history}; every JSON line on stdout with
+"types" (role selection) or "actions" (a day) is a candidate, the client submits the newest one.
+Solver side: m2_solve select|day reads files and rewrites --output whenever its plan improves; this script forwards
+each new version.
+
+Environment (all optional):
+  M2_MODE     fast (default): m2 defaults, resubmits only for a real gain and freezes at today's bound (early last
+              submission, TC4). Chosen 03/12 on 27 paired matches: no TC1 or TC2 loss, TC4 about 8x lower.
+              v2: subPolicy=0,ubFreeze=0, the plan keeps improving until the budget ends
+  M2_THREADS  search threads (default: all logical CPUs)
+  M2_PARAMS   extra solver parameters appended to the mode's own (and after the ALNS default, so
+              M2_PARAMS=rrMv=0 turns the ALNS move off)
+  M2_PLAYERS  team count, used only when the served config has no "players"
+  M2_DAY_RESERVE  seconds kept free below daySeconds (default 3)
+"""
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+
+T0 = time.monotonic()
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'runtime'))
+from hexudon.models import Agent, Board  # noqa: E402
+from hexudon.simulator import simulate_day  # noqa: E402
+
+BINARY = ROOT / 'bin' / 'm2_solve'
+MODES = {'v2': 'subPolicy=0,ubFreeze=0', 'fast': ''}
+
+
+def log(text):
+    print(f'[m2] {text}', file=sys.stderr, flush=True)
+
+
+def data_of(response):
+    return response.get('data', response) if isinstance(response, dict) else {}
+
+
+def roads_of(day_data):
+    return {int(t['pos']): int(t['status']) for t in day_data.get('traffics', [])}
+
+
+def selecting_phase(payload, day_data):
+    in_play = bool(day_data.get('agents')) and int(day_data.get('day', -1)) >= 0
+    return (payload.get('phase') or ('day' if in_play else 'select')) == 'select'
+
+
+def requested_time(argv):
+    if '--time' in argv:
+        try:
+            return float(argv[argv.index('--time') + 1])
+        except (IndexError, ValueError):
+            pass
+    return 999.0
+
+
+def history_of(board, payload, day, state):
+    """Brands, daily-type sum and servings of the days already played, rebuilt from our own submitted plans.
+
+    Kept in the state directory as well, so a restarted client (empty x_history) does not forget earlier days: every
+    plan handed to the client is saved (sent-<day>.json) and stands in for a day that nothing else knows.
+    """
+    path = state / 'history.json'
+    try:
+        kept = json.loads(path.read_text())
+    except (OSError, ValueError):
+        kept = {}
+    saved = []
+    for number in range(day):
+        if str(number) not in kept:
+            try:
+                saved.append(json.loads((state / f'sent-{number}.json').read_text()))
+            except (OSError, ValueError):
+                pass
+    for entry in saved + list(payload.get('x_history') or []):
+        number, prior = entry.get('day'), entry.get('day_data') or {}
+        if not isinstance(number, int) or not 0 <= number < day:
+            continue
+        try:
+            cars = [Agent.from_json(a) for a in prior['agents']]
+            result = simulate_day(board, cars, roads_of(prior), entry['actions'], board.day_steps[number])
+        except Exception as error:  # a broken past entry must never cost today's plan
+            log(f'history day {number} not simulated: {type(error).__name__}: {error}')
+            continue
+        kept[str(number)] = dict(brands=sorted(result.brands), servings=result.servings)
+    kept = {k: v for k, v in kept.items() if int(k) < day}
+    path.write_text(json.dumps(kept))
+    brands = set()
+    for row in kept.values():
+        brands.update(row['brands'])
+    daily = sum(len(row['brands']) for row in kept.values())
+    servings = sum(row['servings'] for row in kept.values())
+    if len(kept) < day:
+        log(f'history incomplete: {len(kept)} of {day} past days known')
+    return brands, daily, servings
+
+
+def fingerprint(config):
+    """Identifies the map of a match, so that saved state is never carried over to a different one."""
+    keys = ('map', 'width', 'height', 'cells', 'spots', 'daySteps', 'fuelLimits')
+    return hashlib.sha256(json.dumps({k: config.get(k) for k in keys}, sort_keys=True).encode()).hexdigest()
+
+
+def remember(state, day, day_data, line):
+    """Save the plan just handed to the client; a later day (or a restarted client) rebuilds the history from it."""
+    try:
+        entry = dict(day=day, day_data=dict(agents=day_data['agents'], traffics=day_data.get('traffics', [])),
+                     actions=json.loads(line)['actions'])
+        temp = state / f'sent-{day}.tmp'
+        temp.write_text(json.dumps(entry))
+        temp.replace(state / f'sent-{day}.json')
+    except (OSError, ValueError, KeyError) as error:
+        log(f'plan not saved: {type(error).__name__}: {error}')
+
+
+def emit_stdout(line):
+    print(line, flush=True)
+
+
+def run_solver(command, output, key, kill_after, emit=emit_stdout):
+    """Run the solver and print every new version of its answer; returns the number of versions printed."""
+    last, sent = None, 0
+    started = time.monotonic()
+
+    def forward():
+        nonlocal last, sent
+        try:
+            value = json.loads(output.read_text())[key]
+        except (OSError, ValueError, KeyError):
+            return
+        if value != last:
+            if key == 'actions' and not sent and time.monotonic() - started < 0.3 and all(len(r) == 1 and r[0] < 0 for r in value):
+                return
+            last, sent = value, sent + 1
+            emit(json.dumps({key: value}, separators=(',', ':')))
+
+    with tempfile.TemporaryFile() as errors:
+        process = subprocess.Popen(command, stdout=subprocess.DEVNULL, stderr=errors)
+        end = time.monotonic() + kill_after
+        try:
+            while process.poll() is None and time.monotonic() < end:
+                forward()
+                # watch the answer file closely until the first plan is out (TC4), then back off
+                time.sleep(0.001 if not sent else 0.05)
+        finally:
+            if process.poll() is None:
+                process.kill()
+            process.wait()
+        forward()
+        errors.seek(0)
+        tail = errors.read().decode('utf-8', 'replace').strip().splitlines()[-3:]
+    for line in tail:
+        log(line)
+    if process.returncode != 0:
+        log(f'solver exit code {process.returncode}')
+    return sent
+
+
+def main(payload=None, argv=None, emit=emit_stdout, kill_mono=None):
+    """payload None: command-line use (JSON on stdin, plans on stdout). The client may instead call this in its own
+    process (no interpreter start per day), passing the payload, an emit callback and its kill deadline."""
+    global T0
+    if payload is None:
+        payload = json.load(sys.stdin)
+    else:
+        T0 = time.monotonic()
+    config = dict(data_of(payload['responses']['config']))
+    day_data = data_of(payload['responses'].get('day') or {})
+    if 'players' not in config:
+        config['players'] = int(os.environ.get('M2_PLAYERS', 4))
+        log(f"config has no team count, assuming {config['players']}")
+    mode = os.environ.get('M2_MODE', 'fast')
+    # day search: half of the threads cool in restart cycles (cyc=1); M2_PARAMS=cyc=0 turns it off
+    day_params = '' if selecting_phase(payload, day_data) else 'cyc=1'
+    # ALNS move (ruin and recreate, adaptive operator weights) in 5% of the moves, both phases (07/12 package)
+    alns_params = 'rrMv=50,rrAdapt=1'
+    params = ','.join(p for p in (MODES[mode], day_params, alns_params, os.environ.get('M2_PARAMS', '')) if p)
+    threads = int(os.environ.get('M2_THREADS') or os.cpu_count() or 4)
+    game = re.sub(r'[^A-Za-z0-9_.-]', '_', str(payload.get('game_id') or 'game'))[:180]
+    base = Path(os.environ.get('M2_STATE_DIR') or ROOT / 'state')
+    state = base / game
+    # The client names the phase. Saved state is deleted only for a role selection or for a different map, never
+    # because a day request came back without its cars.
+    in_play = bool(day_data.get('agents')) and int(day_data.get('day', -1)) >= 0
+    phase = payload.get('phase') or ('day' if in_play else 'select')
+    selecting = phase == 'select'
+    if not selecting and not in_play:
+        log('day request without cars: nothing solved, saved state kept')
+        return 1
+    mark = state / 'match.sha'
+    stale = mark.exists() and mark.read_text() != fingerprint(config)
+    if state.exists() and (selecting or stale):
+        shutil.rmtree(state)  # a new selection phase (or another map) means a new match
+    state.mkdir(parents=True, exist_ok=True)
+    mark.write_text(fingerprint(config))
+    infile, output = state / 'input.json', state / ('types.json' if selecting else 'answer.json')
+    output.unlink(missing_ok=True)
+    asked = requested_time(sys.argv[1:] if argv is None else argv)
+
+    if selecting:
+        limit = float(config.get('agent_selection_time_limit') or 30)
+        seconds = max(1.0, min(asked, 0.9 * limit - 1.5))
+        if payload.get('selection_seconds'):  # what is really left, when the client entered the phase late
+            seconds = max(0.3, min(seconds, float(payload['selection_seconds']) - 0.5 - (time.monotonic() - T0)))
+        infile.write_text(json.dumps(config))
+        command = [str(BINARY), 'select', '--config', str(infile)]
+        key = 'types'
+    else:
+        day = int(day_data['day'])
+        board = Board.from_json(config)
+        brands, daily, servings = history_of(board, payload, day, state)
+        team = day_data.get('team') or {}
+        if isinstance(team.get('distinct_types'), list):
+            brands.update(team['distinct_types'])
+        budget = [asked, float(config['daySeconds'][day]) - float(os.environ.get('M2_DAY_RESERVE', 3))]
+        if day_data.get('deadline_epoch'):
+            budget.append(float(day_data['deadline_epoch']) - time.time() - 0.4)
+        seconds = max(0.3, min(budget) - (time.monotonic() - T0))
+        cars = [Agent.from_json(a) for a in day_data['agents']]
+        infile.write_text(json.dumps(dict(
+            config=config,
+            day=dict(day=day, agents=[dict(kind=int(a.kind), pos=a.pos, fuel=a.fuel) for a in cars],
+                     traffics=day_data.get('traffics', [])),
+            history=dict(match_brands=sorted(brands), daily_sum=daily, servings=servings), others=[])))
+        command = [str(BINARY), 'day', '--input', str(infile)]
+        key = 'actions'
+
+    command += ['--output', str(output), '--state', str(state), '--time', f'{seconds:.3f}', '--threads', str(threads),
+                '--params', params]
+    log(f"{'select' if selecting else 'day ' + str(day_data['day'])}: mode {mode}, {threads} threads, {seconds:.2f}s")
+    kill_after = seconds + 0.3
+    if kill_mono is not None:
+        kill_after = min(kill_after, max(0.05, kill_mono - time.monotonic()))
+    def deliver(line):
+        emit(line)
+        if not selecting:
+            remember(state, day, day_data, line)
+
+    sent = run_solver(command, output, key, kill_after, deliver)
+    log(f'done: {sent} candidate(s) sent in {time.monotonic() - T0:.2f}s')
+    return 0 if sent else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

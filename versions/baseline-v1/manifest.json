@@ -1,0 +1,21 @@
+{
+  "version": "baseline-v1",
+  "purpose": "Unmodified source frozen before advanced implementation",
+  "files": {
+    "games.json": "222b7bf258be6f996874b7de913402f367fe568157d9afee4d3b3a42eb7f1721",
+    "original-config.json": "f07d58593a9de556222cdeb2dc11a24d3396d78d6a0808376504a281948f5469",
+    "source/hexudon/__init__.py": "cfaacd3307d62fc086be4c6e8d2203114be4e13ca3d15ce4b0f48c35761d113a",
+    "source/hexudon/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "source/hexudon/api.py": "ba0561485181c943a74a43628f1fe3f5acd43d7ba216f955a44eb0b8a3e3f8c2",
+    "source/hexudon/cli.py": "da4bc472945a606d92692637c832b7305cbee396f0dc81e36f58c6e4868a645a",
+    "source/hexudon/greedy.py": "1d0aed9f5153c2b7d6c93e9eebaccf1544f6e463abb95810c336cbcb05d06887",
+    "source/hexudon/models.py": "16cca5ea64c0725be95b13050c84c778dec4b0b1b48b054a00f8067bb083e3e2",
+    "source/hexudon/records.py": "a6e64c7e218b2e0ab26ea01dcf4d2966189c34d2eae503d9bfbfaad53643f3d9",
+    "source/hexudon/routing.py": "c6978a1cc8e84969520a5cc8901cd7c3e0df418c2c2a235ac9918643827e49ed",
+    "source/hexudon/runner.py": "eb1c3aba509ffc5dfc16cae6b5b1d0aa2c8e22b623af6f1efaf4cbaa06c00886",
+    "source/hexudon/simulator.py": "b5148ac748e5ce7ec74540a1b611c51216bd57b740f3775a7bf1837878811c3d",
+    "source/pyproject.toml": "1584ce741d2f05aa8e6f35a6edabb9a0e22e18700065fc149b8eaf41b7e5e1af",
+    "source/requirements-lock.txt": "bcc69ba71ed72174a0db07db6d427ffafe2f16e3ef4469c3b9377bd37ad25b27",
+    "source/requirements.txt": "012fc03b5476eed06412a944e9c6b69c3065d46aaceebbd087e2a0759e3560e0"
+  }
+}

@@ -1,0 +1,24 @@
+{"time_epoch": 1796864461.4395392, "event": "SESSION_START", "contest_id": "match_7", "team_id": "IUH 1"}
+{"time_epoch": 1796864461.4396412, "event": "CONSOLE", "stream": "stdout", "text": "📋 File log để gửi khi cần debug: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_7_IUH_1_20261210_080101_438666+0700_1506.log"}
+{"time_epoch": 1796864461.4396794, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796864461.439845, "event": "HTTP_REQUEST", "request_id": "b35d6bdf129f41b1b7d53b929668345c", "method": "GET", "path": "/api/game/route-probe", "query": {}, "payload": null}
+{"time_epoch": 1796864461.5196228, "event": "HTTP_STATUS", "request_id": "b35d6bdf129f41b1b7d53b929668345c", "http_status": 405, "server_request_id": null}
+{"time_epoch": 1796864461.5197482, "event": "HTTP_RESPONSE", "request_id": "b35d6bdf129f41b1b7d53b929668345c", "elapsed_sec": 0.07987347499999942, "response": {"detail": "Method Not Allowed", "error": "Method Not Allowed", "http_status": 405}}
+{"time_epoch": 1796864461.5407677, "event": "SESSION_ERROR", "traceback": "Traceback (most recent call last):\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 851, in client_log_session\n    yield path\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2109, in main\n    return _run_client(args, parser)\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2455, in _run_client\n    run_match_flow(server, args.match, team_id, token, solver_cmd, solver_display, args)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2301, in run_match_flow\n    name, qs = match_questions(server, token, match_id)\n               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2271, in match_questions\n    raise RuntimeError(f\"/manager/api/question: {qbody['error']}\")\nRuntimeError: /manager/api/question: HTTP 401\n"}
+{"time_epoch": 1796864461.5410101, "event": "CONSOLE", "stream": "stderr", "text": "Traceback (most recent call last):\n"}
+{"time_epoch": 1796864461.5410292, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796864461.5412989, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 851, in client_log_session\n    yield path\n"}
+{"time_epoch": 1796864461.5413167, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796864461.5413277, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2109, in main\n    return _run_client(args, parser)\n"}
+{"time_epoch": 1796864461.5413349, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796864461.5413435, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2455, in _run_client\n    run_match_flow(server, args.match, team_id, token, solver_cmd, solver_display, args)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+{"time_epoch": 1796864461.5413506, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796864461.5413816, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2301, in run_match_flow\n    name, qs = match_questions(server, token, match_id)\n               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+{"time_epoch": 1796864461.5413945, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796864461.541417, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2271, in match_questions\n    raise RuntimeError(f\"/manager/api/question: {qbody['error']}\")\n"}
+{"time_epoch": 1796864461.5414305, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796864461.5414476, "event": "CONSOLE", "stream": "stderr", "text": "RuntimeError: /manager/api/question: HTTP 401\n"}
+{"time_epoch": 1796864461.5414639, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796864461.5415237, "event": "CONSOLE", "stream": "stdout", "text": "📋 Log cuộc thi đã lưu tại: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_7_IUH_1_20261210_080101_438666+0700_1506.log"}
+{"time_epoch": 1796864461.5415523, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796864461.5415657, "event": "SESSION_END", "contest_id": "match_7", "team_id": "IUH 1"}

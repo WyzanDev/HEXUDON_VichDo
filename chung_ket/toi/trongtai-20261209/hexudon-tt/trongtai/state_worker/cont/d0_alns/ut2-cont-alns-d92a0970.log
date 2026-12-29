@@ -1,0 +1,31 @@
+tables 0.075 fuel paths off cap 0
+frontier on weight 6.0 steps left 896 brands not taken 0
+posv 0.012 weight 0.50 tables [steps 192 spot values 23..26] [steps 213 spot values 25..28]
+init 0.110 score 320224072.7561
+refresh init 0.110 now 320224072.7561 rebuilt 320224072.7561 kept
+epoch 0 0.126 score 320224073.4868 c1 32 c2 32 c3 0.7349 iters 14 lastImp +0.01 lastC2 +0.00 nImp 2 pathmodes 0/0/0
+opol searches 1 skipped 0 better 1 wins 0 refill 1
+opolx searches 0 skipped 1 better 0 wins 0
+refresh epoch 0.126 now 320224073.4868 rebuilt 320224073.4868 kept
+epoch 1 0.144 score 320224075.6252 c1 32 c2 32 c3 0.7563 iters 11 lastImp +0.00 lastC2 +0.00 nImp 2 pathmodes 0/0/0
+opol searches 1 skipped 0 better 1 wins 0 refill 1
+opolx searches 0 skipped 1 better 0 wins 0
+refresh epoch 0.144 now 320224075.6252 rebuilt 320224075.6252 kept
+epoch 2 0.158 score 320224076.4851 c1 32 c2 32 c3 0.7649 iters 9 lastImp +0.01 lastC2 +0.00 nImp 4 pathmodes 0/0/0
+opol searches 1 skipped 0 better 1 wins 0 refill 1
+opolx searches 0 skipped 1 better 0 wins 0
+prefix score 321124065.8129 day0 servings 93
+init 0.191 score 321152073.4357
+refresh init 0.293 now 321152073.4357 rebuilt 321152073.5494 taken
+refresh init 0.293 now 321152073.5494 rebuilt 321152073.5494 kept
+epoch 0 0.294 score 321152073.5494 c1 32 c2 192 c3 0.7355 iters 0 lastImp +0.00 lastC2 +0.00 nImp 1 pathmodes 0/0/0
+opol searches 1 skipped 0 better 1 wins 0 refill 1
+opolx searches 0 skipped 1 better 0 wins 0
+refresh epoch 0.294 now 321152073.5494 rebuilt 321152073.5494 kept
+epoch 1 0.294 score 321152073.5494 c1 32 c2 192 c3 0.7355 iters 0 lastImp +0.00 lastC2 +0.00 nImp 1 pathmodes 0/0/0
+opol searches 1 skipped 0 better 1 wins 0 refill 1
+opolx searches 0 skipped 1 better 0 wins 0
+refresh epoch 0.294 now 321152073.5494 rebuilt 321152073.5494 kept
+epoch 2 0.295 score 321152073.5494 c1 32 c2 192 c3 0.7355 iters 0 lastImp +0.00 lastC2 +0.00 nImp 1 pathmodes 0/0/0
+opol searches 1 skipped 0 better 1 wins 0 refill 1
+opolx searches 0 skipped 1 better 0 wins 0

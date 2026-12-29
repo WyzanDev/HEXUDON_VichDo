@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+"""Run the packaged W95 solver through the requested PvP executable path."""
+import os
+from pathlib import Path
+import sys
+
+entry = Path(__file__).resolve().parents[1] / 'runtime' / 'pvp_solver.py'
+if os.environ.get('HEXUDON_FIXED_WORK') == '1' or os.environ.get('HEXUDON_WORK_BUDGET') == '1':
+    # Fixed-work evaluation and the deterministic work budget (pkg-wb): string-hash order must not vary between runs.
+    os.environ.setdefault('PYTHONHASHSEED', '0')
+os.execv(sys.executable, [sys.executable, str(entry), *sys.argv[1:]])

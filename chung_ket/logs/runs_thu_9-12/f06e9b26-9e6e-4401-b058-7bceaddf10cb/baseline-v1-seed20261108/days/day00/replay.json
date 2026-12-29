@@ -1,0 +1,6931 @@
+{
+  "day": 0,
+  "steps": 228,
+  "road_condition": {
+    "2": 0,
+    "6": 0,
+    "7": 0,
+    "10": 0,
+    "11": 0,
+    "13": 0,
+    "14": 0,
+    "24": 0,
+    "25": 0,
+    "26": 0,
+    "27": 0,
+    "29": 0,
+    "33": 0,
+    "42": 0,
+    "44": 0,
+    "46": 0,
+    "51": 0,
+    "52": 0,
+    "57": 0,
+    "58": 0,
+    "63": 0,
+    "66": 0,
+    "67": 0,
+    "74": 0,
+    "76": 0,
+    "77": 0,
+    "86": 0,
+    "95": 0,
+    "96": 0,
+    "97": 0,
+    "98": 0,
+    "99": 0,
+    "101": 0,
+    "103": 0,
+    "105": 0,
+    "111": 0,
+    "112": 0,
+    "116": 0,
+    "117": 0,
+    "123": 0,
+    "125": 0,
+    "131": 0,
+    "132": 0,
+    "144": 0,
+    "154": 0,
+    "155": 0,
+    "166": 0,
+    "169": 0,
+    "171": 0,
+    "172": 0,
+    "173": 0,
+    "174": 0,
+    "179": 0,
+    "180": 0,
+    "181": 0,
+    "182": 0,
+    "184": 0,
+    "185": 0,
+    "187": 0,
+    "190": 0,
+    "191": 0,
+    "192": 0,
+    "193": 0,
+    "198": 0,
+    "204": 0,
+    "207": 0,
+    "208": 0,
+    "210": 0,
+    "212": 0,
+    "213": 0,
+    "218": 0,
+    "220": 0,
+    "221": 0,
+    "228": 0,
+    "231": 0,
+    "235": 0,
+    "236": 0,
+    "237": 0,
+    "238": 0,
+    "242": 0,
+    "243": 0,
+    "244": 0,
+    "249": 0,
+    "252": 0,
+    "254": 0,
+    "256": 0,
+    "257": 0,
+    "266": 0,
+    "269": 0,
+    "275": 0,
+    "278": 0,
+    "284": 0,
+    "285": 0,
+    "286": 0,
+    "287": 0,
+    "290": 0,
+    "292": 0,
+    "294": 0,
+    "298": 0,
+    "299": 0,
+    "305": 0,
+    "307": 0,
+    "310": 0,
+    "320": 0,
+    "321": 0,
+    "324": 0,
+    "325": 0,
+    "326": 0,
+    "334": 0,
+    "335": 0,
+    "338": 0,
+    "339": 0,
+    "343": 0,
+    "344": 0,
+    "345": 0,
+    "346": 0,
+    "347": 0,
+    "350": 0,
+    "351": 0,
+    "352": 0,
+    "353": 0,
+    "355": 0,
+    "357": 0,
+    "359": 0,
+    "360": 0,
+    "363": 0,
+    "364": 0,
+    "366": 0,
+    "371": 0,
+    "374": 0,
+    "376": 0,
+    "378": 0,
+    "380": 0,
+    "382": 0,
+    "388": 0,
+    "389": 0,
+    "392": 0,
+    "394": 0,
+    "395": 0,
+    "396": 0,
+    "397": 0,
+    "399": 0,
+    "405": 0,
+    "406": 0,
+    "408": 0,
+    "410": 0,
+    "411": 0,
+    "415": 0,
+    "420": 0,
+    "421": 0,
+    "423": 0,
+    "428": 0,
+    "430": 0,
+    "432": 0,
+    "434": 0,
+    "442": 0,
+    "443": 0,
+    "448": 0,
+    "449": 0,
+    "459": 0,
+    "463": 0,
+    "464": 0,
+    "467": 0,
+    "468": 0,
+    "469": 0,
+    "474": 0,
+    "475": 0,
+    "481": 0,
+    "483": 0,
+    "488": 0,
+    "489": 0,
+    "493": 0,
+    "498": 0,
+    "501": 0,
+    "507": 0,
+    "508": 0,
+    "517": 0,
+    "521": 0,
+    "525": 0,
+    "529": 0,
+    "530": 0,
+    "531": 0,
+    "532": 0,
+    "538": 0,
+    "541": 0,
+    "543": 0,
+    "548": 0,
+    "550": 0,
+    "551": 0,
+    "552": 0,
+    "555": 0,
+    "556": 0,
+    "557": 0,
+    "561": 0,
+    "563": 0,
+    "564": 0,
+    "565": 0,
+    "569": 0,
+    "572": 0,
+    "578": 0,
+    "580": 0,
+    "582": 0,
+    "585": 0,
+    "589": 0,
+    "590": 0,
+    "591": 0,
+    "595": 0,
+    "602": 0,
+    "603": 0,
+    "607": 0,
+    "608": 0,
+    "609": 0,
+    "614": 0,
+    "616": 0,
+    "619": 0,
+    "621": 0,
+    "622": 0,
+    "624": 0,
+    "626": 0,
+    "629": 0,
+    "630": 0,
+    "631": 0,
+    "637": 0,
+    "640": 0,
+    "647": 0,
+    "649": 0,
+    "650": 0,
+    "655": 0,
+    "658": 0,
+    "660": 0,
+    "661": 0,
+    "664": 0,
+    "666": 0,
+    "670": 0,
+    "672": 0,
+    "678": 0,
+    "679": 0,
+    "688": 0,
+    "690": 0,
+    "691": 0,
+    "693": 0,
+    "694": 0,
+    "695": 0,
+    "699": 0,
+    "705": 0,
+    "710": 0,
+    "716": 0,
+    "718": 0,
+    "720": 0,
+    "721": 0,
+    "723": 0,
+    "724": 0,
+    "726": 0,
+    "727": 0,
+    "728": 0,
+    "729": 0,
+    "730": 0,
+    "732": 0,
+    "734": 0,
+    "736": 0,
+    "737": 0,
+    "748": 0,
+    "750": 0,
+    "752": 0,
+    "753": 0,
+    "755": 0,
+    "756": 0,
+    "757": 0,
+    "758": 0,
+    "760": 0,
+    "762": 0,
+    "764": 0,
+    "766": 0,
+    "771": 0,
+    "775": 0,
+    "776": 0,
+    "779": 0,
+    "780": 0,
+    "788": 0,
+    "789": 0,
+    "793": 0,
+    "794": 0,
+    "798": 0,
+    "803": 0,
+    "805": 0,
+    "808": 0,
+    "809": 0,
+    "811": 0,
+    "817": 0,
+    "818": 0,
+    "820": 0,
+    "828": 0,
+    "832": 0,
+    "833": 0,
+    "839": 0,
+    "840": 0,
+    "842": 0,
+    "844": 0,
+    "860": 0,
+    "863": 0,
+    "866": 0,
+    "867": 0,
+    "868": 0,
+    "876": 0,
+    "877": 0,
+    "878": 0,
+    "888": 0,
+    "892": 0,
+    "893": 0,
+    "901": 0,
+    "903": 0,
+    "908": 0,
+    "918": 0,
+    "922": 0,
+    "929": 0,
+    "930": 0,
+    "932": 0,
+    "934": 0,
+    "942": 0,
+    "943": 0,
+    "945": 0,
+    "950": 0,
+    "952": 0,
+    "954": 0,
+    "960": 0,
+    "965": 0,
+    "966": 0,
+    "969": 0,
+    "971": 0,
+    "973": 0,
+    "974": 0,
+    "975": 0,
+    "977": 0,
+    "981": 0,
+    "986": 0,
+    "987": 0,
+    "989": 0,
+    "990": 0,
+    "991": 0,
+    "1000": 0,
+    "1002": 0,
+    "1007": 0,
+    "1009": 0,
+    "1010": 0,
+    "1011": 0,
+    "1014": 0,
+    "1016": 0,
+    "1019": 0
+  },
+  "teams": [
+    {
+      "team_id": "local",
+      "servings": 78,
+      "types": 20,
+      "kinds": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "step": 0,
+          "agents": [
+            {
+              "cell": 558,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 998,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 130,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 955,
+              "fuel": 468,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 0,
+          "types": 0
+        },
+        {
+          "step": 1,
+          "agents": [
+            {
+              "cell": 558,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 998,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 130,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 955,
+              "fuel": 468,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 0,
+          "types": 0
+        },
+        {
+          "step": 2,
+          "agents": [
+            {
+              "cell": 525,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 965,
+              "fuel": 467,
+              "type": "patrol"
+            },
+            {
+              "cell": 99,
+              "fuel": 467,
+              "type": "patrol"
+            },
+            {
+              "cell": 954,
+              "fuel": 467,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 0,
+          "types": 0
+        },
+        {
+          "step": 3,
+          "agents": [
+            {
+              "cell": 493,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 934,
+              "fuel": 465,
+              "type": "patrol"
+            },
+            {
+              "cell": 67,
+              "fuel": 465,
+              "type": "patrol"
+            },
+            {
+              "cell": 985,
+              "fuel": 465,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 0,
+          "types": 0
+        },
+        {
+          "step": 4,
+          "agents": [
+            {
+              "cell": 492,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 902,
+              "fuel": 463,
+              "type": "patrol"
+            },
+            {
+              "cell": 36,
+              "fuel": 463,
+              "type": "patrol"
+            },
+            {
+              "cell": 985,
+              "fuel": 465,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            902,
+            36
+          ],
+          "servings": 2,
+          "types": 2
+        },
+        {
+          "step": 5,
+          "agents": [
+            {
+              "cell": 492,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 902,
+              "fuel": 463,
+              "type": "patrol"
+            },
+            {
+              "cell": 36,
+              "fuel": 463,
+              "type": "patrol"
+            },
+            {
+              "cell": 1017,
+              "fuel": 464,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            1017
+          ],
+          "servings": 3,
+          "types": 3
+        },
+        {
+          "step": 6,
+          "agents": [
+            {
+              "cell": 492,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 903,
+              "fuel": 462,
+              "type": "patrol"
+            },
+            {
+              "cell": 37,
+              "fuel": 462,
+              "type": "patrol"
+            },
+            {
+              "cell": 1017,
+              "fuel": 464,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 3,
+          "types": 3
+        },
+        {
+          "step": 7,
+          "agents": [
+            {
+              "cell": 459,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 872,
+              "fuel": 460,
+              "type": "patrol"
+            },
+            {
+              "cell": 37,
+              "fuel": 462,
+              "type": "patrol"
+            },
+            {
+              "cell": 985,
+              "fuel": 463,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            872
+          ],
+          "servings": 4,
+          "types": 4
+        },
+        {
+          "step": 8,
+          "agents": [
+            {
+              "cell": 428,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 872,
+              "fuel": 460,
+              "type": "patrol"
+            },
+            {
+              "cell": 5,
+              "fuel": 461,
+              "type": "patrol"
+            },
+            {
+              "cell": 985,
+              "fuel": 463,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            5
+          ],
+          "servings": 5,
+          "types": 5
+        },
+        {
+          "step": 9,
+          "agents": [
+            {
+              "cell": 395,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 903,
+              "fuel": 459,
+              "type": "patrol"
+            },
+            {
+              "cell": 5,
+              "fuel": 461,
+              "type": "patrol"
+            },
+            {
+              "cell": 954,
+              "fuel": 462,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 5,
+          "types": 5
+        },
+        {
+          "step": 10,
+          "agents": [
+            {
+              "cell": 363,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 902,
+              "fuel": 457,
+              "type": "patrol"
+            },
+            {
+              "cell": 6,
+              "fuel": 460,
+              "type": "patrol"
+            },
+            {
+              "cell": 921,
+              "fuel": 460,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 5,
+          "types": 5
+        },
+        {
+          "step": 11,
+          "agents": [
+            {
+              "cell": 331,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 902,
+              "fuel": 457,
+              "type": "patrol"
+            },
+            {
+              "cell": 7,
+              "fuel": 458,
+              "type": "patrol"
+            },
+            {
+              "cell": 921,
+              "fuel": 460,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 5,
+          "types": 5
+        },
+        {
+          "step": 12,
+          "agents": [
+            {
+              "cell": 331,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 901,
+              "fuel": 456,
+              "type": "patrol"
+            },
+            {
+              "cell": 40,
+              "fuel": 456,
+              "type": "patrol"
+            },
+            {
+              "cell": 889,
+              "fuel": 459,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 5,
+          "types": 5
+        },
+        {
+          "step": 13,
+          "agents": [
+            {
+              "cell": 299,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 933,
+              "fuel": 454,
+              "type": "patrol"
+            },
+            {
+              "cell": 40,
+              "fuel": 456,
+              "type": "patrol"
+            },
+            {
+              "cell": 889,
+              "fuel": 459,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 5,
+          "types": 5
+        },
+        {
+          "step": 14,
+          "agents": [
+            {
+              "cell": 266,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 933,
+              "fuel": 454,
+              "type": "patrol"
+            },
+            {
+              "cell": 72,
+              "fuel": 455,
+              "type": "patrol"
+            },
+            {
+              "cell": 888,
+              "fuel": 458,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            72
+          ],
+          "servings": 6,
+          "types": 6
+        },
+        {
+          "step": 15,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 933,
+              "fuel": 454,
+              "type": "patrol"
+            },
+            {
+              "cell": 72,
+              "fuel": 455,
+              "type": "patrol"
+            },
+            {
+              "cell": 855,
+              "fuel": 456,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 6,
+          "types": 6
+        },
+        {
+          "step": 16,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 932,
+              "fuel": 452,
+              "type": "patrol"
+            },
+            {
+              "cell": 105,
+              "fuel": 454,
+              "type": "patrol"
+            },
+            {
+              "cell": 855,
+              "fuel": 456,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 6,
+          "types": 6
+        },
+        {
+          "step": 17,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 899,
+              "fuel": 450,
+              "type": "patrol"
+            },
+            {
+              "cell": 106,
+              "fuel": 452,
+              "type": "patrol"
+            },
+            {
+              "cell": 823,
+              "fuel": 455,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            899,
+            106
+          ],
+          "servings": 8,
+          "types": 8
+        },
+        {
+          "step": 18,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 899,
+              "fuel": 450,
+              "type": "patrol"
+            },
+            {
+              "cell": 106,
+              "fuel": 452,
+              "type": "patrol"
+            },
+            {
+              "cell": 823,
+              "fuel": 455,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 8,
+          "types": 8
+        },
+        {
+          "step": 19,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 867,
+              "fuel": 449,
+              "type": "patrol"
+            },
+            {
+              "cell": 138,
+              "fuel": 451,
+              "type": "patrol"
+            },
+            {
+              "cell": 822,
+              "fuel": 454,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            822
+          ],
+          "servings": 9,
+          "types": 9
+        },
+        {
+          "step": 20,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 866,
+              "fuel": 447,
+              "type": "patrol"
+            },
+            {
+              "cell": 138,
+              "fuel": 451,
+              "type": "patrol"
+            },
+            {
+              "cell": 822,
+              "fuel": 454,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 9,
+          "types": 9
+        },
+        {
+          "step": 21,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 897,
+              "fuel": 445,
+              "type": "patrol"
+            },
+            {
+              "cell": 171,
+              "fuel": 450,
+              "type": "patrol"
+            },
+            {
+              "cell": 789,
+              "fuel": 453,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 9,
+          "types": 9
+        },
+        {
+          "step": 22,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 897,
+              "fuel": 445,
+              "type": "patrol"
+            },
+            {
+              "cell": 202,
+              "fuel": 448,
+              "type": "patrol"
+            },
+            {
+              "cell": 757,
+              "fuel": 451,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            202
+          ],
+          "servings": 10,
+          "types": 10
+        },
+        {
+          "step": 23,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 929,
+              "fuel": 444,
+              "type": "patrol"
+            },
+            {
+              "cell": 202,
+              "fuel": 448,
+              "type": "patrol"
+            },
+            {
+              "cell": 724,
+              "fuel": 449,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 10,
+          "types": 10
+        },
+        {
+          "step": 24,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 928,
+              "fuel": 442,
+              "type": "patrol"
+            },
+            {
+              "cell": 171,
+              "fuel": 447,
+              "type": "patrol"
+            },
+            {
+              "cell": 723,
+              "fuel": 447,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            928
+          ],
+          "servings": 11,
+          "types": 11
+        },
+        {
+          "step": 25,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 928,
+              "fuel": 442,
+              "type": "patrol"
+            },
+            {
+              "cell": 172,
+              "fuel": 445,
+              "type": "patrol"
+            },
+            {
+              "cell": 691,
+              "fuel": 445,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 11,
+          "types": 11
+        },
+        {
+          "step": 26,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 929,
+              "fuel": 441,
+              "type": "patrol"
+            },
+            {
+              "cell": 173,
+              "fuel": 443,
+              "type": "patrol"
+            },
+            {
+              "cell": 690,
+              "fuel": 443,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 11,
+          "types": 11
+        },
+        {
+          "step": 27,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 897,
+              "fuel": 439,
+              "type": "patrol"
+            },
+            {
+              "cell": 174,
+              "fuel": 441,
+              "type": "patrol"
+            },
+            {
+              "cell": 689,
+              "fuel": 441,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            689
+          ],
+          "servings": 12,
+          "types": 12
+        },
+        {
+          "step": 28,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 897,
+              "fuel": 439,
+              "type": "patrol"
+            },
+            {
+              "cell": 175,
+              "fuel": 439,
+              "type": "patrol"
+            },
+            {
+              "cell": 689,
+              "fuel": 441,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 12,
+          "types": 12
+        },
+        {
+          "step": 29,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 866,
+              "fuel": 438,
+              "type": "patrol"
+            },
+            {
+              "cell": 175,
+              "fuel": 439,
+              "type": "patrol"
+            },
+            {
+              "cell": 688,
+              "fuel": 440,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 12,
+          "types": 12
+        },
+        {
+          "step": 30,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 834,
+              "fuel": 436,
+              "type": "patrol"
+            },
+            {
+              "cell": 176,
+              "fuel": 438,
+              "type": "patrol"
+            },
+            {
+              "cell": 719,
+              "fuel": 438,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            719
+          ],
+          "servings": 13,
+          "types": 13
+        },
+        {
+          "step": 31,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 834,
+              "fuel": 436,
+              "type": "patrol"
+            },
+            {
+              "cell": 176,
+              "fuel": 438,
+              "type": "patrol"
+            },
+            {
+              "cell": 719,
+              "fuel": 438,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 13,
+          "types": 13
+        },
+        {
+          "step": 32,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 803,
+              "fuel": 435,
+              "type": "patrol"
+            },
+            {
+              "cell": 177,
+              "fuel": 437,
+              "type": "patrol"
+            },
+            {
+              "cell": 688,
+              "fuel": 437,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 13,
+          "types": 13
+        },
+        {
+          "step": 33,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 804,
+              "fuel": 433,
+              "type": "patrol"
+            },
+            {
+              "cell": 177,
+              "fuel": 437,
+              "type": "patrol"
+            },
+            {
+              "cell": 655,
+              "fuel": 435,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 13,
+          "types": 13
+        },
+        {
+          "step": 34,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 804,
+              "fuel": 433,
+              "type": "patrol"
+            },
+            {
+              "cell": 178,
+              "fuel": 436,
+              "type": "patrol"
+            },
+            {
+              "cell": 624,
+              "fuel": 433,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            178
+          ],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 35,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 804,
+              "fuel": 433,
+              "type": "patrol"
+            },
+            {
+              "cell": 178,
+              "fuel": 436,
+              "type": "patrol"
+            },
+            {
+              "cell": 592,
+              "fuel": 431,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 36,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 805,
+              "fuel": 431,
+              "type": "patrol"
+            },
+            {
+              "cell": 179,
+              "fuel": 435,
+              "type": "patrol"
+            },
+            {
+              "cell": 592,
+              "fuel": 431,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 37,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 806,
+              "fuel": 429,
+              "type": "patrol"
+            },
+            {
+              "cell": 180,
+              "fuel": 433,
+              "type": "patrol"
+            },
+            {
+              "cell": 561,
+              "fuel": 430,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 38,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 806,
+              "fuel": 429,
+              "type": "patrol"
+            },
+            {
+              "cell": 181,
+              "fuel": 431,
+              "type": "patrol"
+            },
+            {
+              "cell": 529,
+              "fuel": 428,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 39,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 806,
+              "fuel": 429,
+              "type": "patrol"
+            },
+            {
+              "cell": 213,
+              "fuel": 429,
+              "type": "patrol"
+            },
+            {
+              "cell": 530,
+              "fuel": 426,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 40,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 774,
+              "fuel": 427,
+              "type": "patrol"
+            },
+            {
+              "cell": 246,
+              "fuel": 427,
+              "type": "patrol"
+            },
+            {
+              "cell": 531,
+              "fuel": 424,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 41,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 774,
+              "fuel": 427,
+              "type": "patrol"
+            },
+            {
+              "cell": 246,
+              "fuel": 427,
+              "type": "patrol"
+            },
+            {
+              "cell": 500,
+              "fuel": 422,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 42,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 742,
+              "fuel": 426,
+              "type": "patrol"
+            },
+            {
+              "cell": 246,
+              "fuel": 427,
+              "type": "patrol"
+            },
+            {
+              "cell": 500,
+              "fuel": 422,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 43,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 742,
+              "fuel": 426,
+              "type": "patrol"
+            },
+            {
+              "cell": 278,
+              "fuel": 425,
+              "type": "patrol"
+            },
+            {
+              "cell": 468,
+              "fuel": 421,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 14,
+          "types": 14
+        },
+        {
+          "step": 44,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 742,
+              "fuel": 426,
+              "type": "patrol"
+            },
+            {
+              "cell": 311,
+              "fuel": 423,
+              "type": "patrol"
+            },
+            {
+              "cell": 437,
+              "fuel": 419,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            437
+          ],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 45,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 710,
+              "fuel": 424,
+              "type": "patrol"
+            },
+            {
+              "cell": 311,
+              "fuel": 423,
+              "type": "patrol"
+            },
+            {
+              "cell": 437,
+              "fuel": 419,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 46,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 678,
+              "fuel": 422,
+              "type": "patrol"
+            },
+            {
+              "cell": 343,
+              "fuel": 422,
+              "type": "patrol"
+            },
+            {
+              "cell": 468,
+              "fuel": 418,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 47,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 645,
+              "fuel": 420,
+              "type": "patrol"
+            },
+            {
+              "cell": 376,
+              "fuel": 420,
+              "type": "patrol"
+            },
+            {
+              "cell": 501,
+              "fuel": 416,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 48,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 645,
+              "fuel": 420,
+              "type": "patrol"
+            },
+            {
+              "cell": 408,
+              "fuel": 418,
+              "type": "patrol"
+            },
+            {
+              "cell": 532,
+              "fuel": 414,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 49,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 645,
+              "fuel": 420,
+              "type": "patrol"
+            },
+            {
+              "cell": 441,
+              "fuel": 416,
+              "type": "patrol"
+            },
+            {
+              "cell": 564,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 50,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 644,
+              "fuel": 418,
+              "type": "patrol"
+            },
+            {
+              "cell": 441,
+              "fuel": 416,
+              "type": "patrol"
+            },
+            {
+              "cell": 596,
+              "fuel": 410,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 51,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 644,
+              "fuel": 418,
+              "type": "patrol"
+            },
+            {
+              "cell": 441,
+              "fuel": 416,
+              "type": "patrol"
+            },
+            {
+              "cell": 596,
+              "fuel": 410,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 15,
+          "types": 15
+        },
+        {
+          "step": 52,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 612,
+              "fuel": 417,
+              "type": "patrol"
+            },
+            {
+              "cell": 473,
+              "fuel": 414,
+              "type": "patrol"
+            },
+            {
+              "cell": 629,
+              "fuel": 409,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            612,
+            473
+          ],
+          "servings": 17,
+          "types": 17
+        },
+        {
+          "step": 53,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 612,
+              "fuel": 417,
+              "type": "patrol"
+            },
+            {
+              "cell": 473,
+              "fuel": 414,
+              "type": "patrol"
+            },
+            {
+              "cell": 661,
+              "fuel": 407,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 17,
+          "types": 17
+        },
+        {
+          "step": 54,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 580,
+              "fuel": 416,
+              "type": "patrol"
+            },
+            {
+              "cell": 442,
+              "fuel": 413,
+              "type": "patrol"
+            },
+            {
+              "cell": 694,
+              "fuel": 405,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 17,
+          "types": 17
+        },
+        {
+          "step": 55,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 548,
+              "fuel": 414,
+              "type": "patrol"
+            },
+            {
+              "cell": 410,
+              "fuel": 411,
+              "type": "patrol"
+            },
+            {
+              "cell": 695,
+              "fuel": 403,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 17,
+          "types": 17
+        },
+        {
+          "step": 56,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 516,
+              "fuel": 412,
+              "type": "patrol"
+            },
+            {
+              "cell": 378,
+              "fuel": 409,
+              "type": "patrol"
+            },
+            {
+              "cell": 727,
+              "fuel": 401,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            516
+          ],
+          "servings": 18,
+          "types": 18
+        },
+        {
+          "step": 57,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 516,
+              "fuel": 412,
+              "type": "patrol"
+            },
+            {
+              "cell": 346,
+              "fuel": 407,
+              "type": "patrol"
+            },
+            {
+              "cell": 728,
+              "fuel": 399,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 18,
+          "types": 18
+        },
+        {
+          "step": 58,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 548,
+              "fuel": 411,
+              "type": "patrol"
+            },
+            {
+              "cell": 347,
+              "fuel": 405,
+              "type": "patrol"
+            },
+            {
+              "cell": 729,
+              "fuel": 397,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 18,
+          "types": 18
+        },
+        {
+          "step": 59,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 547,
+              "fuel": 409,
+              "type": "patrol"
+            },
+            {
+              "cell": 316,
+              "fuel": 403,
+              "type": "patrol"
+            },
+            {
+              "cell": 730,
+              "fuel": 395,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 18,
+          "types": 18
+        },
+        {
+          "step": 60,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 547,
+              "fuel": 409,
+              "type": "patrol"
+            },
+            {
+              "cell": 316,
+              "fuel": 403,
+              "type": "patrol"
+            },
+            {
+              "cell": 731,
+              "fuel": 393,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            731
+          ],
+          "servings": 19,
+          "types": 19
+        },
+        {
+          "step": 61,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 547,
+              "fuel": 409,
+              "type": "patrol"
+            },
+            {
+              "cell": 284,
+              "fuel": 402,
+              "type": "patrol"
+            },
+            {
+              "cell": 731,
+              "fuel": 393,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 19,
+          "types": 19
+        },
+        {
+          "step": 62,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 578,
+              "fuel": 407,
+              "type": "patrol"
+            },
+            {
+              "cell": 252,
+              "fuel": 400,
+              "type": "patrol"
+            },
+            {
+              "cell": 732,
+              "fuel": 392,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 19,
+          "types": 19
+        },
+        {
+          "step": 63,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 610,
+              "fuel": 405,
+              "type": "patrol"
+            },
+            {
+              "cell": 220,
+              "fuel": 398,
+              "type": "patrol"
+            },
+            {
+              "cell": 733,
+              "fuel": 390,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            610
+          ],
+          "servings": 20,
+          "types": 19
+        },
+        {
+          "step": 64,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 610,
+              "fuel": 405,
+              "type": "patrol"
+            },
+            {
+              "cell": 221,
+              "fuel": 396,
+              "type": "patrol"
+            },
+            {
+              "cell": 733,
+              "fuel": 390,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 20,
+          "types": 19
+        },
+        {
+          "step": 65,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 611,
+              "fuel": 404,
+              "type": "patrol"
+            },
+            {
+              "cell": 190,
+              "fuel": 394,
+              "type": "patrol"
+            },
+            {
+              "cell": 733,
+              "fuel": 390,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 20,
+          "types": 19
+        },
+        {
+          "step": 66,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 611,
+              "fuel": 404,
+              "type": "patrol"
+            },
+            {
+              "cell": 158,
+              "fuel": 392,
+              "type": "patrol"
+            },
+            {
+              "cell": 734,
+              "fuel": 388,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            158
+          ],
+          "servings": 21,
+          "types": 20
+        },
+        {
+          "step": 67,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 612,
+              "fuel": 403,
+              "type": "patrol"
+            },
+            {
+              "cell": 158,
+              "fuel": 392,
+              "type": "patrol"
+            },
+            {
+              "cell": 703,
+              "fuel": 386,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            703
+          ],
+          "servings": 22,
+          "types": 20
+        },
+        {
+          "step": 68,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 612,
+              "fuel": 403,
+              "type": "patrol"
+            },
+            {
+              "cell": 190,
+              "fuel": 391,
+              "type": "patrol"
+            },
+            {
+              "cell": 703,
+              "fuel": 386,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 22,
+          "types": 20
+        },
+        {
+          "step": 69,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 580,
+              "fuel": 402,
+              "type": "patrol"
+            },
+            {
+              "cell": 221,
+              "fuel": 389,
+              "type": "patrol"
+            },
+            {
+              "cell": 702,
+              "fuel": 385,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 22,
+          "types": 20
+        },
+        {
+          "step": 70,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 549,
+              "fuel": 400,
+              "type": "patrol"
+            },
+            {
+              "cell": 220,
+              "fuel": 387,
+              "type": "patrol"
+            },
+            {
+              "cell": 702,
+              "fuel": 385,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 22,
+          "types": 20
+        },
+        {
+          "step": 71,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 549,
+              "fuel": 400,
+              "type": "patrol"
+            },
+            {
+              "cell": 219,
+              "fuel": 385,
+              "type": "patrol"
+            },
+            {
+              "cell": 702,
+              "fuel": 385,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            219
+          ],
+          "servings": 23,
+          "types": 20
+        },
+        {
+          "step": 72,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 550,
+              "fuel": 399,
+              "type": "patrol"
+            },
+            {
+              "cell": 219,
+              "fuel": 385,
+              "type": "patrol"
+            },
+            {
+              "cell": 701,
+              "fuel": 383,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 23,
+          "types": 20
+        },
+        {
+          "step": 73,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 551,
+              "fuel": 397,
+              "type": "patrol"
+            },
+            {
+              "cell": 218,
+              "fuel": 384,
+              "type": "patrol"
+            },
+            {
+              "cell": 701,
+              "fuel": 383,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 23,
+          "types": 20
+        },
+        {
+          "step": 74,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 519,
+              "fuel": 395,
+              "type": "patrol"
+            },
+            {
+              "cell": 217,
+              "fuel": 382,
+              "type": "patrol"
+            },
+            {
+              "cell": 700,
+              "fuel": 382,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 23,
+          "types": 20
+        },
+        {
+          "step": 75,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 519,
+              "fuel": 395,
+              "type": "patrol"
+            },
+            {
+              "cell": 217,
+              "fuel": 382,
+              "type": "patrol"
+            },
+            {
+              "cell": 700,
+              "fuel": 382,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 23,
+          "types": 20
+        },
+        {
+          "step": 76,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 488,
+              "fuel": 394,
+              "type": "patrol"
+            },
+            {
+              "cell": 217,
+              "fuel": 382,
+              "type": "patrol"
+            },
+            {
+              "cell": 699,
+              "fuel": 381,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 23,
+          "types": 20
+        },
+        {
+          "step": 77,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 456,
+              "fuel": 392,
+              "type": "patrol"
+            },
+            {
+              "cell": 249,
+              "fuel": 380,
+              "type": "patrol"
+            },
+            {
+              "cell": 666,
+              "fuel": 379,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 23,
+          "types": 20
+        },
+        {
+          "step": 78,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 456,
+              "fuel": 392,
+              "type": "patrol"
+            },
+            {
+              "cell": 280,
+              "fuel": 378,
+              "type": "patrol"
+            },
+            {
+              "cell": 634,
+              "fuel": 377,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            280
+          ],
+          "servings": 24,
+          "types": 20
+        },
+        {
+          "step": 79,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 456,
+              "fuel": 392,
+              "type": "patrol"
+            },
+            {
+              "cell": 280,
+              "fuel": 378,
+              "type": "patrol"
+            },
+            {
+              "cell": 634,
+              "fuel": 377,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 24,
+          "types": 20
+        },
+        {
+          "step": 80,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 424,
+              "fuel": 390,
+              "type": "patrol"
+            },
+            {
+              "cell": 279,
+              "fuel": 377,
+              "type": "patrol"
+            },
+            {
+              "cell": 602,
+              "fuel": 376,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            424
+          ],
+          "servings": 25,
+          "types": 20
+        },
+        {
+          "step": 81,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 424,
+              "fuel": 390,
+              "type": "patrol"
+            },
+            {
+              "cell": 279,
+              "fuel": 377,
+              "type": "patrol"
+            },
+            {
+              "cell": 570,
+              "fuel": 374,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 25,
+          "types": 20
+        },
+        {
+          "step": 82,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 392,
+              "fuel": 389,
+              "type": "patrol"
+            },
+            {
+              "cell": 247,
+              "fuel": 376,
+              "type": "patrol"
+            },
+            {
+              "cell": 570,
+              "fuel": 374,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 25,
+          "types": 20
+        },
+        {
+          "step": 83,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 360,
+              "fuel": 387,
+              "type": "patrol"
+            },
+            {
+              "cell": 247,
+              "fuel": 376,
+              "type": "patrol"
+            },
+            {
+              "cell": 537,
+              "fuel": 373,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            537
+          ],
+          "servings": 26,
+          "types": 20
+        },
+        {
+          "step": 84,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 328,
+              "fuel": 385,
+              "type": "patrol"
+            },
+            {
+              "cell": 214,
+              "fuel": 375,
+              "type": "patrol"
+            },
+            {
+              "cell": 537,
+              "fuel": 373,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 26,
+          "types": 20
+        },
+        {
+          "step": 85,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 328,
+              "fuel": 385,
+              "type": "patrol"
+            },
+            {
+              "cell": 214,
+              "fuel": 375,
+              "type": "patrol"
+            },
+            {
+              "cell": 506,
+              "fuel": 372,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            506
+          ],
+          "servings": 27,
+          "types": 20
+        },
+        {
+          "step": 86,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 328,
+              "fuel": 385,
+              "type": "patrol"
+            },
+            {
+              "cell": 213,
+              "fuel": 374,
+              "type": "patrol"
+            },
+            {
+              "cell": 506,
+              "fuel": 372,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 27,
+          "types": 20
+        },
+        {
+          "step": 87,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 329,
+              "fuel": 383,
+              "type": "patrol"
+            },
+            {
+              "cell": 212,
+              "fuel": 372,
+              "type": "patrol"
+            },
+            {
+              "cell": 473,
+              "fuel": 371,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            473
+          ],
+          "servings": 28,
+          "types": 20
+        },
+        {
+          "step": 88,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 329,
+              "fuel": 383,
+              "type": "patrol"
+            },
+            {
+              "cell": 211,
+              "fuel": 370,
+              "type": "patrol"
+            },
+            {
+              "cell": 473,
+              "fuel": 371,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            211
+          ],
+          "servings": 29,
+          "types": 20
+        },
+        {
+          "step": 89,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 298,
+              "fuel": 382,
+              "type": "patrol"
+            },
+            {
+              "cell": 211,
+              "fuel": 370,
+              "type": "patrol"
+            },
+            {
+              "cell": 442,
+              "fuel": 370,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 29,
+          "types": 20
+        },
+        {
+          "step": 90,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 266,
+              "fuel": 380,
+              "type": "patrol"
+            },
+            {
+              "cell": 179,
+              "fuel": 369,
+              "type": "patrol"
+            },
+            {
+              "cell": 410,
+              "fuel": 368,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 29,
+          "types": 20
+        },
+        {
+          "step": 91,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 367,
+              "type": "patrol"
+            },
+            {
+              "cell": 378,
+              "fuel": 366,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            234
+          ],
+          "servings": 30,
+          "types": 20
+        },
+        {
+          "step": 92,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 367,
+              "type": "patrol"
+            },
+            {
+              "cell": 346,
+              "fuel": 364,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 30,
+          "types": 20
+        },
+        {
+          "step": 93,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 202,
+              "fuel": 467,
+              "type": "patrol"
+            },
+            {
+              "cell": 116,
+              "fuel": 366,
+              "type": "patrol"
+            },
+            {
+              "cell": 347,
+              "fuel": 362,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            202
+          ],
+          "servings": 31,
+          "types": 20
+        },
+        {
+          "step": 94,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 202,
+              "fuel": 467,
+              "type": "patrol"
+            },
+            {
+              "cell": 83,
+              "fuel": 364,
+              "type": "patrol"
+            },
+            {
+              "cell": 316,
+              "fuel": 360,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            83
+          ],
+          "servings": 32,
+          "types": 20
+        },
+        {
+          "step": 95,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 171,
+              "fuel": 466,
+              "type": "patrol"
+            },
+            {
+              "cell": 83,
+              "fuel": 364,
+              "type": "patrol"
+            },
+            {
+              "cell": 316,
+              "fuel": 360,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 32,
+          "types": 20
+        },
+        {
+          "step": 96,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 138,
+              "fuel": 464,
+              "type": "patrol"
+            },
+            {
+              "cell": 116,
+              "fuel": 363,
+              "type": "patrol"
+            },
+            {
+              "cell": 284,
+              "fuel": 359,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 32,
+          "types": 20
+        },
+        {
+          "step": 97,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 138,
+              "fuel": 464,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 361,
+              "type": "patrol"
+            },
+            {
+              "cell": 252,
+              "fuel": 357,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 32,
+          "types": 20
+        },
+        {
+          "step": 98,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 106,
+              "fuel": 463,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 361,
+              "type": "patrol"
+            },
+            {
+              "cell": 219,
+              "fuel": 355,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            106,
+            219
+          ],
+          "servings": 34,
+          "types": 20
+        },
+        {
+          "step": 99,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 106,
+              "fuel": 463,
+              "type": "patrol"
+            },
+            {
+              "cell": 180,
+              "fuel": 360,
+              "type": "patrol"
+            },
+            {
+              "cell": 219,
+              "fuel": 355,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 34,
+          "types": 20
+        },
+        {
+          "step": 100,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 105,
+              "fuel": 462,
+              "type": "patrol"
+            },
+            {
+              "cell": 212,
+              "fuel": 358,
+              "type": "patrol"
+            },
+            {
+              "cell": 220,
+              "fuel": 354,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 34,
+          "types": 20
+        },
+        {
+          "step": 101,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 72,
+              "fuel": 460,
+              "type": "patrol"
+            },
+            {
+              "cell": 245,
+              "fuel": 356,
+              "type": "patrol"
+            },
+            {
+              "cell": 221,
+              "fuel": 352,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            72
+          ],
+          "servings": 35,
+          "types": 20
+        },
+        {
+          "step": 102,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 72,
+              "fuel": 460,
+              "type": "patrol"
+            },
+            {
+              "cell": 245,
+              "fuel": 356,
+              "type": "patrol"
+            },
+            {
+              "cell": 190,
+              "fuel": 350,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 35,
+          "types": 20
+        },
+        {
+          "step": 103,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 40,
+              "fuel": 459,
+              "type": "patrol"
+            },
+            {
+              "cell": 277,
+              "fuel": 355,
+              "type": "patrol"
+            },
+            {
+              "cell": 158,
+              "fuel": 348,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            158
+          ],
+          "servings": 36,
+          "types": 20
+        },
+        {
+          "step": 104,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 40,
+              "fuel": 459,
+              "type": "patrol"
+            },
+            {
+              "cell": 277,
+              "fuel": 355,
+              "type": "patrol"
+            },
+            {
+              "cell": 158,
+              "fuel": 348,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 36,
+          "types": 20
+        },
+        {
+          "step": 105,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 7,
+              "fuel": 458,
+              "type": "patrol"
+            },
+            {
+              "cell": 277,
+              "fuel": 355,
+              "type": "patrol"
+            },
+            {
+              "cell": 190,
+              "fuel": 347,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 36,
+          "types": 20
+        },
+        {
+          "step": 106,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 6,
+              "fuel": 456,
+              "type": "patrol"
+            },
+            {
+              "cell": 310,
+              "fuel": 353,
+              "type": "patrol"
+            },
+            {
+              "cell": 221,
+              "fuel": 345,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 36,
+          "types": 20
+        },
+        {
+          "step": 107,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 5,
+              "fuel": 454,
+              "type": "patrol"
+            },
+            {
+              "cell": 342,
+              "fuel": 351,
+              "type": "patrol"
+            },
+            {
+              "cell": 220,
+              "fuel": 343,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            5
+          ],
+          "servings": 37,
+          "types": 20
+        },
+        {
+          "step": 108,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 5,
+              "fuel": 454,
+              "type": "patrol"
+            },
+            {
+              "cell": 342,
+              "fuel": 351,
+              "type": "patrol"
+            },
+            {
+              "cell": 219,
+              "fuel": 341,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 37,
+          "types": 20
+        },
+        {
+          "step": 109,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 37,
+              "fuel": 453,
+              "type": "patrol"
+            },
+            {
+              "cell": 342,
+              "fuel": 351,
+              "type": "patrol"
+            },
+            {
+              "cell": 219,
+              "fuel": 341,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 37,
+          "types": 20
+        },
+        {
+          "step": 110,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 37,
+              "fuel": 453,
+              "type": "patrol"
+            },
+            {
+              "cell": 374,
+              "fuel": 349,
+              "type": "patrol"
+            },
+            {
+              "cell": 218,
+              "fuel": 340,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 37,
+          "types": 20
+        },
+        {
+          "step": 111,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 36,
+              "fuel": 452,
+              "type": "patrol"
+            },
+            {
+              "cell": 405,
+              "fuel": 347,
+              "type": "patrol"
+            },
+            {
+              "cell": 217,
+              "fuel": 338,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            36
+          ],
+          "servings": 38,
+          "types": 20
+        },
+        {
+          "step": 112,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 36,
+              "fuel": 452,
+              "type": "patrol"
+            },
+            {
+              "cell": 437,
+              "fuel": 345,
+              "type": "patrol"
+            },
+            {
+              "cell": 217,
+              "fuel": 338,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            437
+          ],
+          "servings": 39,
+          "types": 20
+        },
+        {
+          "step": 113,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 37,
+              "fuel": 451,
+              "type": "patrol"
+            },
+            {
+              "cell": 437,
+              "fuel": 345,
+              "type": "patrol"
+            },
+            {
+              "cell": 217,
+              "fuel": 338,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 39,
+          "types": 20
+        },
+        {
+          "step": 114,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 37,
+              "fuel": 451,
+              "type": "patrol"
+            },
+            {
+              "cell": 468,
+              "fuel": 344,
+              "type": "patrol"
+            },
+            {
+              "cell": 249,
+              "fuel": 336,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 39,
+          "types": 20
+        },
+        {
+          "step": 115,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 5,
+              "fuel": 450,
+              "type": "patrol"
+            },
+            {
+              "cell": 501,
+              "fuel": 342,
+              "type": "patrol"
+            },
+            {
+              "cell": 280,
+              "fuel": 334,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            280
+          ],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 116,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 5,
+              "fuel": 450,
+              "type": "patrol"
+            },
+            {
+              "cell": 532,
+              "fuel": 340,
+              "type": "patrol"
+            },
+            {
+              "cell": 280,
+              "fuel": 334,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 117,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 6,
+              "fuel": 449,
+              "type": "patrol"
+            },
+            {
+              "cell": 564,
+              "fuel": 338,
+              "type": "patrol"
+            },
+            {
+              "cell": 279,
+              "fuel": 333,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 118,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 7,
+              "fuel": 447,
+              "type": "patrol"
+            },
+            {
+              "cell": 595,
+              "fuel": 336,
+              "type": "patrol"
+            },
+            {
+              "cell": 279,
+              "fuel": 333,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 119,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 40,
+              "fuel": 445,
+              "type": "patrol"
+            },
+            {
+              "cell": 627,
+              "fuel": 334,
+              "type": "patrol"
+            },
+            {
+              "cell": 247,
+              "fuel": 332,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 120,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 40,
+              "fuel": 445,
+              "type": "patrol"
+            },
+            {
+              "cell": 627,
+              "fuel": 334,
+              "type": "patrol"
+            },
+            {
+              "cell": 247,
+              "fuel": 332,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 121,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 41,
+              "fuel": 444,
+              "type": "patrol"
+            },
+            {
+              "cell": 627,
+              "fuel": 334,
+              "type": "patrol"
+            },
+            {
+              "cell": 214,
+              "fuel": 331,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 122,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 41,
+              "fuel": 444,
+              "type": "patrol"
+            },
+            {
+              "cell": 658,
+              "fuel": 332,
+              "type": "patrol"
+            },
+            {
+              "cell": 214,
+              "fuel": 331,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 123,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 42,
+              "fuel": 443,
+              "type": "patrol"
+            },
+            {
+              "cell": 690,
+              "fuel": 330,
+              "type": "patrol"
+            },
+            {
+              "cell": 213,
+              "fuel": 330,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 40,
+          "types": 20
+        },
+        {
+          "step": 124,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 74,
+              "fuel": 441,
+              "type": "patrol"
+            },
+            {
+              "cell": 689,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 212,
+              "fuel": 328,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            689
+          ],
+          "servings": 41,
+          "types": 20
+        },
+        {
+          "step": 125,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 75,
+              "fuel": 439,
+              "type": "patrol"
+            },
+            {
+              "cell": 689,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 211,
+              "fuel": 326,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            211
+          ],
+          "servings": 42,
+          "types": 20
+        },
+        {
+          "step": 126,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 75,
+              "fuel": 439,
+              "type": "patrol"
+            },
+            {
+              "cell": 688,
+              "fuel": 327,
+              "type": "patrol"
+            },
+            {
+              "cell": 211,
+              "fuel": 326,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 42,
+          "types": 20
+        },
+        {
+          "step": 127,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 76,
+              "fuel": 438,
+              "type": "patrol"
+            },
+            {
+              "cell": 719,
+              "fuel": 325,
+              "type": "patrol"
+            },
+            {
+              "cell": 179,
+              "fuel": 325,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            719
+          ],
+          "servings": 43,
+          "types": 20
+        },
+        {
+          "step": 128,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 77,
+              "fuel": 436,
+              "type": "patrol"
+            },
+            {
+              "cell": 719,
+              "fuel": 325,
+              "type": "patrol"
+            },
+            {
+              "cell": 178,
+              "fuel": 323,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            178
+          ],
+          "servings": 44,
+          "types": 20
+        },
+        {
+          "step": 129,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 78,
+              "fuel": 434,
+              "type": "patrol"
+            },
+            {
+              "cell": 718,
+              "fuel": 324,
+              "type": "patrol"
+            },
+            {
+              "cell": 178,
+              "fuel": 323,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 44,
+          "types": 20
+        },
+        {
+          "step": 130,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 78,
+              "fuel": 434,
+              "type": "patrol"
+            },
+            {
+              "cell": 717,
+              "fuel": 322,
+              "type": "patrol"
+            },
+            {
+              "cell": 179,
+              "fuel": 322,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            717
+          ],
+          "servings": 45,
+          "types": 20
+        },
+        {
+          "step": 131,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 78,
+              "fuel": 434,
+              "type": "patrol"
+            },
+            {
+              "cell": 717,
+              "fuel": 322,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 320,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 45,
+          "types": 20
+        },
+        {
+          "step": 132,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 111,
+              "fuel": 432,
+              "type": "patrol"
+            },
+            {
+              "cell": 716,
+              "fuel": 321,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 320,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 45,
+          "types": 20
+        },
+        {
+          "step": 133,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 112,
+              "fuel": 430,
+              "type": "patrol"
+            },
+            {
+              "cell": 748,
+              "fuel": 319,
+              "type": "patrol"
+            },
+            {
+              "cell": 116,
+              "fuel": 319,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 45,
+          "types": 20
+        },
+        {
+          "step": 134,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 144,
+              "fuel": 428,
+              "type": "patrol"
+            },
+            {
+              "cell": 779,
+              "fuel": 317,
+              "type": "patrol"
+            },
+            {
+              "cell": 83,
+              "fuel": 317,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            83
+          ],
+          "servings": 46,
+          "types": 20
+        },
+        {
+          "step": 135,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 177,
+              "fuel": 426,
+              "type": "patrol"
+            },
+            {
+              "cell": 811,
+              "fuel": 315,
+              "type": "patrol"
+            },
+            {
+              "cell": 83,
+              "fuel": 317,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 46,
+          "types": 20
+        },
+        {
+          "step": 136,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 177,
+              "fuel": 426,
+              "type": "patrol"
+            },
+            {
+              "cell": 842,
+              "fuel": 313,
+              "type": "patrol"
+            },
+            {
+              "cell": 116,
+              "fuel": 316,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 46,
+          "types": 20
+        },
+        {
+          "step": 137,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 178,
+              "fuel": 425,
+              "type": "patrol"
+            },
+            {
+              "cell": 841,
+              "fuel": 311,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 314,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            178
+          ],
+          "servings": 47,
+          "types": 20
+        },
+        {
+          "step": 138,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 178,
+              "fuel": 425,
+              "type": "patrol"
+            },
+            {
+              "cell": 841,
+              "fuel": 311,
+              "type": "patrol"
+            },
+            {
+              "cell": 147,
+              "fuel": 314,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 47,
+          "types": 20
+        },
+        {
+          "step": 139,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 179,
+              "fuel": 424,
+              "type": "patrol"
+            },
+            {
+              "cell": 840,
+              "fuel": 310,
+              "type": "patrol"
+            },
+            {
+              "cell": 179,
+              "fuel": 313,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 47,
+          "types": 20
+        },
+        {
+          "step": 140,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 211,
+              "fuel": 422,
+              "type": "patrol"
+            },
+            {
+              "cell": 872,
+              "fuel": 308,
+              "type": "patrol"
+            },
+            {
+              "cell": 178,
+              "fuel": 311,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            211,
+            872
+          ],
+          "servings": 49,
+          "types": 20
+        },
+        {
+          "step": 141,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 211,
+              "fuel": 422,
+              "type": "patrol"
+            },
+            {
+              "cell": 872,
+              "fuel": 308,
+              "type": "patrol"
+            },
+            {
+              "cell": 178,
+              "fuel": 311,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 49,
+          "types": 20
+        },
+        {
+          "step": 142,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 179,
+              "fuel": 421,
+              "type": "patrol"
+            },
+            {
+              "cell": 903,
+              "fuel": 307,
+              "type": "patrol"
+            },
+            {
+              "cell": 177,
+              "fuel": 310,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 49,
+          "types": 20
+        },
+        {
+          "step": 143,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 147,
+              "fuel": 419,
+              "type": "patrol"
+            },
+            {
+              "cell": 902,
+              "fuel": 305,
+              "type": "patrol"
+            },
+            {
+              "cell": 177,
+              "fuel": 310,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            902
+          ],
+          "servings": 50,
+          "types": 20
+        },
+        {
+          "step": 144,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 147,
+              "fuel": 419,
+              "type": "patrol"
+            },
+            {
+              "cell": 902,
+              "fuel": 305,
+              "type": "patrol"
+            },
+            {
+              "cell": 176,
+              "fuel": 309,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 50,
+          "types": 20
+        },
+        {
+          "step": 145,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 116,
+              "fuel": 418,
+              "type": "patrol"
+            },
+            {
+              "cell": 901,
+              "fuel": 304,
+              "type": "patrol"
+            },
+            {
+              "cell": 176,
+              "fuel": 309,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 50,
+          "types": 20
+        },
+        {
+          "step": 146,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 83,
+              "fuel": 416,
+              "type": "patrol"
+            },
+            {
+              "cell": 933,
+              "fuel": 302,
+              "type": "patrol"
+            },
+            {
+              "cell": 175,
+              "fuel": 308,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            83
+          ],
+          "servings": 51,
+          "types": 20
+        },
+        {
+          "step": 147,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 83,
+              "fuel": 416,
+              "type": "patrol"
+            },
+            {
+              "cell": 933,
+              "fuel": 302,
+              "type": "patrol"
+            },
+            {
+              "cell": 175,
+              "fuel": 308,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 51,
+          "types": 20
+        },
+        {
+          "step": 148,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 116,
+              "fuel": 415,
+              "type": "patrol"
+            },
+            {
+              "cell": 933,
+              "fuel": 302,
+              "type": "patrol"
+            },
+            {
+              "cell": 174,
+              "fuel": 307,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 51,
+          "types": 20
+        },
+        {
+          "step": 149,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 117,
+              "fuel": 413,
+              "type": "patrol"
+            },
+            {
+              "cell": 932,
+              "fuel": 300,
+              "type": "patrol"
+            },
+            {
+              "cell": 173,
+              "fuel": 305,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 51,
+          "types": 20
+        },
+        {
+          "step": 150,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 149,
+              "fuel": 411,
+              "type": "patrol"
+            },
+            {
+              "cell": 899,
+              "fuel": 298,
+              "type": "patrol"
+            },
+            {
+              "cell": 172,
+              "fuel": 303,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            899
+          ],
+          "servings": 52,
+          "types": 20
+        },
+        {
+          "step": 151,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 149,
+              "fuel": 411,
+              "type": "patrol"
+            },
+            {
+              "cell": 899,
+              "fuel": 298,
+              "type": "patrol"
+            },
+            {
+              "cell": 171,
+              "fuel": 301,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 52,
+          "types": 20
+        },
+        {
+          "step": 152,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 149,
+              "fuel": 411,
+              "type": "patrol"
+            },
+            {
+              "cell": 867,
+              "fuel": 297,
+              "type": "patrol"
+            },
+            {
+              "cell": 202,
+              "fuel": 299,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            202
+          ],
+          "servings": 53,
+          "types": 20
+        },
+        {
+          "step": 153,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 182,
+              "fuel": 409,
+              "type": "patrol"
+            },
+            {
+              "cell": 866,
+              "fuel": 295,
+              "type": "patrol"
+            },
+            {
+              "cell": 202,
+              "fuel": 299,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 53,
+          "types": 20
+        },
+        {
+          "step": 154,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 214,
+              "fuel": 407,
+              "type": "patrol"
+            },
+            {
+              "cell": 897,
+              "fuel": 293,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            234
+          ],
+          "servings": 54,
+          "types": 20
+        },
+        {
+          "step": 155,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 214,
+              "fuel": 407,
+              "type": "patrol"
+            },
+            {
+              "cell": 897,
+              "fuel": 293,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 54,
+          "types": 20
+        },
+        {
+          "step": 156,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 247,
+              "fuel": 406,
+              "type": "patrol"
+            },
+            {
+              "cell": 929,
+              "fuel": 292,
+              "type": "patrol"
+            },
+            {
+              "cell": 201,
+              "fuel": 467,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 54,
+          "types": 20
+        },
+        {
+          "step": 157,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 247,
+              "fuel": 406,
+              "type": "patrol"
+            },
+            {
+              "cell": 928,
+              "fuel": 290,
+              "type": "patrol"
+            },
+            {
+              "cell": 201,
+              "fuel": 467,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            928
+          ],
+          "servings": 55,
+          "types": 20
+        },
+        {
+          "step": 158,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 279,
+              "fuel": 405,
+              "type": "patrol"
+            },
+            {
+              "cell": 928,
+              "fuel": 290,
+              "type": "patrol"
+            },
+            {
+              "cell": 169,
+              "fuel": 466,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 55,
+          "types": 20
+        },
+        {
+          "step": 159,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 279,
+              "fuel": 405,
+              "type": "patrol"
+            },
+            {
+              "cell": 929,
+              "fuel": 289,
+              "type": "patrol"
+            },
+            {
+              "cell": 137,
+              "fuel": 464,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 55,
+          "types": 20
+        },
+        {
+          "step": 160,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 280,
+              "fuel": 404,
+              "type": "patrol"
+            },
+            {
+              "cell": 897,
+              "fuel": 287,
+              "type": "patrol"
+            },
+            {
+              "cell": 137,
+              "fuel": 464,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            280
+          ],
+          "servings": 56,
+          "types": 20
+        },
+        {
+          "step": 161,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 280,
+              "fuel": 404,
+              "type": "patrol"
+            },
+            {
+              "cell": 897,
+              "fuel": 287,
+              "type": "patrol"
+            },
+            {
+              "cell": 106,
+              "fuel": 463,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            106
+          ],
+          "servings": 57,
+          "types": 20
+        },
+        {
+          "step": 162,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 249,
+              "fuel": 403,
+              "type": "patrol"
+            },
+            {
+              "cell": 866,
+              "fuel": 286,
+              "type": "patrol"
+            },
+            {
+              "cell": 106,
+              "fuel": 463,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 57,
+          "types": 20
+        },
+        {
+          "step": 163,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 217,
+              "fuel": 401,
+              "type": "patrol"
+            },
+            {
+              "cell": 834,
+              "fuel": 284,
+              "type": "patrol"
+            },
+            {
+              "cell": 105,
+              "fuel": 462,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 57,
+          "types": 20
+        },
+        {
+          "step": 164,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 217,
+              "fuel": 401,
+              "type": "patrol"
+            },
+            {
+              "cell": 834,
+              "fuel": 284,
+              "type": "patrol"
+            },
+            {
+              "cell": 72,
+              "fuel": 460,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            72
+          ],
+          "servings": 58,
+          "types": 20
+        },
+        {
+          "step": 165,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 217,
+              "fuel": 401,
+              "type": "patrol"
+            },
+            {
+              "cell": 803,
+              "fuel": 283,
+              "type": "patrol"
+            },
+            {
+              "cell": 72,
+              "fuel": 460,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 58,
+          "types": 20
+        },
+        {
+          "step": 166,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 218,
+              "fuel": 399,
+              "type": "patrol"
+            },
+            {
+              "cell": 804,
+              "fuel": 281,
+              "type": "patrol"
+            },
+            {
+              "cell": 40,
+              "fuel": 459,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 58,
+          "types": 20
+        },
+        {
+          "step": 167,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 219,
+              "fuel": 397,
+              "type": "patrol"
+            },
+            {
+              "cell": 804,
+              "fuel": 281,
+              "type": "patrol"
+            },
+            {
+              "cell": 40,
+              "fuel": 459,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            219
+          ],
+          "servings": 59,
+          "types": 20
+        },
+        {
+          "step": 168,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 219,
+              "fuel": 397,
+              "type": "patrol"
+            },
+            {
+              "cell": 804,
+              "fuel": 281,
+              "type": "patrol"
+            },
+            {
+              "cell": 7,
+              "fuel": 458,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 59,
+          "types": 20
+        },
+        {
+          "step": 169,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 220,
+              "fuel": 396,
+              "type": "patrol"
+            },
+            {
+              "cell": 805,
+              "fuel": 279,
+              "type": "patrol"
+            },
+            {
+              "cell": 6,
+              "fuel": 456,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 59,
+          "types": 20
+        },
+        {
+          "step": 170,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 221,
+              "fuel": 394,
+              "type": "patrol"
+            },
+            {
+              "cell": 837,
+              "fuel": 277,
+              "type": "patrol"
+            },
+            {
+              "cell": 5,
+              "fuel": 454,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            837,
+            5
+          ],
+          "servings": 61,
+          "types": 20
+        },
+        {
+          "step": 171,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 190,
+              "fuel": 392,
+              "type": "patrol"
+            },
+            {
+              "cell": 837,
+              "fuel": 277,
+              "type": "patrol"
+            },
+            {
+              "cell": 5,
+              "fuel": 454,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 61,
+          "types": 20
+        },
+        {
+          "step": 172,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 158,
+              "fuel": 390,
+              "type": "patrol"
+            },
+            {
+              "cell": 806,
+              "fuel": 276,
+              "type": "patrol"
+            },
+            {
+              "cell": 37,
+              "fuel": 453,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            158
+          ],
+          "servings": 62,
+          "types": 20
+        },
+        {
+          "step": 173,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 158,
+              "fuel": 390,
+              "type": "patrol"
+            },
+            {
+              "cell": 806,
+              "fuel": 276,
+              "type": "patrol"
+            },
+            {
+              "cell": 37,
+              "fuel": 453,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 62,
+          "types": 20
+        },
+        {
+          "step": 174,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 190,
+              "fuel": 389,
+              "type": "patrol"
+            },
+            {
+              "cell": 806,
+              "fuel": 276,
+              "type": "patrol"
+            },
+            {
+              "cell": 36,
+              "fuel": 452,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            36
+          ],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 175,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 221,
+              "fuel": 387,
+              "type": "patrol"
+            },
+            {
+              "cell": 774,
+              "fuel": 274,
+              "type": "patrol"
+            },
+            {
+              "cell": 36,
+              "fuel": 452,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 176,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 220,
+              "fuel": 385,
+              "type": "patrol"
+            },
+            {
+              "cell": 774,
+              "fuel": 274,
+              "type": "patrol"
+            },
+            {
+              "cell": 68,
+              "fuel": 451,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 177,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 252,
+              "fuel": 383,
+              "type": "patrol"
+            },
+            {
+              "cell": 742,
+              "fuel": 273,
+              "type": "patrol"
+            },
+            {
+              "cell": 68,
+              "fuel": 451,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 178,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 284,
+              "fuel": 381,
+              "type": "patrol"
+            },
+            {
+              "cell": 742,
+              "fuel": 273,
+              "type": "patrol"
+            },
+            {
+              "cell": 68,
+              "fuel": 451,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 179,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 316,
+              "fuel": 379,
+              "type": "patrol"
+            },
+            {
+              "cell": 742,
+              "fuel": 273,
+              "type": "patrol"
+            },
+            {
+              "cell": 101,
+              "fuel": 449,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 180,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 316,
+              "fuel": 379,
+              "type": "patrol"
+            },
+            {
+              "cell": 710,
+              "fuel": 271,
+              "type": "patrol"
+            },
+            {
+              "cell": 133,
+              "fuel": 447,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 181,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 347,
+              "fuel": 378,
+              "type": "patrol"
+            },
+            {
+              "cell": 678,
+              "fuel": 269,
+              "type": "patrol"
+            },
+            {
+              "cell": 133,
+              "fuel": 447,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 182,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 346,
+              "fuel": 376,
+              "type": "patrol"
+            },
+            {
+              "cell": 645,
+              "fuel": 267,
+              "type": "patrol"
+            },
+            {
+              "cell": 133,
+              "fuel": 447,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 183,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 378,
+              "fuel": 374,
+              "type": "patrol"
+            },
+            {
+              "cell": 645,
+              "fuel": 267,
+              "type": "patrol"
+            },
+            {
+              "cell": 166,
+              "fuel": 445,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 184,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 410,
+              "fuel": 372,
+              "type": "patrol"
+            },
+            {
+              "cell": 645,
+              "fuel": 267,
+              "type": "patrol"
+            },
+            {
+              "cell": 198,
+              "fuel": 443,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 185,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 442,
+              "fuel": 370,
+              "type": "patrol"
+            },
+            {
+              "cell": 644,
+              "fuel": 265,
+              "type": "patrol"
+            },
+            {
+              "cell": 231,
+              "fuel": 441,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 63,
+          "types": 20
+        },
+        {
+          "step": 186,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 473,
+              "fuel": 368,
+              "type": "patrol"
+            },
+            {
+              "cell": 644,
+              "fuel": 265,
+              "type": "patrol"
+            },
+            {
+              "cell": 262,
+              "fuel": 439,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            473
+          ],
+          "servings": 64,
+          "types": 20
+        },
+        {
+          "step": 187,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 473,
+              "fuel": 368,
+              "type": "patrol"
+            },
+            {
+              "cell": 612,
+              "fuel": 264,
+              "type": "patrol"
+            },
+            {
+              "cell": 262,
+              "fuel": 439,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            612
+          ],
+          "servings": 65,
+          "types": 20
+        },
+        {
+          "step": 188,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 506,
+              "fuel": 367,
+              "type": "patrol"
+            },
+            {
+              "cell": 612,
+              "fuel": 264,
+              "type": "patrol"
+            },
+            {
+              "cell": 294,
+              "fuel": 438,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            506
+          ],
+          "servings": 66,
+          "types": 20
+        },
+        {
+          "step": 189,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 506,
+              "fuel": 367,
+              "type": "patrol"
+            },
+            {
+              "cell": 611,
+              "fuel": 263,
+              "type": "patrol"
+            },
+            {
+              "cell": 326,
+              "fuel": 436,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 66,
+          "types": 20
+        },
+        {
+          "step": 190,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 537,
+              "fuel": 366,
+              "type": "patrol"
+            },
+            {
+              "cell": 611,
+              "fuel": 263,
+              "type": "patrol"
+            },
+            {
+              "cell": 359,
+              "fuel": 434,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            537
+          ],
+          "servings": 67,
+          "types": 20
+        },
+        {
+          "step": 191,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 537,
+              "fuel": 366,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 262,
+              "type": "patrol"
+            },
+            {
+              "cell": 391,
+              "fuel": 432,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            610
+          ],
+          "servings": 68,
+          "types": 20
+        },
+        {
+          "step": 192,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 570,
+              "fuel": 365,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 262,
+              "type": "patrol"
+            },
+            {
+              "cell": 391,
+              "fuel": 432,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 68,
+          "types": 20
+        },
+        {
+          "step": 193,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 570,
+              "fuel": 365,
+              "type": "patrol"
+            },
+            {
+              "cell": 578,
+              "fuel": 261,
+              "type": "patrol"
+            },
+            {
+              "cell": 424,
+              "fuel": 431,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            424
+          ],
+          "servings": 69,
+          "types": 20
+        },
+        {
+          "step": 194,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 602,
+              "fuel": 364,
+              "type": "patrol"
+            },
+            {
+              "cell": 547,
+              "fuel": 259,
+              "type": "patrol"
+            },
+            {
+              "cell": 424,
+              "fuel": 431,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 69,
+          "types": 20
+        },
+        {
+          "step": 195,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 634,
+              "fuel": 362,
+              "type": "patrol"
+            },
+            {
+              "cell": 547,
+              "fuel": 259,
+              "type": "patrol"
+            },
+            {
+              "cell": 456,
+              "fuel": 430,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 69,
+          "types": 20
+        },
+        {
+          "step": 196,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 634,
+              "fuel": 362,
+              "type": "patrol"
+            },
+            {
+              "cell": 547,
+              "fuel": 259,
+              "type": "patrol"
+            },
+            {
+              "cell": 456,
+              "fuel": 430,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 69,
+          "types": 20
+        },
+        {
+          "step": 197,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 666,
+              "fuel": 361,
+              "type": "patrol"
+            },
+            {
+              "cell": 548,
+              "fuel": 257,
+              "type": "patrol"
+            },
+            {
+              "cell": 456,
+              "fuel": 430,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 69,
+          "types": 20
+        },
+        {
+          "step": 198,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 699,
+              "fuel": 359,
+              "type": "patrol"
+            },
+            {
+              "cell": 516,
+              "fuel": 255,
+              "type": "patrol"
+            },
+            {
+              "cell": 488,
+              "fuel": 428,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            516
+          ],
+          "servings": 70,
+          "types": 20
+        },
+        {
+          "step": 199,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 731,
+              "fuel": 357,
+              "type": "patrol"
+            },
+            {
+              "cell": 516,
+              "fuel": 255,
+              "type": "patrol"
+            },
+            {
+              "cell": 519,
+              "fuel": 426,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            731
+          ],
+          "servings": 71,
+          "types": 20
+        },
+        {
+          "step": 200,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 731,
+              "fuel": 357,
+              "type": "patrol"
+            },
+            {
+              "cell": 517,
+              "fuel": 254,
+              "type": "patrol"
+            },
+            {
+              "cell": 519,
+              "fuel": 426,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 71,
+          "types": 20
+        },
+        {
+          "step": 201,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 732,
+              "fuel": 356,
+              "type": "patrol"
+            },
+            {
+              "cell": 550,
+              "fuel": 252,
+              "type": "patrol"
+            },
+            {
+              "cell": 551,
+              "fuel": 425,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 71,
+          "types": 20
+        },
+        {
+          "step": 202,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 733,
+              "fuel": 354,
+              "type": "patrol"
+            },
+            {
+              "cell": 551,
+              "fuel": 250,
+              "type": "patrol"
+            },
+            {
+              "cell": 550,
+              "fuel": 423,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 71,
+          "types": 20
+        },
+        {
+          "step": 203,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 733,
+              "fuel": 354,
+              "type": "patrol"
+            },
+            {
+              "cell": 519,
+              "fuel": 248,
+              "type": "patrol"
+            },
+            {
+              "cell": 517,
+              "fuel": 421,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 71,
+          "types": 20
+        },
+        {
+          "step": 204,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 733,
+              "fuel": 354,
+              "type": "patrol"
+            },
+            {
+              "cell": 519,
+              "fuel": 248,
+              "type": "patrol"
+            },
+            {
+              "cell": 516,
+              "fuel": 419,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            516
+          ],
+          "servings": 72,
+          "types": 20
+        },
+        {
+          "step": 205,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 734,
+              "fuel": 352,
+              "type": "patrol"
+            },
+            {
+              "cell": 488,
+              "fuel": 247,
+              "type": "patrol"
+            },
+            {
+              "cell": 516,
+              "fuel": 419,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 72,
+          "types": 20
+        },
+        {
+          "step": 206,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 703,
+              "fuel": 350,
+              "type": "patrol"
+            },
+            {
+              "cell": 456,
+              "fuel": 245,
+              "type": "patrol"
+            },
+            {
+              "cell": 548,
+              "fuel": 418,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            703
+          ],
+          "servings": 73,
+          "types": 20
+        },
+        {
+          "step": 207,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 703,
+              "fuel": 350,
+              "type": "patrol"
+            },
+            {
+              "cell": 456,
+              "fuel": 245,
+              "type": "patrol"
+            },
+            {
+              "cell": 580,
+              "fuel": 416,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 73,
+          "types": 20
+        },
+        {
+          "step": 208,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 734,
+              "fuel": 349,
+              "type": "patrol"
+            },
+            {
+              "cell": 456,
+              "fuel": 245,
+              "type": "patrol"
+            },
+            {
+              "cell": 612,
+              "fuel": 414,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            612
+          ],
+          "servings": 74,
+          "types": 20
+        },
+        {
+          "step": 209,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 733,
+              "fuel": 347,
+              "type": "patrol"
+            },
+            {
+              "cell": 424,
+              "fuel": 243,
+              "type": "patrol"
+            },
+            {
+              "cell": 612,
+              "fuel": 414,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            424
+          ],
+          "servings": 75,
+          "types": 20
+        },
+        {
+          "step": 210,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 733,
+              "fuel": 347,
+              "type": "patrol"
+            },
+            {
+              "cell": 424,
+              "fuel": 243,
+              "type": "patrol"
+            },
+            {
+              "cell": 611,
+              "fuel": 413,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 75,
+          "types": 20
+        },
+        {
+          "step": 211,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 733,
+              "fuel": 347,
+              "type": "patrol"
+            },
+            {
+              "cell": 392,
+              "fuel": 242,
+              "type": "patrol"
+            },
+            {
+              "cell": 611,
+              "fuel": 413,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 75,
+          "types": 20
+        },
+        {
+          "step": 212,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 732,
+              "fuel": 345,
+              "type": "patrol"
+            },
+            {
+              "cell": 360,
+              "fuel": 240,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            610
+          ],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 213,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 731,
+              "fuel": 343,
+              "type": "patrol"
+            },
+            {
+              "cell": 328,
+              "fuel": 238,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 214,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 731,
+              "fuel": 343,
+              "type": "patrol"
+            },
+            {
+              "cell": 328,
+              "fuel": 238,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 215,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 730,
+              "fuel": 342,
+              "type": "patrol"
+            },
+            {
+              "cell": 328,
+              "fuel": 238,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 216,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 729,
+              "fuel": 340,
+              "type": "patrol"
+            },
+            {
+              "cell": 329,
+              "fuel": 236,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 217,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 728,
+              "fuel": 338,
+              "type": "patrol"
+            },
+            {
+              "cell": 329,
+              "fuel": 236,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 218,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 727,
+              "fuel": 336,
+              "type": "patrol"
+            },
+            {
+              "cell": 298,
+              "fuel": 235,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 219,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 726,
+              "fuel": 334,
+              "type": "patrol"
+            },
+            {
+              "cell": 266,
+              "fuel": 233,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 76,
+          "types": 20
+        },
+        {
+          "step": 220,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 758,
+              "fuel": 332,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            234
+          ],
+          "servings": 77,
+          "types": 20
+        },
+        {
+          "step": 221,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 789,
+              "fuel": 330,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 77,
+          "types": 20
+        },
+        {
+          "step": 222,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 822,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [
+            822
+          ],
+          "servings": 78,
+          "types": 20
+        },
+        {
+          "step": 223,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 822,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 78,
+          "types": 20
+        },
+        {
+          "step": 224,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 822,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 78,
+          "types": 20
+        },
+        {
+          "step": 225,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 822,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 78,
+          "types": 20
+        },
+        {
+          "step": 226,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 822,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 78,
+          "types": 20
+        },
+        {
+          "step": 227,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 822,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 78,
+          "types": 20
+        },
+        {
+          "step": 228,
+          "agents": [
+            {
+              "cell": 234,
+              "fuel": 0,
+              "type": "refuel"
+            },
+            {
+              "cell": 822,
+              "fuel": 328,
+              "type": "patrol"
+            },
+            {
+              "cell": 234,
+              "fuel": 468,
+              "type": "patrol"
+            },
+            {
+              "cell": 610,
+              "fuel": 412,
+              "type": "patrol"
+            }
+          ],
+          "collected": [],
+          "servings": 78,
+          "types": 20
+        }
+      ]
+    }
+  ]
+}

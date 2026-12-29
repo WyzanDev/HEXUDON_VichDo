@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+recursive-include examples *.py *.json
+recursive-include tests *.py *.json
+recursive-include src/hexudon_solver/cpp *.cpp *.hpp *.h LICENSE*
+
+prune build
+prune dist
+prune src/hexudon_solver/cpp/build
+prune src/hexudon_solver/cpp/dist
+global-exclude *.py[cod] *.exe *.out *.o *.obj *.dll *.so *.dylib *.a *.lib *.pyd *.token *.key *.pem *.p12 *.pfx

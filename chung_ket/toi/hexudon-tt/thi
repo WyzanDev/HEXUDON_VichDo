@@ -1,0 +1,5 @@
+#!/bin/bash
+# Thi trên server ghi trong url.txt bằng token.txt:  ./thi 14 --list | ./thi 14 | ./thi 14 --from Q03
+# server thi HTTPS với CA nội bộ (Caddy...): ~/procon/btc_ca.sh tạo btc_ca_bundle.pem, client dùng nó
+B="$(dirname "$(readlink -f "$0")")/btc_ca_bundle.pem"; [ -s "$B" ] && export SSL_CERT_FILE="$B"
+exec python3 "$(dirname "$(readlink -f "$0")")/client/online_pvp_client.py" "$@"

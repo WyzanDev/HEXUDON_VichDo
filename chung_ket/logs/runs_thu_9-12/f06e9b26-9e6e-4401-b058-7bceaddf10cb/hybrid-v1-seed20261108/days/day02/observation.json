@@ -1,0 +1,1421 @@
+{
+  "day": 2,
+  "agents": [
+    {
+      "kind": 1,
+      "pos": 36,
+      "fuel": 0
+    },
+    {
+      "kind": 0,
+      "pos": 36,
+      "fuel": 468
+    },
+    {
+      "kind": 0,
+      "pos": 731,
+      "fuel": 374
+    },
+    {
+      "kind": 0,
+      "pos": 36,
+      "fuel": 468
+    }
+  ],
+  "traffics": [
+    {
+      "pos": 2,
+      "status": 0
+    },
+    {
+      "pos": 6,
+      "status": 0
+    },
+    {
+      "pos": 7,
+      "status": 0
+    },
+    {
+      "pos": 10,
+      "status": 0
+    },
+    {
+      "pos": 11,
+      "status": 0
+    },
+    {
+      "pos": 13,
+      "status": 0
+    },
+    {
+      "pos": 14,
+      "status": 0
+    },
+    {
+      "pos": 24,
+      "status": 0
+    },
+    {
+      "pos": 25,
+      "status": 0
+    },
+    {
+      "pos": 26,
+      "status": 0
+    },
+    {
+      "pos": 27,
+      "status": 0
+    },
+    {
+      "pos": 29,
+      "status": 0
+    },
+    {
+      "pos": 33,
+      "status": 0
+    },
+    {
+      "pos": 42,
+      "status": 0
+    },
+    {
+      "pos": 44,
+      "status": 0
+    },
+    {
+      "pos": 46,
+      "status": 0
+    },
+    {
+      "pos": 51,
+      "status": 0
+    },
+    {
+      "pos": 52,
+      "status": 0
+    },
+    {
+      "pos": 57,
+      "status": 0
+    },
+    {
+      "pos": 58,
+      "status": 0
+    },
+    {
+      "pos": 63,
+      "status": 0
+    },
+    {
+      "pos": 66,
+      "status": 0
+    },
+    {
+      "pos": 67,
+      "status": 0
+    },
+    {
+      "pos": 74,
+      "status": 0
+    },
+    {
+      "pos": 76,
+      "status": 0
+    },
+    {
+      "pos": 77,
+      "status": 0
+    },
+    {
+      "pos": 86,
+      "status": 0
+    },
+    {
+      "pos": 95,
+      "status": 0
+    },
+    {
+      "pos": 96,
+      "status": 0
+    },
+    {
+      "pos": 97,
+      "status": 0
+    },
+    {
+      "pos": 98,
+      "status": 0
+    },
+    {
+      "pos": 99,
+      "status": 0
+    },
+    {
+      "pos": 101,
+      "status": 0
+    },
+    {
+      "pos": 103,
+      "status": 0
+    },
+    {
+      "pos": 105,
+      "status": 0
+    },
+    {
+      "pos": 111,
+      "status": 0
+    },
+    {
+      "pos": 112,
+      "status": 0
+    },
+    {
+      "pos": 116,
+      "status": 0
+    },
+    {
+      "pos": 117,
+      "status": 0
+    },
+    {
+      "pos": 123,
+      "status": 0
+    },
+    {
+      "pos": 125,
+      "status": 0
+    },
+    {
+      "pos": 131,
+      "status": 0
+    },
+    {
+      "pos": 132,
+      "status": 0
+    },
+    {
+      "pos": 144,
+      "status": 0
+    },
+    {
+      "pos": 154,
+      "status": 0
+    },
+    {
+      "pos": 155,
+      "status": 0
+    },
+    {
+      "pos": 166,
+      "status": 0
+    },
+    {
+      "pos": 169,
+      "status": 0
+    },
+    {
+      "pos": 171,
+      "status": 0
+    },
+    {
+      "pos": 172,
+      "status": 0
+    },
+    {
+      "pos": 173,
+      "status": 0
+    },
+    {
+      "pos": 174,
+      "status": 0
+    },
+    {
+      "pos": 179,
+      "status": 0
+    },
+    {
+      "pos": 180,
+      "status": 0
+    },
+    {
+      "pos": 181,
+      "status": 0
+    },
+    {
+      "pos": 182,
+      "status": 0
+    },
+    {
+      "pos": 184,
+      "status": 0
+    },
+    {
+      "pos": 185,
+      "status": 0
+    },
+    {
+      "pos": 187,
+      "status": 0
+    },
+    {
+      "pos": 190,
+      "status": 0
+    },
+    {
+      "pos": 191,
+      "status": 0
+    },
+    {
+      "pos": 192,
+      "status": 0
+    },
+    {
+      "pos": 193,
+      "status": 0
+    },
+    {
+      "pos": 198,
+      "status": 0
+    },
+    {
+      "pos": 204,
+      "status": 0
+    },
+    {
+      "pos": 207,
+      "status": 0
+    },
+    {
+      "pos": 208,
+      "status": 0
+    },
+    {
+      "pos": 210,
+      "status": 0
+    },
+    {
+      "pos": 212,
+      "status": 0
+    },
+    {
+      "pos": 213,
+      "status": 0
+    },
+    {
+      "pos": 218,
+      "status": 0
+    },
+    {
+      "pos": 220,
+      "status": 0
+    },
+    {
+      "pos": 221,
+      "status": 0
+    },
+    {
+      "pos": 228,
+      "status": 0
+    },
+    {
+      "pos": 231,
+      "status": 0
+    },
+    {
+      "pos": 235,
+      "status": 0
+    },
+    {
+      "pos": 236,
+      "status": 0
+    },
+    {
+      "pos": 237,
+      "status": 0
+    },
+    {
+      "pos": 238,
+      "status": 0
+    },
+    {
+      "pos": 242,
+      "status": 0
+    },
+    {
+      "pos": 243,
+      "status": 0
+    },
+    {
+      "pos": 244,
+      "status": 0
+    },
+    {
+      "pos": 249,
+      "status": 0
+    },
+    {
+      "pos": 252,
+      "status": 0
+    },
+    {
+      "pos": 254,
+      "status": 0
+    },
+    {
+      "pos": 256,
+      "status": 0
+    },
+    {
+      "pos": 257,
+      "status": 0
+    },
+    {
+      "pos": 266,
+      "status": 0
+    },
+    {
+      "pos": 269,
+      "status": 0
+    },
+    {
+      "pos": 275,
+      "status": 0
+    },
+    {
+      "pos": 278,
+      "status": 0
+    },
+    {
+      "pos": 284,
+      "status": 0
+    },
+    {
+      "pos": 285,
+      "status": 0
+    },
+    {
+      "pos": 286,
+      "status": 0
+    },
+    {
+      "pos": 287,
+      "status": 0
+    },
+    {
+      "pos": 290,
+      "status": 0
+    },
+    {
+      "pos": 292,
+      "status": 0
+    },
+    {
+      "pos": 294,
+      "status": 0
+    },
+    {
+      "pos": 298,
+      "status": 0
+    },
+    {
+      "pos": 299,
+      "status": 0
+    },
+    {
+      "pos": 305,
+      "status": 0
+    },
+    {
+      "pos": 307,
+      "status": 0
+    },
+    {
+      "pos": 310,
+      "status": 0
+    },
+    {
+      "pos": 320,
+      "status": 0
+    },
+    {
+      "pos": 321,
+      "status": 0
+    },
+    {
+      "pos": 324,
+      "status": 0
+    },
+    {
+      "pos": 325,
+      "status": 0
+    },
+    {
+      "pos": 326,
+      "status": 0
+    },
+    {
+      "pos": 334,
+      "status": 0
+    },
+    {
+      "pos": 335,
+      "status": 0
+    },
+    {
+      "pos": 338,
+      "status": 0
+    },
+    {
+      "pos": 339,
+      "status": 0
+    },
+    {
+      "pos": 343,
+      "status": 0
+    },
+    {
+      "pos": 344,
+      "status": 0
+    },
+    {
+      "pos": 345,
+      "status": 0
+    },
+    {
+      "pos": 346,
+      "status": 0
+    },
+    {
+      "pos": 347,
+      "status": 0
+    },
+    {
+      "pos": 350,
+      "status": 0
+    },
+    {
+      "pos": 351,
+      "status": 0
+    },
+    {
+      "pos": 352,
+      "status": 0
+    },
+    {
+      "pos": 353,
+      "status": 0
+    },
+    {
+      "pos": 355,
+      "status": 0
+    },
+    {
+      "pos": 357,
+      "status": 0
+    },
+    {
+      "pos": 359,
+      "status": 0
+    },
+    {
+      "pos": 360,
+      "status": 0
+    },
+    {
+      "pos": 363,
+      "status": 0
+    },
+    {
+      "pos": 364,
+      "status": 0
+    },
+    {
+      "pos": 366,
+      "status": 0
+    },
+    {
+      "pos": 371,
+      "status": 0
+    },
+    {
+      "pos": 374,
+      "status": 0
+    },
+    {
+      "pos": 376,
+      "status": 0
+    },
+    {
+      "pos": 378,
+      "status": 0
+    },
+    {
+      "pos": 380,
+      "status": 0
+    },
+    {
+      "pos": 382,
+      "status": 0
+    },
+    {
+      "pos": 388,
+      "status": 0
+    },
+    {
+      "pos": 389,
+      "status": 0
+    },
+    {
+      "pos": 392,
+      "status": 0
+    },
+    {
+      "pos": 394,
+      "status": 0
+    },
+    {
+      "pos": 395,
+      "status": 0
+    },
+    {
+      "pos": 396,
+      "status": 0
+    },
+    {
+      "pos": 397,
+      "status": 0
+    },
+    {
+      "pos": 399,
+      "status": 0
+    },
+    {
+      "pos": 405,
+      "status": 0
+    },
+    {
+      "pos": 406,
+      "status": 0
+    },
+    {
+      "pos": 408,
+      "status": 0
+    },
+    {
+      "pos": 410,
+      "status": 0
+    },
+    {
+      "pos": 411,
+      "status": 0
+    },
+    {
+      "pos": 415,
+      "status": 0
+    },
+    {
+      "pos": 420,
+      "status": 0
+    },
+    {
+      "pos": 421,
+      "status": 0
+    },
+    {
+      "pos": 423,
+      "status": 0
+    },
+    {
+      "pos": 428,
+      "status": 0
+    },
+    {
+      "pos": 430,
+      "status": 0
+    },
+    {
+      "pos": 432,
+      "status": 0
+    },
+    {
+      "pos": 434,
+      "status": 0
+    },
+    {
+      "pos": 442,
+      "status": 0
+    },
+    {
+      "pos": 443,
+      "status": 0
+    },
+    {
+      "pos": 448,
+      "status": 0
+    },
+    {
+      "pos": 449,
+      "status": 0
+    },
+    {
+      "pos": 459,
+      "status": 0
+    },
+    {
+      "pos": 463,
+      "status": 0
+    },
+    {
+      "pos": 464,
+      "status": 0
+    },
+    {
+      "pos": 467,
+      "status": 0
+    },
+    {
+      "pos": 468,
+      "status": 0
+    },
+    {
+      "pos": 469,
+      "status": 0
+    },
+    {
+      "pos": 474,
+      "status": 0
+    },
+    {
+      "pos": 475,
+      "status": 0
+    },
+    {
+      "pos": 481,
+      "status": 0
+    },
+    {
+      "pos": 483,
+      "status": 0
+    },
+    {
+      "pos": 488,
+      "status": 0
+    },
+    {
+      "pos": 489,
+      "status": 0
+    },
+    {
+      "pos": 493,
+      "status": 0
+    },
+    {
+      "pos": 498,
+      "status": 0
+    },
+    {
+      "pos": 501,
+      "status": 0
+    },
+    {
+      "pos": 507,
+      "status": 0
+    },
+    {
+      "pos": 508,
+      "status": 0
+    },
+    {
+      "pos": 517,
+      "status": 0
+    },
+    {
+      "pos": 521,
+      "status": 0
+    },
+    {
+      "pos": 525,
+      "status": 0
+    },
+    {
+      "pos": 529,
+      "status": 0
+    },
+    {
+      "pos": 530,
+      "status": 0
+    },
+    {
+      "pos": 531,
+      "status": 0
+    },
+    {
+      "pos": 532,
+      "status": 0
+    },
+    {
+      "pos": 538,
+      "status": 0
+    },
+    {
+      "pos": 541,
+      "status": 0
+    },
+    {
+      "pos": 543,
+      "status": 0
+    },
+    {
+      "pos": 548,
+      "status": 0
+    },
+    {
+      "pos": 550,
+      "status": 0
+    },
+    {
+      "pos": 551,
+      "status": 0
+    },
+    {
+      "pos": 552,
+      "status": 0
+    },
+    {
+      "pos": 555,
+      "status": 0
+    },
+    {
+      "pos": 556,
+      "status": 0
+    },
+    {
+      "pos": 557,
+      "status": 0
+    },
+    {
+      "pos": 561,
+      "status": 0
+    },
+    {
+      "pos": 563,
+      "status": 0
+    },
+    {
+      "pos": 564,
+      "status": 0
+    },
+    {
+      "pos": 565,
+      "status": 0
+    },
+    {
+      "pos": 569,
+      "status": 0
+    },
+    {
+      "pos": 572,
+      "status": 0
+    },
+    {
+      "pos": 578,
+      "status": 0
+    },
+    {
+      "pos": 580,
+      "status": 0
+    },
+    {
+      "pos": 582,
+      "status": 0
+    },
+    {
+      "pos": 585,
+      "status": 0
+    },
+    {
+      "pos": 589,
+      "status": 0
+    },
+    {
+      "pos": 590,
+      "status": 0
+    },
+    {
+      "pos": 591,
+      "status": 0
+    },
+    {
+      "pos": 595,
+      "status": 0
+    },
+    {
+      "pos": 602,
+      "status": 0
+    },
+    {
+      "pos": 603,
+      "status": 0
+    },
+    {
+      "pos": 607,
+      "status": 0
+    },
+    {
+      "pos": 608,
+      "status": 0
+    },
+    {
+      "pos": 609,
+      "status": 0
+    },
+    {
+      "pos": 614,
+      "status": 0
+    },
+    {
+      "pos": 616,
+      "status": 0
+    },
+    {
+      "pos": 619,
+      "status": 0
+    },
+    {
+      "pos": 621,
+      "status": 0
+    },
+    {
+      "pos": 622,
+      "status": 0
+    },
+    {
+      "pos": 624,
+      "status": 0
+    },
+    {
+      "pos": 626,
+      "status": 0
+    },
+    {
+      "pos": 629,
+      "status": 0
+    },
+    {
+      "pos": 630,
+      "status": 0
+    },
+    {
+      "pos": 631,
+      "status": 0
+    },
+    {
+      "pos": 637,
+      "status": 0
+    },
+    {
+      "pos": 640,
+      "status": 0
+    },
+    {
+      "pos": 647,
+      "status": 0
+    },
+    {
+      "pos": 649,
+      "status": 0
+    },
+    {
+      "pos": 650,
+      "status": 0
+    },
+    {
+      "pos": 655,
+      "status": 0
+    },
+    {
+      "pos": 658,
+      "status": 0
+    },
+    {
+      "pos": 660,
+      "status": 0
+    },
+    {
+      "pos": 661,
+      "status": 0
+    },
+    {
+      "pos": 664,
+      "status": 0
+    },
+    {
+      "pos": 666,
+      "status": 0
+    },
+    {
+      "pos": 670,
+      "status": 0
+    },
+    {
+      "pos": 672,
+      "status": 0
+    },
+    {
+      "pos": 678,
+      "status": 0
+    },
+    {
+      "pos": 679,
+      "status": 0
+    },
+    {
+      "pos": 688,
+      "status": 0
+    },
+    {
+      "pos": 690,
+      "status": 0
+    },
+    {
+      "pos": 691,
+      "status": 0
+    },
+    {
+      "pos": 693,
+      "status": 0
+    },
+    {
+      "pos": 694,
+      "status": 0
+    },
+    {
+      "pos": 695,
+      "status": 0
+    },
+    {
+      "pos": 699,
+      "status": 0
+    },
+    {
+      "pos": 705,
+      "status": 0
+    },
+    {
+      "pos": 710,
+      "status": 0
+    },
+    {
+      "pos": 716,
+      "status": 0
+    },
+    {
+      "pos": 718,
+      "status": 0
+    },
+    {
+      "pos": 720,
+      "status": 0
+    },
+    {
+      "pos": 721,
+      "status": 0
+    },
+    {
+      "pos": 723,
+      "status": 0
+    },
+    {
+      "pos": 724,
+      "status": 0
+    },
+    {
+      "pos": 726,
+      "status": 0
+    },
+    {
+      "pos": 727,
+      "status": 0
+    },
+    {
+      "pos": 728,
+      "status": 0
+    },
+    {
+      "pos": 729,
+      "status": 0
+    },
+    {
+      "pos": 730,
+      "status": 0
+    },
+    {
+      "pos": 732,
+      "status": 0
+    },
+    {
+      "pos": 734,
+      "status": 0
+    },
+    {
+      "pos": 736,
+      "status": 0
+    },
+    {
+      "pos": 737,
+      "status": 0
+    },
+    {
+      "pos": 748,
+      "status": 0
+    },
+    {
+      "pos": 750,
+      "status": 0
+    },
+    {
+      "pos": 752,
+      "status": 0
+    },
+    {
+      "pos": 753,
+      "status": 0
+    },
+    {
+      "pos": 755,
+      "status": 0
+    },
+    {
+      "pos": 756,
+      "status": 0
+    },
+    {
+      "pos": 757,
+      "status": 0
+    },
+    {
+      "pos": 758,
+      "status": 0
+    },
+    {
+      "pos": 760,
+      "status": 0
+    },
+    {
+      "pos": 762,
+      "status": 0
+    },
+    {
+      "pos": 764,
+      "status": 0
+    },
+    {
+      "pos": 766,
+      "status": 0
+    },
+    {
+      "pos": 771,
+      "status": 0
+    },
+    {
+      "pos": 775,
+      "status": 0
+    },
+    {
+      "pos": 776,
+      "status": 0
+    },
+    {
+      "pos": 779,
+      "status": 0
+    },
+    {
+      "pos": 780,
+      "status": 0
+    },
+    {
+      "pos": 788,
+      "status": 0
+    },
+    {
+      "pos": 789,
+      "status": 0
+    },
+    {
+      "pos": 793,
+      "status": 0
+    },
+    {
+      "pos": 794,
+      "status": 0
+    },
+    {
+      "pos": 798,
+      "status": 0
+    },
+    {
+      "pos": 803,
+      "status": 0
+    },
+    {
+      "pos": 805,
+      "status": 0
+    },
+    {
+      "pos": 808,
+      "status": 0
+    },
+    {
+      "pos": 809,
+      "status": 0
+    },
+    {
+      "pos": 811,
+      "status": 0
+    },
+    {
+      "pos": 817,
+      "status": 0
+    },
+    {
+      "pos": 818,
+      "status": 0
+    },
+    {
+      "pos": 820,
+      "status": 0
+    },
+    {
+      "pos": 828,
+      "status": 0
+    },
+    {
+      "pos": 832,
+      "status": 0
+    },
+    {
+      "pos": 833,
+      "status": 0
+    },
+    {
+      "pos": 839,
+      "status": 0
+    },
+    {
+      "pos": 840,
+      "status": 0
+    },
+    {
+      "pos": 842,
+      "status": 0
+    },
+    {
+      "pos": 844,
+      "status": 0
+    },
+    {
+      "pos": 860,
+      "status": 0
+    },
+    {
+      "pos": 863,
+      "status": 0
+    },
+    {
+      "pos": 866,
+      "status": 0
+    },
+    {
+      "pos": 867,
+      "status": 0
+    },
+    {
+      "pos": 868,
+      "status": 0
+    },
+    {
+      "pos": 876,
+      "status": 0
+    },
+    {
+      "pos": 877,
+      "status": 0
+    },
+    {
+      "pos": 878,
+      "status": 0
+    },
+    {
+      "pos": 888,
+      "status": 0
+    },
+    {
+      "pos": 892,
+      "status": 0
+    },
+    {
+      "pos": 893,
+      "status": 0
+    },
+    {
+      "pos": 901,
+      "status": 0
+    },
+    {
+      "pos": 903,
+      "status": 0
+    },
+    {
+      "pos": 908,
+      "status": 0
+    },
+    {
+      "pos": 918,
+      "status": 0
+    },
+    {
+      "pos": 922,
+      "status": 0
+    },
+    {
+      "pos": 929,
+      "status": 0
+    },
+    {
+      "pos": 930,
+      "status": 0
+    },
+    {
+      "pos": 932,
+      "status": 0
+    },
+    {
+      "pos": 934,
+      "status": 0
+    },
+    {
+      "pos": 942,
+      "status": 0
+    },
+    {
+      "pos": 943,
+      "status": 0
+    },
+    {
+      "pos": 945,
+      "status": 0
+    },
+    {
+      "pos": 950,
+      "status": 0
+    },
+    {
+      "pos": 952,
+      "status": 0
+    },
+    {
+      "pos": 954,
+      "status": 0
+    },
+    {
+      "pos": 960,
+      "status": 0
+    },
+    {
+      "pos": 965,
+      "status": 0
+    },
+    {
+      "pos": 966,
+      "status": 0
+    },
+    {
+      "pos": 969,
+      "status": 0
+    },
+    {
+      "pos": 971,
+      "status": 0
+    },
+    {
+      "pos": 973,
+      "status": 0
+    },
+    {
+      "pos": 974,
+      "status": 0
+    },
+    {
+      "pos": 975,
+      "status": 0
+    },
+    {
+      "pos": 977,
+      "status": 0
+    },
+    {
+      "pos": 981,
+      "status": 0
+    },
+    {
+      "pos": 986,
+      "status": 0
+    },
+    {
+      "pos": 987,
+      "status": 0
+    },
+    {
+      "pos": 989,
+      "status": 0
+    },
+    {
+      "pos": 990,
+      "status": 0
+    },
+    {
+      "pos": 991,
+      "status": 0
+    },
+    {
+      "pos": 1000,
+      "status": 0
+    },
+    {
+      "pos": 1002,
+      "status": 0
+    },
+    {
+      "pos": 1007,
+      "status": 0
+    },
+    {
+      "pos": 1009,
+      "status": 0
+    },
+    {
+      "pos": 1010,
+      "status": 0
+    },
+    {
+      "pos": 1011,
+      "status": 0
+    },
+    {
+      "pos": 1014,
+      "status": 0
+    },
+    {
+      "pos": 1016,
+      "status": 0
+    },
+    {
+      "pos": 1019,
+      "status": 0
+    }
+  ],
+  "others": [],
+  "steps_today": 155
+}

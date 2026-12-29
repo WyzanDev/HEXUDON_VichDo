@@ -1,0 +1,371 @@
+[
+  {
+    "game_id": "145bdf65-54f2-41ad-a0e0-29783efdf9b3",
+    "group": "practice",
+    "input": "inputs/145bdf65-54f2-41ad-a0e0-29783efdf9b3.json",
+    "question": "Q02",
+    "sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93",
+    "run": "runs/145bdf65-54f2-41ad-a0e0-29783efdf9b3/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      603
+    ],
+    "semantic_sha256": "6b392a4374acb43996b0dc393e0c8f112c317c4e5045857ef365b28cb813ee4d",
+    "timing": {
+      "planning_seconds": {
+        "total": 20.002867338002034,
+        "mean": 2.0002867338002033,
+        "max": 5.24793369300005,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.011054003000936063,
+        "mean": 0.0011054003000936063,
+        "max": 0.0016413160001320648,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 19.976322807000006,
+        "mean": 1.9976322807000007,
+        "max": 5.2410038860000006,
+        "samples": 10
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "f06e9b26-9e6e-4401-b058-7bceaddf10cb",
+    "group": "mock_test",
+    "input": "inputs/f06e9b26-9e6e-4401-b058-7bceaddf10cb.json",
+    "question": "Q01",
+    "sha256": "6ac32ad7999719bf9bc37c6b20621f170f9965c96fc4f1af7916f35603c55502",
+    "run": "runs/f06e9b26-9e6e-4401-b058-7bceaddf10cb/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      706
+    ],
+    "semantic_sha256": "e62b61124cfe3eb55984d178b0a265839eece609ce1fb95efa71000f79d23556",
+    "timing": {
+      "planning_seconds": {
+        "total": 25.01432227799978,
+        "mean": 2.5014322277999783,
+        "max": 3.939558064999801,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.012770148000527115,
+        "mean": 0.0012770148000527115,
+        "max": 0.0023722270007056068,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 24.940021149,
+        "mean": 2.4940021149,
+        "max": 3.938826510999995,
+        "samples": 10
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "ca4f5676-4ee2-4b07-8503-7074e5489757",
+    "group": "mock_test",
+    "input": "inputs/ca4f5676-4ee2-4b07-8503-7074e5489757.json",
+    "question": "Q02",
+    "sha256": "9017d1594a9e8dd9e463fb5ecedbcc87c375c58afdeeb40230f3fee6c0147b7d",
+    "run": "runs/ca4f5676-4ee2-4b07-8503-7074e5489757/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      721
+    ],
+    "semantic_sha256": "aedb0016014fc71031c13e636079d199cb0765ce887031dcf1fc34b1aeac887b",
+    "timing": {
+      "planning_seconds": {
+        "total": 23.427740442999493,
+        "mean": 2.3427740442999494,
+        "max": 4.475500438999916,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.013159639001969481,
+        "mean": 0.001315963900196948,
+        "max": 0.0018876040003306116,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 23.414625032999993,
+        "mean": 2.3414625032999994,
+        "max": 4.468191917999995,
+        "samples": 10
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "1addebd7-50bd-4536-8261-b6186b2a9569",
+    "group": "mock_test",
+    "input": "inputs/1addebd7-50bd-4536-8261-b6186b2a9569.json",
+    "question": "Q03",
+    "sha256": "2c9e617d67e8d5b2c4321ea6bdd8a823e500ddac1cf1e4ce9bd15cf04f1e4c05",
+    "run": "runs/1addebd7-50bd-4536-8261-b6186b2a9569/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      788
+    ],
+    "semantic_sha256": "60f0435e8d99b6f2e6b460232af2a2cb97ef3b2c9176c12fe0b292d1b20e9607",
+    "timing": {
+      "planning_seconds": {
+        "total": 27.454873415002112,
+        "mean": 2.745487341500211,
+        "max": 4.2795719530004135,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.01270868400024483,
+        "mean": 0.001270868400024483,
+        "max": 0.0018081790003634524,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 27.42764788299999,
+        "mean": 2.7427647882999993,
+        "max": 4.277016822999997,
+        "samples": 10
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "087d9b9a-9cf5-4838-9fc1-ad49c36a7190",
+    "group": "mock_test",
+    "input": "inputs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190.json",
+    "question": "Q04",
+    "sha256": "6a476b6fa27c059a1d3542b63be1edf83ad61bf98459672e1f76d724fbd61d2a",
+    "run": "runs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      700
+    ],
+    "semantic_sha256": "248d5cf1b5c6ded8041c40f71ef9ec89506af0eea3f117b191c7487d68a731cc",
+    "timing": {
+      "planning_seconds": {
+        "total": 23.42461280200132,
+        "mean": 2.342461280200132,
+        "max": 4.9946120730000985,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.013656596000146237,
+        "mean": 0.0013656596000146237,
+        "max": 0.002167474000088987,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 23.36984274199999,
+        "mean": 2.336984274199999,
+        "max": 4.984244820000001,
+        "samples": 10
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "2dd1ab59-8954-4a8c-8400-2529e47cafa9",
+    "group": "mock_test",
+    "input": "inputs/2dd1ab59-8954-4a8c-8400-2529e47cafa9.json",
+    "question": "Q05",
+    "sha256": "51070c1d9b5d1cd02e0118766f9d2b600a69deb83f685cb48d59f55c6f880d71",
+    "run": "runs/2dd1ab59-8954-4a8c-8400-2529e47cafa9/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      901
+    ],
+    "semantic_sha256": "28f3e37eac82ce1a1bfecb4008c28d9a23cf3d7aa81e3fbb3f6622c9cc8812fe",
+    "timing": {
+      "planning_seconds": {
+        "total": 40.17881343099998,
+        "mean": 4.017881343099998,
+        "max": 9.593372874999659,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.016350523999790312,
+        "mean": 0.0016350523999790311,
+        "max": 0.002772333999928378,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 40.00943053300006,
+        "mean": 4.000943053300006,
+        "max": 9.563297954000006,
+        "samples": 10
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "de0d6219-87b4-4ecb-ba65-14d640ec31a4",
+    "group": "mock_test",
+    "input": "inputs/de0d6219-87b4-4ecb-ba65-14d640ec31a4.json",
+    "question": "Q06",
+    "sha256": "b23fa12b954ba928fe0b23f07a05cc8e083e88d26e3df6d0a60f2c1acbc9a514",
+    "run": "runs/de0d6219-87b4-4ecb-ba65-14d640ec31a4/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      824
+    ],
+    "semantic_sha256": "c0a6f2da6fb8991a74b4507d919cbdf69cab2ab663155a3977585826f9541194",
+    "timing": {
+      "planning_seconds": {
+        "total": 37.95353995000005,
+        "mean": 3.795353995000005,
+        "max": 9.520063766000021,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.01776090000203112,
+        "mean": 0.0017760900002031122,
+        "max": 0.004515561000516755,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 37.83824625899999,
+        "mean": 3.7838246258999986,
+        "max": 9.516532412999993,
+        "samples": 10
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "58924333-dcc6-491a-abe4-74b5fe82447f",
+    "group": "mock_test",
+    "input": "inputs/58924333-dcc6-491a-abe4-74b5fe82447f.json",
+    "question": "Q11",
+    "sha256": "fb79e185f81aec63b4c5eb4d5db741f263016137944b74290672007c24612ec0",
+    "run": "runs/58924333-dcc6-491a-abe4-74b5fe82447f/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      16,
+      112,
+      310
+    ],
+    "semantic_sha256": "55e44d39c956e055dd92261ec71f2460af01ee17982e954d1842f097f3a207db",
+    "timing": {
+      "planning_seconds": {
+        "total": 5.377917233000517,
+        "mean": 0.7682738904286452,
+        "max": 1.362877749999825,
+        "samples": 7
+      },
+      "validation_seconds": {
+        "total": 0.006389267000486143,
+        "mean": 0.0009127524286408775,
+        "max": 0.0016874910006663413,
+        "samples": 7
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 5.362233871000001,
+        "mean": 0.7660334101428573,
+        "max": 1.3545439380000062,
+        "samples": 7
+      }
+    },
+    "complete_match": true
+  },
+  {
+    "game_id": "004df232-875a-4ce9-92dd-81cbf8aa8e3b",
+    "group": "mock_test",
+    "input": "inputs/004df232-875a-4ce9-92dd-81cbf8aa8e3b.json",
+    "question": "Q18",
+    "sha256": "fabbcc382702e091961c4223b110e5ad7aa3ba5c2e19267dfd11bdde54efe2e9",
+    "run": "runs/004df232-875a-4ce9-92dd-81cbf8aa8e3b/coordinated-v2-seed20261108-repeat02",
+    "score": [
+      16,
+      112,
+      301
+    ],
+    "semantic_sha256": "fc45d9acce41ac988fd691c2421541424b8f68f40b6f67f99f14faa582adf8a4",
+    "timing": {
+      "planning_seconds": {
+        "total": 7.863644074998774,
+        "mean": 1.123377724999825,
+        "max": 1.7422922839996318,
+        "samples": 7
+      },
+      "validation_seconds": {
+        "total": 0.006723891002366145,
+        "mean": 0.0009605558574808778,
+        "max": 0.0015704030001870706,
+        "samples": 7
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 7.829847316000013,
+        "mean": 1.1185496165714304,
+        "max": 1.7376831659999823,
+        "samples": 7
+      }
+    },
+    "complete_match": true
+  }
+]

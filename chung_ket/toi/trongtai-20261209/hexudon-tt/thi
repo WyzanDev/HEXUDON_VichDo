@@ -1,0 +1,3 @@
+#!/bin/bash
+# Thi trên server ghi trong url.txt bằng token.txt:  ./thi 14 --list | ./thi 14 | ./thi 14 --from Q03
+exec python3 "$(dirname "$(readlink -f "$0")")/client/online_pvp_client.py" "$@"

@@ -1,0 +1,31 @@
+tables 0.030 fuel paths off cap 0
+posv 0.017 weight 0.50 tables [steps 213 spot values 25..29]
+init 0.084 score 320224077.8326
+refresh init 0.084 now 320224077.8326 rebuilt 320224077.8326 kept
+epoch 0 0.135 score 320224081.7345 c1 32 c2 32 c3 0.8173 iters 60 lastImp +0.05 lastC2 +0.00 nImp 7 pathmodes 0/0/0
+opol searches 4 skipped 0 better 4 wins 3 refill 4
+opolx searches 0 skipped 2 better 0 wins 0
+refresh epoch 0.136 now 320224081.7345 rebuilt 320224081.7345 kept
+epoch 1 0.184 score 320224084.4537 c1 32 c2 32 c3 0.8445 iters 34 lastImp +0.03 lastC2 +0.00 nImp 4 pathmodes 0/0/0
+opol searches 4 skipped 0 better 4 wins 3 refill 4
+opolx searches 0 skipped 4 better 0 wins 0
+refresh epoch 0.184 now 320224084.4537 rebuilt 320224084.4537 kept
+epoch 2 0.233 score 320224085.8086 c1 32 c2 32 c3 0.8581 iters 61 lastImp +0.01 lastC2 +0.00 nImp 3 pathmodes 0/0/0
+opol searches 8 skipped 0 better 8 wins 3 refill 8
+opolx searches 0 skipped 7 better 0 wins 0
+prefix score 320164070.1823 day0 servings 107
+init 0.270 score 320192078.7760
+refresh init 0.308 now 320192078.7760 rebuilt 320192078.7760 kept
+epoch 0 0.325 score 320192080.2083 c1 32 c2 192 c3 0.8021 iters 11 lastImp +0.01 lastC2 +0.00 nImp 2 pathmodes 0/0/0
+opol searches 9 skipped 0 better 9 wins 4 refill 9
+opolx searches 0 skipped 8 better 0 wins 0
+refresh epoch 0.359 now 320192080.2083 rebuilt 320192080.3385 taken
+refresh epoch 0.359 now 320192080.3385 rebuilt 320192080.3385 kept
+epoch 1 0.360 score 320192080.3385 c1 32 c2 192 c3 0.8034 iters 0 lastImp +0.00 lastC2 +0.00 nImp 1 pathmodes 0/0/0
+opol searches 9 skipped 0 better 9 wins 4 refill 9
+opolx searches 0 skipped 8 better 0 wins 0
+refresh epoch 0.361 now 320192080.3385 rebuilt 320192080.3385 kept
+epoch 2 0.362 score 320192080.3385 c1 32 c2 192 c3 0.8034 iters 0 lastImp +0.00 lastC2 +0.00 nImp 1 pathmodes 0/0/0
+opol searches 9 skipped 0 better 9 wins 4 refill 9
+opolx searches 0 skipped 8 better 0 wins 0
+finalsel weighted-best 320064016.9 match-best 320064017.7

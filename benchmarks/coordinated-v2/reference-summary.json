@@ -1,0 +1,578 @@
+{
+  "metadata": {
+    "solver": "portfolio-v15",
+    "version": "hexudon 0.1.0",
+    "binary_sha256": "e64c90c4fe841bd38886482f27949f4132602788bfe3d418b8532ab8b922a1d1",
+    "harness_sha256": "f9eb2f5c69b9fe9933ae4ca4fc097dbc72b1560c9a5abaf9137992ee5cf41abe",
+    "oracle_sha256": "54a211aa6e803a44468bb6ec4688eaaa67d46475e348ada7956a629f50832fcd",
+    "case_sha256": "3ee312b1abb9877ece2ce8e9d428b234e6870170e5b2080825e4cd9ff394cc0a",
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_model": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "seconds": "3",
+    "threads": 4,
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "days": 0,
+    "seed": 0,
+    "repeat": 3,
+    "case_names": [
+      "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "83f54883-4731-472e-bec2-f36f161b1374",
+      "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "synthetic-2teams-3agents",
+      "synthetic-2teams-8agents",
+      "synthetic-4teams-3agents",
+      "synthetic-4teams-8agents",
+      "synthetic-4teams-8agents-32x32"
+    ],
+    "protocol": "Independent C++/Python validation; all-team endogenous traffic; externally bounded per-day search.",
+    "limitations": "Synthetic opponents and per-team simulation do not certify live competition strength. Prefix scores are not full-match results. Search timing excludes independent validation and API submission.",
+    "created_at_utc": "2026-11-01T16:29:15.050885+00:00"
+  },
+  "complete": true,
+  "totals": {
+    "matches": 39,
+    "subject_team_days": 330,
+    "team_plans": 540,
+    "cutoffs": 0,
+    "incumbents": 0,
+    "failed_jobs": 0
+  },
+  "runtime": {
+    "wall_seconds": {
+      "mean": 2.803077156393928,
+      "median": 2.8266632049999316,
+      "p95": 2.877581450999969,
+      "max": 2.8784553589998723
+    },
+    "cpu_seconds_total": 3485.1447839999996,
+    "wall_seconds_total": 925.0154616099962,
+    "cpu_wall_ratio": 3.7676611133981255,
+    "cutoff_overshoot_seconds": {
+      "mean": 0,
+      "median": 0.0,
+      "p95": 0,
+      "max": 0
+    },
+    "peak_workers": 4
+  },
+  "matches": [
+    {
+      "game": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "seed": 0,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        632
+      ]
+    },
+    {
+      "game": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "seed": 0,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        639
+      ]
+    },
+    {
+      "game": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "seed": 0,
+      "players": 1,
+      "agents": 6,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        604
+      ]
+    },
+    {
+      "game": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "seed": 0,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        694
+      ]
+    },
+    {
+      "game": "83f54883-4731-472e-bec2-f36f161b1374",
+      "seed": 0,
+      "players": 1,
+      "agents": 4,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        604
+      ]
+    },
+    {
+      "game": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "seed": 0,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        636
+      ]
+    },
+    {
+      "game": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "seed": 0,
+      "players": 1,
+      "agents": 4,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        601
+      ]
+    },
+    {
+      "game": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "seed": 0,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        494
+      ]
+    },
+    {
+      "game": "synthetic-2teams-3agents",
+      "seed": 0,
+      "players": 2,
+      "agents": 3,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-2teams-8agents",
+      "seed": 0,
+      "players": 2,
+      "agents": 8,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-3agents",
+      "seed": 0,
+      "players": 4,
+      "agents": 3,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-8agents",
+      "seed": 0,
+      "players": 4,
+      "agents": 8,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-8agents-32x32",
+      "seed": 0,
+      "players": 4,
+      "agents": 8,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        937
+      ]
+    },
+    {
+      "game": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        612
+      ]
+    },
+    {
+      "game": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        639
+      ]
+    },
+    {
+      "game": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 6,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        604
+      ]
+    },
+    {
+      "game": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        694
+      ]
+    },
+    {
+      "game": "83f54883-4731-472e-bec2-f36f161b1374",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 4,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        603
+      ]
+    },
+    {
+      "game": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        666
+      ]
+    },
+    {
+      "game": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 4,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        602
+      ]
+    },
+    {
+      "game": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "seed": 1000003,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        562
+      ]
+    },
+    {
+      "game": "synthetic-2teams-3agents",
+      "seed": 1000003,
+      "players": 2,
+      "agents": 3,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-2teams-8agents",
+      "seed": 1000003,
+      "players": 2,
+      "agents": 8,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-3agents",
+      "seed": 1000003,
+      "players": 4,
+      "agents": 3,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        89
+      ]
+    },
+    {
+      "game": "synthetic-4teams-8agents",
+      "seed": 1000003,
+      "players": 4,
+      "agents": 8,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-8agents-32x32",
+      "seed": 1000003,
+      "players": 4,
+      "agents": 8,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        909
+      ]
+    },
+    {
+      "game": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        633
+      ]
+    },
+    {
+      "game": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        637
+      ]
+    },
+    {
+      "game": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 6,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        577
+      ]
+    },
+    {
+      "game": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        694
+      ]
+    },
+    {
+      "game": "83f54883-4731-472e-bec2-f36f161b1374",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 4,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        573
+      ]
+    },
+    {
+      "game": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        15,
+        150,
+        663
+      ]
+    },
+    {
+      "game": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 4,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        568
+      ]
+    },
+    {
+      "game": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "seed": 2000006,
+      "players": 1,
+      "agents": 5,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        525
+      ]
+    },
+    {
+      "game": "synthetic-2teams-3agents",
+      "seed": 2000006,
+      "players": 2,
+      "agents": 3,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-2teams-8agents",
+      "seed": 2000006,
+      "players": 2,
+      "agents": 8,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-3agents",
+      "seed": 2000006,
+      "players": 4,
+      "agents": 3,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-8agents",
+      "seed": 2000006,
+      "players": 4,
+      "agents": 8,
+      "days": 5,
+      "complete_match": true,
+      "score": [
+        6,
+        30,
+        90
+      ]
+    },
+    {
+      "game": "synthetic-4teams-8agents-32x32",
+      "seed": 2000006,
+      "players": 4,
+      "agents": 8,
+      "days": 10,
+      "complete_match": true,
+      "score": [
+        20,
+        200,
+        873
+      ]
+    }
+  ],
+  "diagnostics": {}
+}

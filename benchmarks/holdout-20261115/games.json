@@ -1,0 +1,17 @@
+{
+  "practice": {
+    "new-Q01": "holdout-new-Q01",
+    "new-Q02": "holdout-new-Q02",
+    "new-Q03": "holdout-new-Q03",
+    "new-Q04": "holdout-new-Q04",
+    "new-Q05": "holdout-new-Q05",
+    "old-Q01": "holdout-old-Q01",
+    "old-Q03": "holdout-old-Q03",
+    "old-Q04": "holdout-old-Q04",
+    "old-Q06": "holdout-old-Q06",
+    "old-Q07": "holdout-old-Q07",
+    "old-Q08": "holdout-old-Q08",
+    "old-Q09": "holdout-old-Q09",
+    "old-Q10": "holdout-old-Q10"
+  }
+}

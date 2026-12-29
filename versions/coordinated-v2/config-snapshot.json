@@ -1,0 +1,28 @@
+{
+  "base_url": "https://hexudon.hairbui76.id.vn",
+  "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+  "token_file": "../secrets/token.txt",
+  "output_dir": "../runs",
+  "run_name": "coordinated-v2",
+  "solver": "coordinated",
+  "seed": 20261108,
+  "timeout_seconds": 15,
+  "poll_seconds": 1,
+  "min_request_interval": 0.35,
+  "deadline_margin_seconds": 2,
+  "planner": {
+    "refuelers": 1,
+    "refuel_threshold": 0.25,
+    "search": {
+      "coverage_seeds": 12,
+      "alns_iterations": 256,
+      "coverage_beam_width": 96,
+      "coverage_beam_branches": 16,
+      "destroy_fraction": 0.2,
+      "local_candidates": 32,
+      "rescue_candidates": 48,
+      "exchange_candidates": 48,
+      "exchange_rounds": 3
+    }
+  }
+}

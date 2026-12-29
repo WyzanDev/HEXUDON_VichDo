@@ -1,0 +1,7 @@
+#!/bin/bash
+# UI theo dõi match (giao diện battle-royale) lấy dữ liệu từ server trong url.txt:  ./xem 14   rồi mở http://127.0.0.1:8090
+# Dùng bộ vẽ của host trong thư mục PROCON (chỉ đọc, không bật host).
+D="$(dirname "$(readlink -f "$0")")"
+M="${1:-14}"; shift || true
+URL="$(grep -v '^\s*#' "$D/url.txt" | grep -m1 .)"
+exec python3 /home/ubuntu/Documents/PROCON/external/host_20261207/lan/btc_viewer.py --token-file "$D/token.txt" --server "$URL" --match "$M" "$@"

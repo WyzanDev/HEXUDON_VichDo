@@ -1,0 +1,27 @@
+{
+  "base_url": "https://hexudon.hairbui76.id.vn",
+  "token": "",
+  "game_id": "",
+  "paths": {
+    "config": "/api/game/config",
+    "board": "/api/game/board",
+    "day": "/api/game/day",
+    "state": "/api/game/state",
+    "types": "/api/game/agent-types",
+    "actions": "/api/game/practice/actions",
+    "actions_match": "/api/game/actions"
+  },
+  "user_agent": "hexudon-room/1.0",
+  "http_timeout_seconds": 5,
+  "solve_seconds": 3.0,
+  "select_mode": "auto",
+  "cover_threads_alone": 12,
+  "solvers": {
+    "types_backup": ["python", "solver/fallback.py", "types"],
+    "types_main": ["solver/greedy.exe"],
+    "day_backup": ["python", "solver/fallback.py", "day"],
+    "day_main": ["solver/greedy.exe"],
+    "day_cover": []
+  },
+  "debug": false
+}

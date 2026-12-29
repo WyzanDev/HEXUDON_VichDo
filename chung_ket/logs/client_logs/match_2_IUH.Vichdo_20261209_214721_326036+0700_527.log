@@ -1,0 +1,23 @@
+{"time_epoch": 1796827641.3265133, "event": "SESSION_START", "contest_id": "match_2", "team_id": "IUH.Vichdo"}
+{"time_epoch": 1796827641.326615, "event": "CONSOLE", "stream": "stdout", "text": "📋 File log để gửi khi cần debug: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_2_IUH.Vichdo_20261209_214721_326036+0700_527.log"}
+{"time_epoch": 1796827641.3266377, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796827641.326761, "event": "HTTP_REQUEST", "request_id": "5d298eb40ae34c659e9f38c0dc14634a", "method": "GET", "path": "/api/game/route-probe", "query": {}, "payload": null}
+{"time_epoch": 1796827641.4633164, "event": "HTTP_RESPONSE", "request_id": "5d298eb40ae34c659e9f38c0dc14634a", "elapsed_sec": 0.13653048899999476, "response": {"error": "[Errno -2] Name or service not known"}}
+{"time_epoch": 1796827641.6620321, "event": "SESSION_ERROR", "traceback": "Traceback (most recent call last):\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 851, in client_log_session\n    yield path\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2109, in main\n    return _run_client(args, parser)\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2455, in _run_client\n    run_match_flow(server, args.match, team_id, token, solver_cmd, solver_display, args)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2301, in run_match_flow\n    name, qs = match_questions(server, token, match_id)\n               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2271, in match_questions\n    raise RuntimeError(f\"/manager/api/question: {qbody['error']}\")\nRuntimeError: /manager/api/question: <urlopen error [Errno -2] Name or service not known>\n"}
+{"time_epoch": 1796827641.6622477, "event": "CONSOLE", "stream": "stderr", "text": "Traceback (most recent call last):\n"}
+{"time_epoch": 1796827641.6622648, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796827641.6624756, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 851, in client_log_session\n    yield path\n"}
+{"time_epoch": 1796827641.6625416, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796827641.6625533, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2109, in main\n    return _run_client(args, parser)\n"}
+{"time_epoch": 1796827641.6625621, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796827641.662571, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2455, in _run_client\n    run_match_flow(server, args.match, team_id, token, solver_cmd, solver_display, args)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+{"time_epoch": 1796827641.6625814, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796827641.6625898, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2301, in run_match_flow\n    name, qs = match_questions(server, token, match_id)\n               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+{"time_epoch": 1796827641.6625965, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796827641.6626039, "event": "CONSOLE", "stream": "stderr", "text": "  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 2271, in match_questions\n    raise RuntimeError(f\"/manager/api/question: {qbody['error']}\")\n"}
+{"time_epoch": 1796827641.6626105, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796827641.6626346, "event": "CONSOLE", "stream": "stderr", "text": "RuntimeError: /manager/api/question: <urlopen error [Errno -2] Name or service not known>\n"}
+{"time_epoch": 1796827641.6626523, "event": "CONSOLE", "stream": "stderr", "text": ""}
+{"time_epoch": 1796827641.662706, "event": "CONSOLE", "stream": "stdout", "text": "📋 Log cuộc thi đã lưu tại: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_2_IUH.Vichdo_20261209_214721_326036+0700_527.log"}
+{"time_epoch": 1796827641.6627321, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796827641.6627438, "event": "SESSION_END", "contest_id": "match_2", "team_id": "IUH.Vichdo"}

@@ -1,0 +1,66 @@
+{
+  "c57bfe4b-55ef-416f-893f-1ccaf86a8b87": {
+    "score": [
+      20,
+      200,
+      609
+    ],
+    "semantic_sha256": "073ac4e3d093ef4cbe6f8c700ee13c53ca2a172b088faabead3961c81218df0d"
+  },
+  "ca50dfe3-0423-4c4d-be40-7520becda4cf": {
+    "score": [
+      20,
+      200,
+      630
+    ],
+    "semantic_sha256": "e401522579f566b92bb716d6c222dd60d1d0afca1ec076870f877c5c8d7a7ece"
+  },
+  "83f54883-4731-472e-bec2-f36f161b1374": {
+    "score": [
+      20,
+      200,
+      627
+    ],
+    "semantic_sha256": "cb8893aaaf0f7500b4b7852facce97e945cd1c21646d9568dbd064e0ae2187e8"
+  },
+  "764f35b8-83d2-45f8-99ef-8561a8ceeed3": {
+    "score": [
+      15,
+      150,
+      717
+    ],
+    "semantic_sha256": "1e04607b834a5b51930b2cb1bd6076217322b8c5354c7b4e8ec28fbf64c895db"
+  },
+  "66bb1d31-0e5e-44b7-a5db-88cb20e31775": {
+    "score": [
+      15,
+      150,
+      797
+    ],
+    "semantic_sha256": "3cb26e1435cc177c51681ad54d4cd9f9b83f2cab27a2fcb45d03136895014334"
+  },
+  "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6": {
+    "score": [
+      15,
+      150,
+      666
+    ],
+    "semantic_sha256": "e62be005d0672cd071bb4c54b565b110cfcb9b3aa9e185a93bee460faea468d6"
+  },
+  "aedebf80-4659-4b77-ae06-0aa2e272baa5": {
+    "score": [
+      15,
+      150,
+      670
+    ],
+    "semantic_sha256": "d35b2894e0a01d0dc89a3878edfe879ec06d0e2d2ec8be20d533b19d33a294c4"
+  },
+  "483dd871-8ccf-402d-971b-9f17c4615a8a": {
+    "score": [
+      15,
+      150,
+      669
+    ],
+    "semantic_sha256": "d7b1ff331448b2c7265e56aa38b718f4121e1039e3b9139ee9a6b2950eb82fec"
+  }
+}

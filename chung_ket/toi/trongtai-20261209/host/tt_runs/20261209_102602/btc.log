@@ -1,0 +1,7 @@
+BTC match server 127.0.0.1:[9100] -> host 127.0.0.1:9101; matches: []
+[auto-join] tt -> match 8723 Q01: True
+[match 8723] bắt đầu Q01 (6447b3b1-411c-4288-a0a6-7e7927a37be4): True
+[auto-join] tt -> match 8724 Q01: True
+[match 8724] bắt đầu Q01 (b4ebf3dc-3099-4feb-bd2c-fa46bcf50697): True
+[auto-join] tt -> match 8725 Q01: True
+[match 8725] bắt đầu Q01 (acd0e293-9863-4d90-ba5b-a09245c4dba3): True

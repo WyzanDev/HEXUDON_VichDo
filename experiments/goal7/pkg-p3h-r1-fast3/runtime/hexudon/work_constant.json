@@ -1,0 +1,45 @@
+{
+ "units_per_second": 1000.0,
+ "overhead_seconds": 0.3,
+ "weights": {
+  "dec": 0.4901156618303989,
+  "hb:orienteer-paths": 0.000887707629728481,
+  "hb:route-master": 0.0527264162726062,
+  "hb:tanker-timeline": 4.6221460316974455e-05,
+  "op:nodes": 7.477782803516682e-05,
+  "route": 0.011852380706398647,
+  "simcap": 0.004088134834745466,
+  "sr:pts_steps": 0.04015139449969444,
+  "sr:work": 0.00014150807703924978,
+  "tc:eval_fleet_nodes": 0.007200055088753675,
+  "tc:solve_nodes": 0.0021199156926362903,
+  "tt:contacts_steps": 4.005488846789467e-05,
+  "wb_cut": 1
+ },
+ "fit": {
+  "source": "det-eval-20261124 wb-trace2-* (solo, 32 maps, aa1 seeds, HEXUDON_WB_TRACE=1)",
+  "method": "minimax ratio LP on plan_day rows with wall >= 1 s (step4/fit_weights.py --lp 1.0)",
+  "note": "weights are units per counted event; 1000 units = 1 s at the slowest fitted row on the reference machine"
+ },
+ "calibration": {
+  "days": 204,
+  "quantile": 0.0,
+  "safety": 1.0,
+  "units_per_second": 1000.0,
+  "rate_min": [
+   999.9999999999998,
+   "/home/ubuntu/Documents/PROCON/artifacts/live-maquy-20261119/runs/det-eval-20261124/wb-trace2-br12/br12_m3_q3-20261127/arm/day4.stdout",
+   5.69
+  ],
+  "rate_p05": 1107.4578929470124,
+  "rate_p50": 1634.2855688521302,
+  "rate_max": 3102.940640866768,
+  "date": "2026-11-25 07:58",
+  "host": "ubuntu-HP-Pavilion-Laptop-15-eg0xxx",
+  "sources": [
+   "/home/ubuntu/Documents/PROCON/artifacts/live-maquy-20261119/runs/det-eval-20261124/wb-trace2-mq",
+   "/home/ubuntu/Documents/PROCON/artifacts/live-maquy-20261119/runs/det-eval-20261124/wb-trace2-br12",
+   "/home/ubuntu/Documents/PROCON/artifacts/live-maquy-20261119/runs/det-eval-20261124/wb-trace2-br18"
+  ]
+ }
+}

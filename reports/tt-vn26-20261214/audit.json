@@ -1,0 +1,2448 @@
+{
+  "arms": {
+    "old": {
+      "originals": 244,
+      "better_today_available": 1,
+      "pick_hexa": 54,
+      "days": 122,
+      "transitions": 107,
+      "continuations": 428,
+      "pick_alns": 68,
+      "tc1": 367,
+      "tc2": 3031,
+      "tc3": 5173,
+      "missing_days": 24,
+      "missing_types": 47,
+      "missing_tc1": 0,
+      "full_maps": 8,
+      "p95": 9.7891,
+      "maximum": 10.0431,
+      "seconds": 1149.032
+    },
+    "new": {
+      "originals": 244,
+      "better_today_available": 1,
+      "pick_alns": 73,
+      "days": 122,
+      "beam_replays": 8437,
+      "beam_valid": 2684,
+      "beam_kept": 86,
+      "depth_3": 56,
+      "forecaster_hexa": 107,
+      "failed": 0,
+      "projected": 401,
+      "cut": 1,
+      "skipped": 0,
+      "transitions": 107,
+      "continuations": 428,
+      "cells": 25798,
+      "cells_base_wrong": 3976,
+      "cells_base_cost": 5622,
+      "cells_new_wrong": 2495,
+      "cells_new_cost": 3363,
+      "moves": 8831,
+      "moves_base_wrong": 2166,
+      "moves_base_cost": 3003,
+      "moves_new_wrong": 1240,
+      "moves_new_cost": 1633,
+      "beam_plus_today": 0,
+      "depth_2": 43,
+      "pick_hexa": 39,
+      "depth_1": 7,
+      "tc1": 367,
+      "tc2": 3029,
+      "tc3": 5143,
+      "missing_days": 24,
+      "missing_types": 49,
+      "missing_tc1": 0,
+      "full_maps": 8,
+      "pick_beam_hexa": 8,
+      "pick_beam_alns": 2,
+      "depth_0": 1,
+      "p95": 9.5993,
+      "maximum": 9.9579,
+      "seconds": 1126.05
+    }
+  },
+  "tc2": {
+    "tie": 12,
+    "loss": 2,
+    "win": 1
+  },
+  "overall": {
+    "win": 4,
+    "loss": 10,
+    "tie": 1
+  },
+  "misses": [
+    {
+      "map": "M13-G4",
+      "arm": "old",
+      "day": 9,
+      "steps": 66,
+      "missing": [
+        2
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 31,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 31,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M13-G4",
+      "arm": "new",
+      "day": 6,
+      "steps": 71,
+      "missing": [
+        12
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 31,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 31,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M13-G4",
+      "arm": "new",
+      "day": 9,
+      "steps": 66,
+      "missing": [
+        10,
+        16
+      ],
+      "alns": 30,
+      "hexa": 30,
+      "pick": "beam_alns",
+      "got": 30,
+      "previous_pick": "hexa",
+      "forecast_types": 30,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": [
+              30,
+              30
+            ],
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M15-G3",
+      "arm": "old",
+      "day": 3,
+      "steps": 68,
+      "missing": [
+        26
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 32,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 32,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 32,
+          "predicted_next": 32,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M15-G3",
+      "arm": "old",
+      "day": 6,
+      "steps": 65,
+      "missing": [
+        10
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "hexa",
+      "forecast_types": 30,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 29,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M15-G3",
+      "arm": "new",
+      "day": 6,
+      "steps": 65,
+      "missing": [
+        9,
+        10
+      ],
+      "alns": 30,
+      "hexa": 30,
+      "pick": "alns",
+      "got": 30,
+      "previous_pick": "hexa",
+      "forecast_types": 30,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M15-G3",
+      "arm": "new",
+      "day": 9,
+      "steps": 78,
+      "missing": [
+        10
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 31,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 31,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_alns": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M19-G4",
+      "arm": "old",
+      "day": 2,
+      "steps": 66,
+      "missing": [
+        11
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 32,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 32,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 32,
+          "predicted_next": 31,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M19-G4",
+      "arm": "old",
+      "day": 6,
+      "steps": 87,
+      "missing": [
+        11
+      ],
+      "alns": 31,
+      "hexa": 32,
+      "pick": "alns",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 32,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 32,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 32,
+          "predicted_next": 32,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M19-G4",
+      "arm": "old",
+      "day": 7,
+      "steps": 73,
+      "missing": [
+        11
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 31,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 31,
+          "predicted_next": 31,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 32,
+          "predicted_next": 29,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M19-G4",
+      "arm": "new",
+      "day": 2,
+      "steps": 66,
+      "missing": [
+        11
+      ],
+      "alns": 31,
+      "hexa": 31,
+      "pick": "hexa",
+      "got": 31,
+      "previous_pick": "alns",
+      "forecast_types": 32,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "alns": {
+          "today": 32,
+          "predicted_next": 32,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M19-G4",
+      "arm": "new",
+      "day": 7,
+      "steps": 73,
+      "missing": [
+        0,
+        28
+      ],
+      "alns": 29,
+      "hexa": 30,
+      "pick": "beam_hexa",
+      "got": 30,
+      "previous_pick": "alns",
+      "forecast_types": 31,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 32,
+          "predicted_next": 31,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_alns": {
+          "today": 32,
+          "predicted_next": 30,
+          "plans": {
+            "alns": "overrun",
+            "hexa": [
+              30,
+              30
+            ]
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G1",
+      "arm": "old",
+      "day": 6,
+      "steps": 56,
+      "missing": [
+        9
+      ],
+      "alns": 17,
+      "hexa": 17,
+      "pick": "hexa",
+      "got": 17,
+      "previous_pick": "alns",
+      "forecast_types": 18,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 18,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 18,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G1",
+      "arm": "new",
+      "day": 5,
+      "steps": 52,
+      "missing": [
+        16
+      ],
+      "alns": 16,
+      "hexa": 17,
+      "pick": "hexa",
+      "got": 17,
+      "previous_pick": "alns",
+      "forecast_types": 18,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 18,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_alns": {
+          "today": 18,
+          "predicted_next": 17,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "old",
+      "day": 2,
+      "steps": 60,
+      "missing": [
+        10
+      ],
+      "alns": 17,
+      "hexa": 17,
+      "pick": "alns",
+      "got": 17,
+      "previous_pick": "hexa",
+      "forecast_types": 18,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 18,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 18,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "old",
+      "day": 3,
+      "steps": 60,
+      "missing": [
+        9,
+        10
+      ],
+      "alns": 16,
+      "hexa": 16,
+      "pick": "alns",
+      "got": 16,
+      "previous_pick": "alns",
+      "forecast_types": 18,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 17,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 17,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "old",
+      "day": 4,
+      "steps": 48,
+      "missing": [
+        5,
+        9,
+        10
+      ],
+      "alns": 15,
+      "hexa": 15,
+      "pick": "hexa",
+      "got": 15,
+      "previous_pick": "alns",
+      "forecast_types": 16,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 16,
+          "predicted_next": 16,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 16,
+          "predicted_next": 15,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "old",
+      "day": 5,
+      "steps": 64,
+      "missing": [
+        13,
+        14
+      ],
+      "alns": 16,
+      "hexa": 16,
+      "pick": "hexa",
+      "got": 16,
+      "previous_pick": "hexa",
+      "forecast_types": 16,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 15,
+          "predicted_next": 16,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 15,
+          "predicted_next": 16,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "old",
+      "day": 6,
+      "steps": 52,
+      "missing": [
+        4,
+        7,
+        14
+      ],
+      "alns": 15,
+      "hexa": 15,
+      "pick": "hexa",
+      "got": 15,
+      "previous_pick": "hexa",
+      "forecast_types": 15,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 16,
+          "predicted_next": 14,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 16,
+          "predicted_next": 15,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "new",
+      "day": 2,
+      "steps": 60,
+      "missing": [
+        3,
+        8,
+        12
+      ],
+      "alns": 15,
+      "hexa": 15,
+      "pick": "hexa",
+      "got": 15,
+      "previous_pick": "hexa",
+      "forecast_types": 17,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 18,
+          "predicted_next": 17,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 18,
+          "predicted_next": 17,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "new",
+      "day": 3,
+      "steps": 60,
+      "missing": [
+        10,
+        11
+      ],
+      "alns": 16,
+      "hexa": 16,
+      "pick": "hexa",
+      "got": 16,
+      "previous_pick": "hexa",
+      "forecast_types": 16,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 15,
+          "predicted_next": 16,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "alns": {
+          "today": 15,
+          "predicted_next": 16,
+          "plans": {
+            "alns": [
+              16,
+              19
+            ],
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "new",
+      "day": 4,
+      "steps": 48,
+      "missing": [
+        9,
+        10,
+        12
+      ],
+      "alns": 15,
+      "hexa": 15,
+      "pick": "beam_hexa",
+      "got": 15,
+      "previous_pick": "hexa",
+      "forecast_types": 15,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 16,
+          "predicted_next": 15,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 16,
+          "predicted_next": 15,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "new",
+      "day": 5,
+      "steps": 64,
+      "missing": [
+        12
+      ],
+      "alns": 17,
+      "hexa": 17,
+      "pick": "beam_hexa",
+      "got": 17,
+      "previous_pick": "beam_hexa",
+      "forecast_types": 18,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 15,
+          "predicted_next": 17,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 15,
+          "predicted_next": 18,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "new",
+      "day": 6,
+      "steps": 52,
+      "missing": [
+        3
+      ],
+      "alns": 16,
+      "hexa": 17,
+      "pick": "hexa",
+      "got": 17,
+      "previous_pick": "beam_hexa",
+      "forecast_types": 16,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 17,
+          "predicted_next": 15,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 17,
+          "predicted_next": 16,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G2",
+      "arm": "new",
+      "day": 7,
+      "steps": 72,
+      "missing": [
+        10
+      ],
+      "alns": 17,
+      "hexa": 17,
+      "pick": "hexa",
+      "got": 17,
+      "previous_pick": "hexa",
+      "forecast_types": 17,
+      "replayed": {
+        "alns": [
+          16,
+          17
+        ],
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 17,
+          "predicted_next": 17,
+          "plans": {
+            "alns": [
+              16,
+              17
+            ],
+            "hexa": "overrun"
+          }
+        },
+        "alns": {
+          "today": 16,
+          "predicted_next": 17,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "old",
+      "day": 3,
+      "steps": 68,
+      "missing": [
+        11,
+        16,
+        24
+      ],
+      "alns": 22,
+      "hexa": 23,
+      "pick": "hexa",
+      "got": 23,
+      "previous_pick": "alns",
+      "forecast_types": 25,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 26,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 25,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "old",
+      "day": 4,
+      "steps": 64,
+      "missing": [
+        7,
+        9,
+        15,
+        21,
+        25
+      ],
+      "alns": 21,
+      "hexa": 21,
+      "pick": "hexa",
+      "got": 21,
+      "previous_pick": "hexa",
+      "forecast_types": 21,
+      "replayed": {
+        "alns": [
+          21,
+          22
+        ],
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 22,
+          "predicted_next": 22,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 23,
+          "predicted_next": 21,
+          "plans": {
+            "alns": [
+              21,
+              22
+            ],
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "old",
+      "day": 5,
+      "steps": 68,
+      "missing": [
+        9,
+        21,
+        25
+      ],
+      "alns": 23,
+      "hexa": 23,
+      "pick": "alns",
+      "got": 23,
+      "previous_pick": "hexa",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 21,
+          "predicted_next": 23,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 21,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "old",
+      "day": 6,
+      "steps": 80,
+      "missing": [
+        9
+      ],
+      "alns": 25,
+      "hexa": 25,
+      "pick": "alns",
+      "got": 25,
+      "previous_pick": "alns",
+      "forecast_types": 25,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 23,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 23,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "old",
+      "day": 7,
+      "steps": 68,
+      "missing": [
+        6,
+        7,
+        12
+      ],
+      "alns": 23,
+      "hexa": 23,
+      "pick": "alns",
+      "got": 23,
+      "previous_pick": "alns",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 25,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 25,
+          "predicted_next": 23,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "old",
+      "day": 8,
+      "steps": 68,
+      "missing": [
+        12,
+        25
+      ],
+      "alns": 23,
+      "hexa": 24,
+      "pick": "hexa",
+      "got": 24,
+      "previous_pick": "alns",
+      "forecast_types": 25,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 23,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 23,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "new",
+      "day": 3,
+      "steps": 68,
+      "missing": [
+        3,
+        5,
+        6,
+        20
+      ],
+      "alns": 22,
+      "hexa": 22,
+      "pick": "alns",
+      "got": 22,
+      "previous_pick": "alns",
+      "forecast_types": 22,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 26,
+          "predicted_next": 22,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 26,
+          "predicted_next": 22,
+          "plans": {
+            "alns": [
+              22,
+              23
+            ],
+            "hexa": [
+              22,
+              22
+            ]
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "new",
+      "day": 4,
+      "steps": 64,
+      "missing": [
+        6,
+        9,
+        15,
+        20
+      ],
+      "alns": 21,
+      "hexa": 22,
+      "pick": "hexa",
+      "got": 22,
+      "previous_pick": "alns",
+      "forecast_types": 21,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 22,
+          "predicted_next": 21,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_alns": {
+          "today": 22,
+          "predicted_next": 20,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "new",
+      "day": 5,
+      "steps": 68,
+      "missing": [
+        9,
+        10,
+        11
+      ],
+      "alns": 23,
+      "hexa": 24,
+      "pick": "alns",
+      "got": 23,
+      "previous_pick": "hexa",
+      "forecast_types": 22,
+      "replayed": {
+        "alns": [
+          22,
+          23
+        ],
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 22,
+          "predicted_next": 22,
+          "plans": {
+            "alns": [
+              22,
+              23
+            ],
+            "hexa": "overrun"
+          }
+        },
+        "alns": {
+          "today": 21,
+          "predicted_next": 22,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "new",
+      "day": 6,
+      "steps": 80,
+      "missing": [
+        11
+      ],
+      "alns": 25,
+      "hexa": 25,
+      "pick": "alns",
+      "got": 25,
+      "previous_pick": "alns",
+      "forecast_types": 25,
+      "replayed": {
+        "alns": [
+          25,
+          30
+        ],
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 24,
+          "predicted_next": 22,
+          "plans": {
+            "alns": "invalid",
+            "hexa": "overrun"
+          }
+        },
+        "alns": {
+          "today": 23,
+          "predicted_next": 25,
+          "plans": {
+            "alns": [
+              25,
+              30
+            ],
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "new",
+      "day": 7,
+      "steps": 68,
+      "missing": [
+        3,
+        11
+      ],
+      "alns": 24,
+      "hexa": 24,
+      "pick": "hexa",
+      "got": 24,
+      "previous_pick": "alns",
+      "forecast_types": 23,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 25,
+          "predicted_next": 23,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 25,
+          "predicted_next": 23,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G3",
+      "arm": "new",
+      "day": 8,
+      "steps": 68,
+      "missing": [
+        3,
+        11
+      ],
+      "alns": 24,
+      "hexa": 24,
+      "pick": "alns",
+      "got": 24,
+      "previous_pick": "hexa",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 24,
+          "predicted_next": 23,
+          "plans": {
+            "alns": [
+              23,
+              25
+            ],
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 24,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "old",
+      "day": 3,
+      "steps": 72,
+      "missing": [
+        4
+      ],
+      "alns": 24,
+      "hexa": 25,
+      "pick": "hexa",
+      "got": 25,
+      "previous_pick": "alns",
+      "forecast_types": 26,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 26,
+          "predicted_next": 26,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 26,
+          "predicted_next": 26,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "old",
+      "day": 4,
+      "steps": 64,
+      "missing": [
+        4,
+        10
+      ],
+      "alns": 24,
+      "hexa": 24,
+      "pick": "hexa",
+      "got": 24,
+      "previous_pick": "hexa",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 24,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 25,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "old",
+      "day": 5,
+      "steps": 72,
+      "missing": [
+        6,
+        7
+      ],
+      "alns": 22,
+      "hexa": 24,
+      "pick": "hexa",
+      "got": 24,
+      "previous_pick": "hexa",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 24,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 24,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "old",
+      "day": 6,
+      "steps": 76,
+      "missing": [
+        10,
+        20
+      ],
+      "alns": 23,
+      "hexa": 24,
+      "pick": "hexa",
+      "got": 24,
+      "previous_pick": "hexa",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 22,
+          "predicted_next": 23,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 24,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "old",
+      "day": 7,
+      "steps": 64,
+      "missing": [
+        10,
+        22
+      ],
+      "alns": 24,
+      "hexa": 24,
+      "pick": "hexa",
+      "got": 24,
+      "previous_pick": "hexa",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 23,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 24,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "old",
+      "day": 8,
+      "steps": 68,
+      "missing": [
+        10,
+        15,
+        22
+      ],
+      "alns": 23,
+      "hexa": 23,
+      "pick": "hexa",
+      "got": 23,
+      "previous_pick": "hexa",
+      "forecast_types": 24,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 24,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 24,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "new",
+      "day": 3,
+      "steps": 72,
+      "missing": [
+        5
+      ],
+      "alns": 25,
+      "hexa": 25,
+      "pick": "alns",
+      "got": 25,
+      "previous_pick": "alns",
+      "forecast_types": 25,
+      "replayed": {
+        "alns": [
+          25,
+          28
+        ],
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 26,
+          "predicted_next": 25,
+          "plans": {
+            "alns": [
+              25,
+              28
+            ],
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 26,
+          "predicted_next": 23,
+          "plans": {
+            "alns": "overrun",
+            "hexa": [
+              23,
+              27
+            ]
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "new",
+      "day": 4,
+      "steps": 64,
+      "missing": [
+        1
+      ],
+      "alns": 24,
+      "hexa": 25,
+      "pick": "hexa",
+      "got": 25,
+      "previous_pick": "alns",
+      "forecast_types": 25,
+      "replayed": {
+        "alns": [
+          24,
+          25
+        ],
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "alns": {
+          "today": 25,
+          "predicted_next": 25,
+          "plans": {
+            "alns": [
+              24,
+              25
+            ],
+            "hexa": "overrun"
+          }
+        },
+        "hexa": {
+          "today": 25,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "invalid",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "new",
+      "day": 5,
+      "steps": 72,
+      "missing": [
+        0
+      ],
+      "alns": 25,
+      "hexa": 25,
+      "pick": "alns",
+      "got": 25,
+      "previous_pick": "hexa",
+      "forecast_types": 25,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 25,
+          "predicted_next": 25,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 25,
+          "predicted_next": 24,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "new",
+      "day": 7,
+      "steps": 64,
+      "missing": [
+        1,
+        6,
+        7,
+        11,
+        23
+      ],
+      "alns": 21,
+      "hexa": 21,
+      "pick": "hexa",
+      "got": 21,
+      "previous_pick": "hexa",
+      "forecast_types": 21,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 26,
+          "predicted_next": 21,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_hexa": {
+          "today": 26,
+          "predicted_next": 20,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    },
+    {
+      "map": "M20-G4",
+      "arm": "new",
+      "day": 8,
+      "steps": 68,
+      "missing": [
+        0,
+        2,
+        9,
+        22
+      ],
+      "alns": 21,
+      "hexa": 22,
+      "pick": "hexa",
+      "got": 22,
+      "previous_pick": "hexa",
+      "forecast_types": 23,
+      "replayed": {
+        "alns": "overrun",
+        "hexa": "overrun"
+      },
+      "finalists": {
+        "hexa": {
+          "today": 21,
+          "predicted_next": 23,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        },
+        "beam_alns": {
+          "today": 21,
+          "predicted_next": 22,
+          "plans": {
+            "alns": "overrun",
+            "hexa": "overrun"
+          }
+        }
+      }
+    }
+  ],
+  "new_by_map": {
+    "M13-G1": {
+      "originals": 12,
+      "better_today_available": 0,
+      "pick_alns": 4,
+      "days": 6,
+      "beam_replays": 392,
+      "beam_valid": 220,
+      "beam_kept": 5,
+      "depth_3": 3,
+      "forecaster_hexa": 5,
+      "failed": 0,
+      "projected": 15,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 5,
+      "continuations": 20,
+      "cells": 340,
+      "cells_base_wrong": 96,
+      "cells_base_cost": 146,
+      "cells_new_wrong": 38,
+      "cells_new_cost": 55,
+      "moves": 325,
+      "moves_base_wrong": 78,
+      "moves_base_cost": 122,
+      "moves_new_wrong": 15,
+      "moves_new_cost": 21,
+      "beam_plus_today": 0,
+      "depth_2": 1,
+      "pick_hexa": 2,
+      "depth_1": 1
+    },
+    "M13-G2": {
+      "originals": 14,
+      "better_today_available": 0,
+      "pick_alns": 6,
+      "days": 7,
+      "beam_replays": 438,
+      "beam_valid": 128,
+      "beam_kept": 4,
+      "depth_2": 4,
+      "forecaster_hexa": 6,
+      "failed": 0,
+      "projected": 18,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 6,
+      "continuations": 24,
+      "cells": 576,
+      "cells_base_wrong": 207,
+      "cells_base_cost": 281,
+      "cells_new_wrong": 149,
+      "cells_new_cost": 201,
+      "moves": 136,
+      "moves_base_wrong": 51,
+      "moves_base_cost": 58,
+      "moves_new_wrong": 37,
+      "moves_new_cost": 44,
+      "beam_plus_today": 0,
+      "pick_hexa": 1,
+      "depth_1": 1,
+      "depth_3": 1
+    },
+    "M13-G3": {
+      "originals": 16,
+      "better_today_available": 0,
+      "pick_hexa": 5,
+      "days": 8,
+      "beam_replays": 569,
+      "beam_valid": 200,
+      "beam_kept": 6,
+      "depth_3": 4,
+      "forecaster_hexa": 7,
+      "failed": 0,
+      "projected": 21,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 7,
+      "continuations": 28,
+      "cells": 1414,
+      "cells_base_wrong": 197,
+      "cells_base_cost": 203,
+      "cells_new_wrong": 95,
+      "cells_new_cost": 98,
+      "moves": 649,
+      "moves_base_wrong": 133,
+      "moves_base_cost": 142,
+      "moves_new_wrong": 65,
+      "moves_new_cost": 73,
+      "beam_plus_today": 0,
+      "depth_2": 3,
+      "pick_alns": 3
+    },
+    "M13-G4": {
+      "originals": 20,
+      "better_today_available": 0,
+      "pick_alns": 6,
+      "days": 10,
+      "beam_replays": 720,
+      "beam_valid": 163,
+      "beam_kept": 7,
+      "depth_3": 5,
+      "forecaster_hexa": 9,
+      "failed": 0,
+      "projected": 27,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 9,
+      "continuations": 36,
+      "cells": 3132,
+      "cells_base_wrong": 193,
+      "cells_base_cost": 206,
+      "cells_new_wrong": 175,
+      "cells_new_cost": 180,
+      "moves": 785,
+      "moves_base_wrong": 110,
+      "moves_base_cost": 124,
+      "moves_new_wrong": 85,
+      "moves_new_cost": 89,
+      "beam_plus_today": 0,
+      "depth_2": 3,
+      "depth_1": 1,
+      "pick_hexa": 2,
+      "pick_beam_hexa": 1,
+      "pick_beam_alns": 1
+    },
+    "M15-G1": {
+      "originals": 14,
+      "better_today_available": 0,
+      "pick_alns": 7,
+      "days": 7,
+      "beam_replays": 363,
+      "beam_valid": 78,
+      "beam_kept": 4,
+      "depth_0": 1,
+      "forecaster_hexa": 6,
+      "failed": 0,
+      "projected": 24,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 6,
+      "continuations": 24,
+      "cells": 576,
+      "cells_base_wrong": 175,
+      "cells_base_cost": 242,
+      "cells_new_wrong": 112,
+      "cells_new_cost": 139,
+      "moves": 125,
+      "moves_base_wrong": 51,
+      "moves_base_cost": 69,
+      "moves_new_wrong": 33,
+      "moves_new_cost": 38,
+      "depth_3": 1,
+      "beam_plus_today": 0,
+      "depth_1": 1,
+      "depth_2": 3
+    },
+    "M15-G2": {
+      "originals": 16,
+      "better_today_available": 0,
+      "pick_alns": 7,
+      "days": 8,
+      "beam_replays": 566,
+      "beam_valid": 201,
+      "beam_kept": 7,
+      "depth_2": 2,
+      "forecaster_hexa": 7,
+      "failed": 0,
+      "projected": 28,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 7,
+      "continuations": 28,
+      "cells": 1414,
+      "cells_base_wrong": 87,
+      "cells_base_cost": 104,
+      "cells_new_wrong": 52,
+      "cells_new_cost": 64,
+      "moves": 525,
+      "moves_base_wrong": 97,
+      "moves_base_cost": 111,
+      "moves_new_wrong": 59,
+      "moves_new_cost": 75,
+      "beam_plus_today": 0,
+      "depth_3": 5,
+      "pick_beam_alns": 1
+    },
+    "M15-G3": {
+      "originals": 20,
+      "better_today_available": 0,
+      "pick_alns": 4,
+      "days": 10,
+      "beam_replays": 712,
+      "beam_valid": 172,
+      "beam_kept": 8,
+      "depth_3": 4,
+      "forecaster_hexa": 9,
+      "failed": 0,
+      "projected": 36,
+      "cut": 1,
+      "skipped": 0,
+      "transitions": 9,
+      "continuations": 36,
+      "cells": 3132,
+      "cells_base_wrong": 268,
+      "cells_base_cost": 295,
+      "cells_new_wrong": 188,
+      "cells_new_cost": 214,
+      "moves": 993,
+      "moves_base_wrong": 191,
+      "moves_base_cost": 212,
+      "moves_new_wrong": 115,
+      "moves_new_cost": 127,
+      "beam_plus_today": 0,
+      "pick_hexa": 6,
+      "depth_2": 4,
+      "depth_1": 1
+    },
+    "M19-G1": {
+      "originals": 16,
+      "better_today_available": 0,
+      "pick_alns": 6,
+      "days": 8,
+      "beam_replays": 534,
+      "beam_valid": 219,
+      "beam_kept": 7,
+      "depth_2": 2,
+      "forecaster_hexa": 7,
+      "failed": 0,
+      "projected": 28,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 7,
+      "continuations": 28,
+      "cells": 1414,
+      "cells_base_wrong": 160,
+      "cells_base_cost": 315,
+      "cells_new_wrong": 72,
+      "cells_new_cost": 106,
+      "moves": 624,
+      "moves_base_wrong": 176,
+      "moves_base_cost": 293,
+      "moves_new_wrong": 53,
+      "moves_new_cost": 68,
+      "beam_plus_today": 0,
+      "pick_hexa": 2,
+      "depth_3": 4,
+      "depth_1": 1
+    },
+    "M19-G2": {
+      "originals": 16,
+      "better_today_available": 0,
+      "pick_alns": 7,
+      "days": 8,
+      "beam_replays": 566,
+      "beam_valid": 165,
+      "beam_kept": 6,
+      "depth_3": 2,
+      "forecaster_hexa": 7,
+      "failed": 0,
+      "projected": 28,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 7,
+      "continuations": 28,
+      "cells": 1414,
+      "cells_base_wrong": 215,
+      "cells_base_cost": 368,
+      "cells_new_wrong": 122,
+      "cells_new_cost": 174,
+      "moves": 459,
+      "moves_base_wrong": 145,
+      "moves_base_cost": 218,
+      "moves_new_wrong": 63,
+      "moves_new_cost": 82,
+      "beam_plus_today": 0,
+      "depth_2": 5,
+      "pick_hexa": 1
+    },
+    "M19-G3": {
+      "originals": 20,
+      "better_today_available": 0,
+      "pick_alns": 5,
+      "days": 10,
+      "beam_replays": 738,
+      "beam_valid": 179,
+      "beam_kept": 8,
+      "depth_3": 7,
+      "forecaster_hexa": 9,
+      "failed": 0,
+      "projected": 36,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 9,
+      "continuations": 36,
+      "cells": 3132,
+      "cells_base_wrong": 86,
+      "cells_base_cost": 146,
+      "cells_new_wrong": 71,
+      "cells_new_cost": 126,
+      "moves": 1082,
+      "moves_base_wrong": 83,
+      "moves_base_cost": 116,
+      "moves_new_wrong": 78,
+      "moves_new_cost": 126,
+      "beam_plus_today": 0,
+      "pick_beam_hexa": 1,
+      "pick_hexa": 4,
+      "depth_2": 2
+    },
+    "M19-G4": {
+      "originals": 20,
+      "better_today_available": 0,
+      "pick_alns": 4,
+      "days": 10,
+      "beam_replays": 738,
+      "beam_valid": 254,
+      "beam_kept": 8,
+      "depth_2": 3,
+      "forecaster_hexa": 9,
+      "failed": 0,
+      "projected": 36,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 9,
+      "continuations": 36,
+      "cells": 3132,
+      "cells_base_wrong": 498,
+      "cells_base_cost": 565,
+      "cells_new_wrong": 353,
+      "cells_new_cost": 399,
+      "moves": 907,
+      "moves_base_wrong": 212,
+      "moves_base_cost": 245,
+      "moves_new_wrong": 157,
+      "moves_new_cost": 186,
+      "pick_hexa": 3,
+      "depth_3": 6,
+      "beam_plus_today": 0,
+      "pick_beam_hexa": 3
+    },
+    "M20-G1": {
+      "originals": 14,
+      "better_today_available": 0,
+      "pick_alns": 6,
+      "days": 7,
+      "beam_replays": 492,
+      "beam_valid": 152,
+      "beam_kept": 5,
+      "depth_2": 4,
+      "forecaster_hexa": 6,
+      "failed": 0,
+      "projected": 24,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 6,
+      "continuations": 24,
+      "cells": 1092,
+      "cells_base_wrong": 330,
+      "cells_base_cost": 438,
+      "cells_new_wrong": 135,
+      "cells_new_cost": 189,
+      "moves": 389,
+      "moves_base_wrong": 152,
+      "moves_base_cost": 194,
+      "moves_new_wrong": 66,
+      "moves_new_cost": 92,
+      "beam_plus_today": 0,
+      "depth_3": 2,
+      "pick_hexa": 1
+    },
+    "M20-G2": {
+      "originals": 14,
+      "better_today_available": 0,
+      "pick_hexa": 5,
+      "days": 7,
+      "beam_replays": 461,
+      "beam_valid": 158,
+      "beam_kept": 4,
+      "depth_3": 3,
+      "forecaster_hexa": 6,
+      "failed": 0,
+      "projected": 24,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 6,
+      "continuations": 24,
+      "cells": 1026,
+      "cells_base_wrong": 353,
+      "cells_base_cost": 587,
+      "cells_new_wrong": 221,
+      "cells_new_cost": 344,
+      "moves": 362,
+      "moves_base_wrong": 155,
+      "moves_base_cost": 250,
+      "moves_new_wrong": 98,
+      "moves_new_cost": 140,
+      "beam_plus_today": 0,
+      "depth_2": 2,
+      "pick_beam_hexa": 2,
+      "depth_1": 1
+    },
+    "M20-G3": {
+      "originals": 16,
+      "better_today_available": 1,
+      "pick_beam_hexa": 1,
+      "days": 8,
+      "beam_replays": 574,
+      "beam_valid": 195,
+      "beam_kept": 3,
+      "depth_3": 3,
+      "forecaster_hexa": 7,
+      "failed": 0,
+      "projected": 28,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 7,
+      "continuations": 28,
+      "beam_plus_today": 0,
+      "cells": 1925,
+      "cells_base_wrong": 504,
+      "cells_base_cost": 759,
+      "cells_new_wrong": 388,
+      "cells_new_cost": 610,
+      "moves": 704,
+      "moves_base_wrong": 239,
+      "moves_base_cost": 359,
+      "moves_new_wrong": 180,
+      "moves_new_cost": 279,
+      "pick_alns": 5,
+      "depth_2": 4,
+      "pick_hexa": 2
+    },
+    "M20-G4": {
+      "originals": 16,
+      "better_today_available": 0,
+      "pick_hexa": 5,
+      "days": 8,
+      "beam_replays": 574,
+      "beam_valid": 200,
+      "beam_kept": 4,
+      "depth_3": 6,
+      "forecaster_hexa": 7,
+      "failed": 0,
+      "projected": 28,
+      "cut": 0,
+      "skipped": 0,
+      "transitions": 7,
+      "continuations": 28,
+      "cells": 2079,
+      "cells_base_wrong": 607,
+      "cells_base_cost": 967,
+      "cells_new_wrong": 324,
+      "cells_new_cost": 464,
+      "moves": 766,
+      "moves_base_wrong": 293,
+      "moves_base_cost": 490,
+      "moves_new_wrong": 136,
+      "moves_new_cost": 193,
+      "beam_plus_today": 0,
+      "pick_alns": 3,
+      "depth_2": 1
+    }
+  },
+  "package": {
+    "sha256": "f459ecf223bf5cb796b9866af02b73f4bc39607263f19560a3ca12c74ed5895f",
+    "checked": [
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/__init__.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/fleet.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/game.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/host_solver.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/offline.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/play.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/solver.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa/traffic.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa4u/bin/hexa4u",
+      "PROCON_TT/hexudon-tt/HEXA_4U/hexa4u/host_solver.py",
+      "PROCON_TT/hexudon-tt/HEXA_4U/src/hexudon_cli/core/day.py",
+      "PROCON_TT/hexudon-tt/solution/bin/hexudon_m2",
+      "PROCON_TT/hexudon-tt/solution/bin/m2_solve",
+      "PROCON_TT/hexudon-tt/solution/runtime/hexudon/__init__.py",
+      "PROCON_TT/hexudon-tt/solution/runtime/hexudon/core/__init__.py",
+      "PROCON_TT/hexudon-tt/solution/runtime/hexudon/core/models.py",
+      "PROCON_TT/hexudon-tt/solution/runtime/hexudon/core/simulator.py",
+      "PROCON_TT/hexudon-tt/trongtai/arbiter.py",
+      "PROCON_TT/hexudon-tt/trongtai/tt_core.py"
+    ]
+  }
+}

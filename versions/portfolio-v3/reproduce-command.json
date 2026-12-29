@@ -1,0 +1,16 @@
+{
+  "env": {
+    "PYTHONHASHSEED": "0"
+  },
+  "cwd": "/home/ubuntu/Documents/PROCON",
+  "argv": [
+    "/home/ubuntu/Documents/PROCON/.venv/bin/python",
+    "/home/ubuntu/Documents/PROCON/versions/portfolio-v3/evaluate.py",
+    "--label",
+    "portfolio-v3-from-frozen-version",
+    "--all",
+    "--search",
+    "/home/ubuntu/Documents/PROCON/versions/portfolio-v3/search.json"
+  ],
+  "note": "Choose a fresh label when the output folder exists; no API requests."
+}

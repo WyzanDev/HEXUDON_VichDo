@@ -1,0 +1,84 @@
+{
+  "schema_version": "hexudon.snapshot/v1",
+  "target": {
+    "profile": "demo-local",
+    "service": "http://127.0.0.1:8765",
+    "mode": "practice",
+    "game_id": "demo-local-game"
+  },
+  "captured_at": 1794000000,
+  "complete_for_submit": true,
+  "consistency": "verified_local_checks",
+  "responses": {
+    "config": {
+      "ok": true,
+      "status": 200,
+      "data": {
+        "game_id": "demo-local-game",
+        "map": {
+          "height": 8,
+          "width": 8,
+          "cells": [
+            [0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0, 0, 0]
+          ]
+        },
+        "spots": [
+          {"brand": 0, "pos": 27, "stocks": 12}
+        ],
+        "fuelLimit": 10,
+        "daySteps": [4]
+      }
+    },
+    "board": {
+      "ok": true,
+      "status": 200,
+      "data": {
+        "game_id": "demo-local-game",
+        "height": 8,
+        "width": 8,
+        "cells": [
+          [0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0],
+          [0, 0, 0, 0, 0, 0, 0, 0]
+        ],
+        "spots": [
+          {"brand": 0, "pos": 27, "stocks": 12}
+        ]
+      }
+    },
+    "day": {
+      "ok": true,
+      "status": 200,
+      "data": {
+        "game_id": "demo-local-game",
+        "day": 0,
+        "steps": 4,
+        "agents": [
+          {"pos": 0, "fuel": 10, "type": 0},
+          {"pos": 9, "fuel": 10, "type": 0},
+          {"pos": 18, "fuel": 10, "type": 1}
+        ]
+      }
+    },
+    "state": {
+      "ok": true,
+      "status": 200,
+      "data": {
+        "game_id": "demo-local-game",
+        "countdown_seconds": 120
+      }
+    }
+  }
+}

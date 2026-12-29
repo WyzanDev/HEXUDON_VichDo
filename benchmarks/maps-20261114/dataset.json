@@ -1,0 +1,106 @@
+[
+  {
+    "game_id": "f06e9b26-9e6e-4401-b058-7bceaddf10cb",
+    "group": "mock_test",
+    "input": "inputs/f06e9b26-9e6e-4401-b058-7bceaddf10cb.json",
+    "question": "Q01",
+    "sha256": "b5ad8e330a27f218fd8dd78224cf4af0820a4e271d98f50b829851bcbb76c5a5",
+    "simulation_sha256": "38bbbb1ae7ac393194f9ef98afd728113d74d7cfb0fbb66d57fd682bfde6f403"
+  },
+  {
+    "game_id": "ca4f5676-4ee2-4b07-8503-7074e5489757",
+    "group": "mock_test",
+    "input": "inputs/ca4f5676-4ee2-4b07-8503-7074e5489757.json",
+    "question": "Q02",
+    "sha256": "63563faaf795ea77daaf40e1843598319e30e8058a83755ab9d2935e3a59ca7e",
+    "simulation_sha256": "fde76701ac3848effdc7acfa3b37caa4ce8bbe7412a151fd81e47ee9841753f2"
+  },
+  {
+    "game_id": "1addebd7-50bd-4536-8261-b6186b2a9569",
+    "group": "mock_test",
+    "input": "inputs/1addebd7-50bd-4536-8261-b6186b2a9569.json",
+    "question": "Q03",
+    "sha256": "72106e3c67066d27a9b487074d11b30b0238c389b80718922870618e8e1a56a2",
+    "simulation_sha256": "0f71148c4ffd1bb3390ca8817b9e8b2b6d1c99e4be86738e2428eb97d65d70fd"
+  },
+  {
+    "game_id": "087d9b9a-9cf5-4838-9fc1-ad49c36a7190",
+    "group": "mock_test",
+    "input": "inputs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190.json",
+    "question": "Q04",
+    "sha256": "568e0a9560c8dfa2d32669be13b0340fbbd7660430480459fc0712a007e8cfca",
+    "simulation_sha256": "0535f34a3e8e46827e3a7626370ab273331c06f8653314e5f316649df1f741ce"
+  },
+  {
+    "game_id": "2dd1ab59-8954-4a8c-8400-2529e47cafa9",
+    "group": "mock_test",
+    "input": "inputs/2dd1ab59-8954-4a8c-8400-2529e47cafa9.json",
+    "question": "Q05",
+    "sha256": "cc2f42b0481750b7681758760a333649233587f4a9fa44191b84427cf3cabe54",
+    "simulation_sha256": "d48c8643e4aa7560e40395b5cdc469f03205b83a145de13bbe62d690494220da"
+  },
+  {
+    "game_id": "de0d6219-87b4-4ecb-ba65-14d640ec31a4",
+    "group": "mock_test",
+    "input": "inputs/de0d6219-87b4-4ecb-ba65-14d640ec31a4.json",
+    "question": "Q06",
+    "sha256": "e254799a9c0832c2f88f0a0946d767af9e2d68107bfb76551b75ad529c1ffb92",
+    "simulation_sha256": "05054cb930e69761c6c687c0948a0e9b425417b15bea13bc63cefc3334c47da8"
+  },
+  {
+    "game_id": "58924333-dcc6-491a-abe4-74b5fe82447f",
+    "group": "mock_test",
+    "input": "inputs/58924333-dcc6-491a-abe4-74b5fe82447f.json",
+    "question": "Q11",
+    "sha256": "c48919075dcea97032c0c8def88ec27555e52fe9988d34b1b43e2ff7aa8d801c",
+    "simulation_sha256": "8b1ae792da74a52b41ba46b1d5516d43bdfeaadaf9ece6560933d2c803c567db"
+  },
+  {
+    "game_id": "004df232-875a-4ce9-92dd-81cbf8aa8e3b",
+    "group": "mock_test",
+    "input": "inputs/004df232-875a-4ce9-92dd-81cbf8aa8e3b.json",
+    "question": "Q18",
+    "sha256": "74323ebcfe9d5fd0e9e5e0bcdec83ba79bdcc7a671e1e6714475820f149053ee",
+    "simulation_sha256": "667f2b2a52663aaa5f67502ce6ede31ff1082cad5992240ee51bc81080404ab4"
+  },
+  {
+    "game_id": "d7471f1d-387d-48c4-9c51-066b2003feb6",
+    "group": "practice",
+    "input": "inputs/d7471f1d-387d-48c4-9c51-066b2003feb6.json",
+    "question": "Q01",
+    "sha256": "76aeed8fd2816e7897fe52fc127f79edd08eaaa3bca711a8762f6aecee6d0085",
+    "simulation_sha256": "42e2ceb0c0f1282555c84e54190da1d0077957b09384443d66e9b4d7a02ea079"
+  },
+  {
+    "game_id": "aa3bb06f-69be-48a0-abb0-065c92612ca1",
+    "group": "practice",
+    "input": "inputs/aa3bb06f-69be-48a0-abb0-065c92612ca1.json",
+    "question": "Q02",
+    "sha256": "05e4cee73c07e28aebaa432278fd9e5b3ee281d81a74fdeb49af81345c04f36a",
+    "simulation_sha256": "2cf80179dfa657109d2ab7c7c8fba5d030c95826a6c668e3cec3cce03a384b1f"
+  },
+  {
+    "game_id": "bab7743c-ea00-4926-a1cc-ef8233a06b08",
+    "group": "practice",
+    "input": "inputs/bab7743c-ea00-4926-a1cc-ef8233a06b08.json",
+    "question": "Q03",
+    "sha256": "f82c0e00f3b186f62a7c1945696afb2566d6905a861454f4915cc52e6e8f7551",
+    "simulation_sha256": "3b4c493ef96cc5112096988beba3d46a4d71314010efe255d9169f0ccbd29af8"
+  },
+  {
+    "game_id": "ff3e79e8-2b70-4b50-b60b-bcd750ff88cd",
+    "group": "practice",
+    "input": "inputs/ff3e79e8-2b70-4b50-b60b-bcd750ff88cd.json",
+    "question": "Q04",
+    "sha256": "5acdedffce50762c834f55ef8215fa81d600af5fe7944304b1ed8e84368fc476",
+    "simulation_sha256": "d5b24804bd227b40270434d753412c07beb871184f59c76f0bb22d5fa1b50f85"
+  },
+  {
+    "game_id": "b501dcef-1270-4e22-aa91-5f41127dd76e",
+    "group": "practice",
+    "input": "inputs/b501dcef-1270-4e22-aa91-5f41127dd76e.json",
+    "question": "Q05",
+    "sha256": "db955ec73d55b47afb311f5be0251b1cf0f270a8c4dfee26b934399f2463909c",
+    "simulation_sha256": "9986c5d36a0a5351d75f0cef66d9e635dfeb5fca1c96481e8e6d175507b3faa3"
+  }
+]

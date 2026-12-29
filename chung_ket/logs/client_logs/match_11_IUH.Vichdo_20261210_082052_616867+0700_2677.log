@@ -1,0 +1,121 @@
+{"time_epoch": 1796865652.6170015, "event": "SESSION_START", "contest_id": "match_11", "team_id": "IUH.Vichdo"}
+{"time_epoch": 1796865652.6171072, "event": "CONSOLE", "stream": "stdout", "text": "📋 File log để gửi khi cần debug: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_11_IUH.Vichdo_20261210_082052_616867+0700_2677.log"}
+{"time_epoch": 1796865652.61714, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.617288, "event": "HTTP_REQUEST", "request_id": "f56a6608a1ec49e68100951303ba7396", "method": "GET", "path": "/api/game/route-probe", "query": {}, "payload": null}
+{"time_epoch": 1796865652.635887, "event": "HTTP_STATUS", "request_id": "f56a6608a1ec49e68100951303ba7396", "http_status": 405, "server_request_id": null}
+{"time_epoch": 1796865652.635941, "event": "HTTP_RESPONSE", "request_id": "f56a6608a1ec49e68100951303ba7396", "elapsed_sec": 0.01863395300006232, "response": {"detail": "Method Not Allowed", "error": "Method Not Allowed", "http_status": 405}}
+{"time_epoch": 1796865652.7114913, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865652.7115312, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.7115588, "event": "CONSOLE", "stream": "stdout", "text": "  🏁 MATCH 11 — Bảng D: 4 câu"}
+{"time_epoch": 1796865652.711582, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.711606, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865652.711619, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.7116778, "event": "HTTP_REQUEST", "request_id": "bf9d303b0b8c48688c77e2137c3afb74", "method": "GET", "path": "/api/game/state", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865652.954096, "event": "HTTP_STATUS", "request_id": "bf9d303b0b8c48688c77e2137c3afb74", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865652.954172, "event": "HTTP_RESPONSE", "request_id": "bf9d303b0b8c48688c77e2137c3afb74", "elapsed_sec": 0.24247379700000238, "response": {"status": "selecting_agents", "day": -1, "steps_today": null, "day_deadline_in": null, "selection_deadline_in": 577.0257968902588, "selection_opens_in": 547.0257911682129, "agent_selection_time_limit": 30.0, "teams": {"15": {"types_selected": false, "missed_selection": false, "days_submitted": 0, "agents": [], "total_servings": 0, "distinct_types": [], "submit_count": 0, "last_submitted_at": null}}}}
+{"time_epoch": 1796865652.9542341, "event": "CONSOLE", "stream": "stdout", "text": "\n▶  Câu 1/4 1 (b2b8cf8a-c45b-4765-81ca-ae1970f4e597)"}
+{"time_epoch": 1796865652.9542503, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.9542725, "event": "MATCH_QUESTION_START", "match": "11", "question": "1", "game": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597"}
+{"time_epoch": 1796865652.954286, "event": "MAP_START", "game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "team_id": "IUH.Vichdo"}
+{"time_epoch": 1796865652.9542956, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865652.9543128, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.9543295, "event": "CONSOLE", "stream": "stdout", "text": "  🍜 MATCH 11 — 1 (1/4)"}
+{"time_epoch": 1796865652.9543493, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.9543633, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865652.9543722, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.954379, "event": "CONSOLE", "stream": "stdout", "text": "Địa chỉ Host: https://procon26.vku.edu"}
+{"time_epoch": 1796865652.9543865, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.954419, "event": "CONSOLE", "stream": "stdout", "text": "Mã trận đấu : b2b8cf8a-c45b-4765-81ca-ae1970f4e597"}
+{"time_epoch": 1796865652.954433, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.9544516, "event": "CONSOLE", "stream": "stdout", "text": "Đội của bạn : IUH.Vichdo"}
+{"time_epoch": 1796865652.954476, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.9544995, "event": "CONSOLE", "stream": "stdout", "text": "Thuật toán  : ⏱️ Tự căn thời gian theo hạn ngày ← 🐚 Shell Solver (arbiter.sh) [Thời gian: {time}s/ngày]"}
+{"time_epoch": 1796865652.954525, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.9545426, "event": "CONSOLE", "stream": "stdout", "text": "--------------------------------------------------------------------------------"}
+{"time_epoch": 1796865652.9545608, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865652.9546194, "event": "HTTP_REQUEST", "request_id": "619ea6b663fd4e119b10b3e131b664e8", "method": "GET", "path": "/api/game/state", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865653.253539, "event": "HTTP_STATUS", "request_id": "619ea6b663fd4e119b10b3e131b664e8", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865653.253621, "event": "HTTP_RESPONSE", "request_id": "619ea6b663fd4e119b10b3e131b664e8", "elapsed_sec": 0.29898632599997654, "response": {"status": "selecting_agents", "day": -1, "steps_today": null, "day_deadline_in": null, "selection_deadline_in": 576.725958108902, "selection_opens_in": 546.7259528636932, "agent_selection_time_limit": 30.0, "teams": {"15": {"types_selected": false, "missed_selection": false, "days_submitted": 0, "agents": [], "total_servings": 0, "distinct_types": [], "submit_count": 0, "last_submitted_at": null}}}}
+{"time_epoch": 1796865653.253691, "event": "CONSOLE", "stream": "stdout", "text": "  ✓ Server ở trạng thái selecting_agents (ngày -1): vào trận."}
+{"time_epoch": 1796865653.2537186, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865653.253731, "event": "CONSOLE", "stream": "stdout", "text": "\n[1/4] Đang lấy thông tin bản đồ thi đấu từ Host..."}
+{"time_epoch": 1796865653.2537444, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865653.2537932, "event": "HTTP_REQUEST", "request_id": "e6028a9bca0245a3bed7775207345b2c", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865653.5609438, "event": "HTTP_STATUS", "request_id": "e6028a9bca0245a3bed7775207345b2c", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865653.5610034, "event": "HTTP_RESPONSE", "request_id": "e6028a9bca0245a3bed7775207345b2c", "elapsed_sec": 0.30719628599990756, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865654.5612793, "event": "HTTP_REQUEST", "request_id": "4fde39e508e54eac99a1cab7f54f9a96", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865654.5772057, "event": "HTTP_STATUS", "request_id": "4fde39e508e54eac99a1cab7f54f9a96", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865654.5772629, "event": "HTTP_RESPONSE", "request_id": "4fde39e508e54eac99a1cab7f54f9a96", "elapsed_sec": 0.015913870000076713, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865655.5776682, "event": "HTTP_REQUEST", "request_id": "12e5bb96238b4c7fbdb23d7daf2a237c", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865655.5924985, "event": "HTTP_STATUS", "request_id": "12e5bb96238b4c7fbdb23d7daf2a237c", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865655.5925488, "event": "HTTP_RESPONSE", "request_id": "12e5bb96238b4c7fbdb23d7daf2a237c", "elapsed_sec": 0.014779677999968044, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865656.592837, "event": "HTTP_REQUEST", "request_id": "40db3ee7863e48d6b42bdf9ca0e6120a", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865656.607354, "event": "HTTP_STATUS", "request_id": "40db3ee7863e48d6b42bdf9ca0e6120a", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865656.6074035, "event": "HTTP_RESPONSE", "request_id": "40db3ee7863e48d6b42bdf9ca0e6120a", "elapsed_sec": 0.014494340999817723, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865657.607875, "event": "HTTP_REQUEST", "request_id": "3c824868fc33447ebcd0d422fb612516", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865657.6301656, "event": "HTTP_STATUS", "request_id": "3c824868fc33447ebcd0d422fb612516", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865657.6302526, "event": "HTTP_RESPONSE", "request_id": "3c824868fc33447ebcd0d422fb612516", "elapsed_sec": 0.0222558409998328, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865658.6306038, "event": "HTTP_REQUEST", "request_id": "8dd9b309c45a4db5bd5486bb5c33a873", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865658.6553462, "event": "HTTP_STATUS", "request_id": "8dd9b309c45a4db5bd5486bb5c33a873", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865658.655401, "event": "HTTP_RESPONSE", "request_id": "8dd9b309c45a4db5bd5486bb5c33a873", "elapsed_sec": 0.02470805999996628, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865659.6555796, "event": "HTTP_REQUEST", "request_id": "594699c109db4e88aabcd835e8c3cfc9", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865659.6701126, "event": "HTTP_STATUS", "request_id": "594699c109db4e88aabcd835e8c3cfc9", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865659.6701877, "event": "HTTP_RESPONSE", "request_id": "594699c109db4e88aabcd835e8c3cfc9", "elapsed_sec": 0.01454056100010348, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865660.6704156, "event": "HTTP_REQUEST", "request_id": "3167bd90142a456486356eec83908595", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865660.6790173, "event": "HTTP_STATUS", "request_id": "3167bd90142a456486356eec83908595", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865660.679074, "event": "HTTP_RESPONSE", "request_id": "3167bd90142a456486356eec83908595", "elapsed_sec": 0.008522906000052899, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865661.6792922, "event": "HTTP_REQUEST", "request_id": "a4819a748ad947009d763d8982d05008", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865661.7052975, "event": "HTTP_STATUS", "request_id": "a4819a748ad947009d763d8982d05008", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865661.705362, "event": "HTTP_RESPONSE", "request_id": "a4819a748ad947009d763d8982d05008", "elapsed_sec": 0.025997319999987667, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865662.705636, "event": "HTTP_REQUEST", "request_id": "38deb1b0422447d8a4f9e2d5ec9f7038", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["b2b8cf8a-c45b-4765-81ca-ae1970f4e597"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865662.7198775, "event": "HTTP_STATUS", "request_id": "38deb1b0422447d8a4f9e2d5ec9f7038", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865662.7199326, "event": "HTTP_RESPONSE", "request_id": "38deb1b0422447d8a4f9e2d5ec9f7038", "elapsed_sec": 0.014228709000008166, "response": {"game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "startsAt": 1796866230.0, "agents": [148, 267, 365, 463, 625, 782, 882], "agent_selection_time_limit": 30.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865663.7202005, "event": "CONSOLE", "stream": "stdout", "text": "❌ Không lấy được config map! Phản hồi từ Host: {'game_id': 'b2b8cf8a-c45b-4765-81ca-ae1970f4e597', 'startsAt': 1796866230.0, 'agents': [148, 267, 365, 463, 625, 782, 882], 'agent_selection_time_limit': 30.0, 'is_practice': False, 'no_reset': False, 'board_withheld': True}"}
+{"time_epoch": 1796865663.7202945, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.720313, "event": "MAP_ABORTED", "game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597", "team_id": "IUH.Vichdo", "result": {"error": "Config not found", "game_id": "b2b8cf8a-c45b-4765-81ca-ae1970f4e597"}}
+{"time_epoch": 1796865663.7203958, "event": "HTTP_REQUEST", "request_id": "9e9b9c71cf394f1cbb2372f8a6ee9dbc", "method": "GET", "path": "/api/game/state", "query": {"game_id": ["435903a6-3097-4e9f-8de5-e2319a5a685e"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865663.735852, "event": "HTTP_STATUS", "request_id": "9e9b9c71cf394f1cbb2372f8a6ee9dbc", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865663.7359169, "event": "HTTP_RESPONSE", "request_id": "9e9b9c71cf394f1cbb2372f8a6ee9dbc", "elapsed_sec": 0.015503501000011966, "response": {"status": "selecting_agents", "day": -1, "steps_today": null, "day_deadline_in": null, "selection_deadline_in": 851.2436218261719, "selection_opens_in": 806.2436156272888, "agent_selection_time_limit": 45.0, "teams": {"15": {"types_selected": false, "missed_selection": false, "days_submitted": 0, "agents": [], "total_servings": 0, "distinct_types": [], "submit_count": 0, "last_submitted_at": null}}}}
+{"time_epoch": 1796865663.7360015, "event": "CONSOLE", "stream": "stdout", "text": "\n▶  Câu 2/4 2 (435903a6-3097-4e9f-8de5-e2319a5a685e)"}
+{"time_epoch": 1796865663.7360334, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.7360468, "event": "MATCH_QUESTION_START", "match": "11", "question": "2", "game": "435903a6-3097-4e9f-8de5-e2319a5a685e"}
+{"time_epoch": 1796865663.736064, "event": "MAP_START", "game_id": "435903a6-3097-4e9f-8de5-e2319a5a685e", "team_id": "IUH.Vichdo"}
+{"time_epoch": 1796865663.7360764, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865663.7361023, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.73613, "event": "CONSOLE", "stream": "stdout", "text": "  🍜 MATCH 11 — 2 (2/4)"}
+{"time_epoch": 1796865663.7361495, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.736161, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865663.7361712, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.7361946, "event": "CONSOLE", "stream": "stdout", "text": "Địa chỉ Host: https://procon26.vku.edu"}
+{"time_epoch": 1796865663.7362325, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.7362552, "event": "CONSOLE", "stream": "stdout", "text": "Mã trận đấu : 435903a6-3097-4e9f-8de5-e2319a5a685e"}
+{"time_epoch": 1796865663.7362714, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.7362823, "event": "CONSOLE", "stream": "stdout", "text": "Đội của bạn : IUH.Vichdo"}
+{"time_epoch": 1796865663.7362957, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.7363088, "event": "CONSOLE", "stream": "stdout", "text": "Thuật toán  : ⏱️ Tự căn thời gian theo hạn ngày ← 🐚 Shell Solver (arbiter.sh) [Thời gian: {time}s/ngày]"}
+{"time_epoch": 1796865663.7363222, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.7363489, "event": "CONSOLE", "stream": "stdout", "text": "--------------------------------------------------------------------------------"}
+{"time_epoch": 1796865663.7363791, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865663.7364328, "event": "HTTP_REQUEST", "request_id": "0c533bede5774fc2b71879baa0115489", "method": "GET", "path": "/api/game/state", "query": {"game_id": ["435903a6-3097-4e9f-8de5-e2319a5a685e"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865664.035867, "event": "HTTP_STATUS", "request_id": "0c533bede5774fc2b71879baa0115489", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865664.0359313, "event": "HTTP_RESPONSE", "request_id": "0c533bede5774fc2b71879baa0115489", "elapsed_sec": 0.29947717699997156, "response": {"status": "selecting_agents", "day": -1, "steps_today": null, "day_deadline_in": null, "selection_deadline_in": 850.9433300495148, "selection_opens_in": 805.9433236122131, "agent_selection_time_limit": 45.0, "teams": {"15": {"types_selected": false, "missed_selection": false, "days_submitted": 0, "agents": [], "total_servings": 0, "distinct_types": [], "submit_count": 0, "last_submitted_at": null}}}}
+{"time_epoch": 1796865664.036003, "event": "CONSOLE", "stream": "stdout", "text": "  ✓ Server ở trạng thái selecting_agents (ngày -1): vào trận."}
+{"time_epoch": 1796865664.0360324, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865664.0360453, "event": "CONSOLE", "stream": "stdout", "text": "\n[1/4] Đang lấy thông tin bản đồ thi đấu từ Host..."}
+{"time_epoch": 1796865664.0360546, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865664.0361032, "event": "HTTP_REQUEST", "request_id": "1d7a578f06504589af181fbf54d351db", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["435903a6-3097-4e9f-8de5-e2319a5a685e"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865664.3326364, "event": "HTTP_STATUS", "request_id": "1d7a578f06504589af181fbf54d351db", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865664.3327599, "event": "HTTP_RESPONSE", "request_id": "1d7a578f06504589af181fbf54d351db", "elapsed_sec": 0.2966305160000502, "response": {"game_id": "435903a6-3097-4e9f-8de5-e2319a5a685e", "startsAt": 1796866515.0, "agents": [287, 272, 305, 347], "agent_selection_time_limit": 45.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865665.3330753, "event": "HTTP_REQUEST", "request_id": "0e32ab50f84c4b81bd8a8a05d4e6d4f9", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["435903a6-3097-4e9f-8de5-e2319a5a685e"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865665.352834, "event": "HTTP_STATUS", "request_id": "0e32ab50f84c4b81bd8a8a05d4e6d4f9", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865665.3528883, "event": "HTTP_RESPONSE", "request_id": "0e32ab50f84c4b81bd8a8a05d4e6d4f9", "elapsed_sec": 0.019703534999962358, "response": {"game_id": "435903a6-3097-4e9f-8de5-e2319a5a685e", "startsAt": 1796866515.0, "agents": [287, 272, 305, 347], "agent_selection_time_limit": 45.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865666.3534672, "event": "HTTP_REQUEST", "request_id": "a04400a0865a4c2fa0ae37ae803d041b", "method": "GET", "path": "/api/game/config", "query": {"game_id": ["435903a6-3097-4e9f-8de5-e2319a5a685e"], "team_id": ["IUH.Vichdo"]}, "payload": null}
+{"time_epoch": 1796865666.3678248, "event": "HTTP_STATUS", "request_id": "a04400a0865a4c2fa0ae37ae803d041b", "http_status": 200, "server_request_id": null}
+{"time_epoch": 1796865666.3678858, "event": "HTTP_RESPONSE", "request_id": "a04400a0865a4c2fa0ae37ae803d041b", "elapsed_sec": 0.014317427000150929, "response": {"game_id": "435903a6-3097-4e9f-8de5-e2319a5a685e", "startsAt": 1796866515.0, "agents": [287, 272, 305, 347], "agent_selection_time_limit": 45.0, "is_practice": false, "no_reset": false, "board_withheld": true}}
+{"time_epoch": 1796865667.0187607, "event": "MAP_ERROR", "game_id": "435903a6-3097-4e9f-8de5-e2319a5a685e", "team_id": "IUH.Vichdo", "traceback": "Traceback (most recent call last):\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 1440, in play_single_match\n    result = _play_single_match_inner(\n        server=server,\n    ...<7 lines>...\n        match_title=match_title,\n    )\n  File \"/home/huy/procon/hexudon-tt/client/online_pvp_client.py\", line 1494, in _play_single_match_inner\n    time.sleep(1.0)\n    ~~~~~~~~~~^^^^^\nKeyboardInterrupt\n"}
+{"time_epoch": 1796865667.018813, "event": "SESSION_STOPPED", "reason": "KeyboardInterrupt"}
+{"time_epoch": 1796865667.0188568, "event": "CONSOLE", "stream": "stdout", "text": "\n⏹  Dừng theo Ctrl+C."}
+{"time_epoch": 1796865667.0188909, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865667.0189655, "event": "CONSOLE", "stream": "stdout", "text": "📋 Log cuộc thi đã lưu tại: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_11_IUH.Vichdo_20261210_082052_616867+0700_2677.log"}
+{"time_epoch": 1796865667.0189855, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865667.0189972, "event": "SESSION_END", "contest_id": "match_11", "team_id": "IUH.Vichdo"}

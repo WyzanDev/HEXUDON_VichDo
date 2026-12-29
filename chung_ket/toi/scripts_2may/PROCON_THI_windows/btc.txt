@@ -1,0 +1,3 @@
+# KHONG CAN SUA FILE NAY: BAT_DAU_THI.bat tu xin IP BTC qua DHCP.
+# Chi khi BTC bat dat IP tay: bo dau # o dong duoi va sua theo BTC (IP/PREFIX GATEWAY DNS)
+# 192.168.10.23/24 192.168.10.1 192.168.10.1

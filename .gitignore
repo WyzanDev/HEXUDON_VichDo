@@ -1,0 +1,10 @@
+.venv/
+secrets/*
+!secrets/token.example.txt
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+runs/
+artifacts/
+build/

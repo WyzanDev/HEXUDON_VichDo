@@ -1,0 +1,28 @@
+{
+  "seed": 20261108,
+  "planner": {
+    "refuelers": 1,
+    "refuel_threshold": 0.25,
+    "search": {
+      "coverage_seeds": 12,
+      "alns_iterations": 256,
+      "coverage_beam_width": 96,
+      "coverage_beam_branches": 16,
+      "destroy_fraction": 0.2,
+      "local_candidates": 32,
+      "rescue_candidates": 48,
+      "exchange_candidates": 48,
+      "exchange_rounds": 3
+    }
+  },
+  "version": "coordinated-v2",
+  "repetitions": 2,
+  "runtime": {
+    "python": "3.14.4",
+    "PYTHONHASHSEED": "0"
+  },
+  "opponent_traffic": "zero",
+  "future_day_rollouts": 0,
+  "initial_roles": "first agent is tanker; all others patrol",
+  "evaluation": "lexicographic; best archived reference score per common ID; unequal budgets and hardware"
+}

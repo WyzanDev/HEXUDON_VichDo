@@ -1,0 +1,95 @@
+👤 Đội: tt
+🧩 Solver: /home/ubuntu/Documents/PROCON/deliverables/hexudon-trongtai-20261209/hexudon-tt/trongtai/arbiter.sh
+📋 File log để gửi khi cần debug: /home/ubuntu/Documents/PROCON/deliverables/hexudon-trongtai-20261209/hexudon-tt/client/reports/client_logs/match_7977_tt_20261209_104111_833981+0700_23224.log
+================================================================================
+  🏁 MATCH 7977 — TT LV31 alns hexa: 1 câu
+================================================================================
+
+▶  Câu 1/1 Q01 (8b45f34f-11c9-478d-a30c-33d9dfe8c53e)
+[2026-12-09T10:41:11] [MATCH_QUESTION_START] match=7977 question=Q01 game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e
+================================================================================
+  🍜 MATCH 7977 — Q01 (1/1)
+================================================================================
+Địa chỉ Host: http://127.0.0.1:9400
+Mã trận đấu : 8b45f34f-11c9-478d-a30c-33d9dfe8c53e
+Đội của bạn : tt
+Thuật toán  : ⏱️ Tự căn thời gian theo hạn ngày ← 🐚 Shell Solver (arbiter.sh) [Thời gian: {time}s/ngày]
+--------------------------------------------------------------------------------
+  ⏳ Trạng thái waiting_for_players; pha chọn xe mở sau ?s
+  ✓ Server ở trạng thái selecting_agents (ngày 0).
+
+[1/4] Đang lấy thông tin bản đồ thi đấu từ Host...
+✓ Tải map thành công! Kích thước: 32x32 | 32 quán Udon | 3 ngày thi đấu.
+  Số bước các ngày: [256, 235, 213]
+[2026-12-09T10:41:17] [MATCH_KIND] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e kind=normal submit_path=/api/game/actions
+  Loại trận: normal → nộp bài qua /api/game/actions
+  Thời hạn chọn xe theo map: 30.0s; còn 29.5s, dành tối đa 26.6s cho solver.
+
+[2/4] Pha chọn vai trò xe (Patrol ăn mì = 0 / Refueler tiếp xăng = 1)...
+  Đang chọn đội hình; chỉ gửi lựa chọn cuối cùng trước hạn (lần gửi đầu sẽ bắt đầu ngày 0).
+  Đang để ⏱️ Tự căn thời gian theo hạn ngày ← 🐚 Shell Solver (arbiter.sh) [Thời gian: {time}s/ngày] phân tích địa hình & chọn vai trò xe tối ưu...
+  ✓ Solver đã chọn chiến lược đội hình: [1, 0, 0, 0, 0] (4 xe ăn mì, 1 xe tiếp xăng)
+[2026-12-09T10:41:17] [TYPES_POST] types=[1, 0, 0, 0, 0] ok=True error=None
+✓ Đã nộp thành công cấu hình xe CUỐI CÙNG: [1, 0, 0, 0, 0] (4 tuần tra, 1 tiếp xăng) | 1 requests đã gửi.
+⏳ Đang chờ bạn đối thủ nộp vai trò xe để trận đấu bắt đầu...
+✓ Trận đấu đã bắt đầu! 🏁
+
+[3/4] BẮT ĐẦU 10 NGÀY THI ĐẤU & CẠNH TRANH LƯU LƯỢNG ĐƯỜNG (TRAFFIC)
+
+--- 📅 NGÀY 0 / 2 (Số bước: 256) ---
+  Vị trí các xe hiện tại : [705, 818, 684, 873, 860]
+  Mức xăng còn lại       : [0, 47, 47, 47, 47]
+  Tình hình tắc đường    : 0 ô đường bận (Busy - tốc độ x1/2) | 0 ô kẹt xe (Jammed - tốc độ x1/4)
+[2026-12-09T10:41:17] [DAY_READY] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=0 deadline_left=899.95s solve_left=899.95s rtt_p95=0.042s effective_margin=0.23s solver_budget=899.71s deadline_epoch=1796788577.573
+  Đang tính toán với ⏱️ Tự căn thời gian theo hạn ngày ← 🐚 Shell Solver (arbiter.sh) [Thời gian: {time}s/ngày]...
+[2026-12-09T10:41:17] [SOLVER_START] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=0 timeout=899.71s deadline_epoch=1796788577.573
+[2026-12-09T10:41:28] [STREAM_SUBMIT_RESULT] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=0 n=1 http=200 status=OK valid=True replaced=None error=None queue_ms=0.12 post_ms=10.86
+[2026-12-09T10:41:28] [STREAM_SUBMIT_DONE] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=0 posts=1
+  ✓ Đã tính xong (10.716s | Kế hoạch: 5 xe). Đang nộp lệnh lên server...
+[2026-12-09T10:41:28] [SOLVER_DONE] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=0 elapsed=10.716s agents=5
+[2026-12-09T10:41:28] [SUBMIT_RESULT] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=0 status=OK valid=True timed_out=False error=None
+  ✓ Cả 2 bạn đã nộp đủ! Máy chủ đã tính toán lại lưu lượng đường và bước sang Ngày 1!
+
+--- 📅 NGÀY 1 / 2 (Số bước: 235) ---
+  Vị trí các xe hiện tại : [789, 735, 735, 763, 1012]
+  Mức xăng còn lại       : [0, 15, 13, 9, 35]
+  Tình hình tắc đường    : 24 ô đường bận (Busy - tốc độ x1/2) | 4 ô kẹt xe (Jammed - tốc độ x1/4)
+[2026-12-09T10:41:28] [DAY_READY] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=1 deadline_left=899.99s solve_left=899.99s rtt_p95=0.042s effective_margin=0.23s solver_budget=899.75s deadline_epoch=1796788588.332
+  Đang tính toán với ⏱️ Tự căn thời gian theo hạn ngày ← 🐚 Shell Solver (arbiter.sh) [Thời gian: {time}s/ngày]...
+[2026-12-09T10:41:28] [SOLVER_START] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=1 timeout=899.75s deadline_epoch=1796788588.332
+[2026-12-09T10:41:39] [STREAM_SUBMIT_RESULT] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=1 n=1 http=200 status=OK valid=True replaced=None error=None queue_ms=0.18 post_ms=24.15
+[2026-12-09T10:41:39] [STREAM_SUBMIT_DONE] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=1 posts=1
+  ✓ Đã tính xong (10.784s | Kế hoạch: 5 xe). Đang nộp lệnh lên server...
+[2026-12-09T10:41:39] [SOLVER_DONE] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=1 elapsed=10.784s agents=5
+[2026-12-09T10:41:39] [SUBMIT_RESULT] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=1 status=OK valid=True timed_out=False error=None
+  ✓ Cả 2 bạn đã nộp đủ! Máy chủ đã tính toán lại lưu lượng đường và bước sang Ngày 2!
+
+--- 📅 NGÀY 2 / 2 (Số bước: 213) ---
+  Vị trí các xe hiện tại : [844, 644, 908, 877, 909]
+  Mức xăng còn lại       : [0, 24, 46, 47, 46]
+  Tình hình tắc đường    : 25 ô đường bận (Busy - tốc độ x1/2) | 17 ô kẹt xe (Jammed - tốc độ x1/4)
+[2026-12-09T10:41:39] [DAY_READY] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=2 deadline_left=899.97s solve_left=899.97s rtt_p95=0.042s effective_margin=0.23s solver_budget=899.73s deadline_epoch=1796788599.102
+  Đang tính toán với ⏱️ Tự căn thời gian theo hạn ngày ← 🐚 Shell Solver (arbiter.sh) [Thời gian: {time}s/ngày]...
+[2026-12-09T10:41:39] [SOLVER_START] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=2 timeout=899.73s deadline_epoch=1796788599.102
+[2026-12-09T10:41:50] [STREAM_SUBMIT_RESULT] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=2 n=1 http=200 status=OK valid=True replaced=None error=None queue_ms=0.04 post_ms=14.78
+[2026-12-09T10:41:50] [STREAM_SUBMIT_DONE] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=2 posts=1
+  ✓ Đã tính xong (10.699s | Kế hoạch: 5 xe). Đang nộp lệnh lên server...
+[2026-12-09T10:41:50] [SOLVER_DONE] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=2 elapsed=10.699s agents=5
+[2026-12-09T10:41:50] [SUBMIT_RESULT] game=8b45f34f-11c9-478d-a30c-33d9dfe8c53e team=tt day=2 status=OK valid=True timed_out=False error=None
+  ✓ Cả 2 bạn đã nộp đủ! Máy chủ đã tính toán lại lưu lượng đường và bước sang Ngày 3!
+
+================================================================================
+  🏆 KẾT QUẢ TRẬN ĐẤU (8b45f34f-11c9-478d-a30c-33d9dfe8c53e) 🏆
+================================================================================
+🥇 Hạng 1: Đội '54'
+     + TC1 (Số nhãn hiệu mì ăn được): 32
+     + TC2 (Tổng nhãn hiệu theo ngày) : 96
+     + TC3 (Tổng số bát mì đã ăn)    : 357
+
+📺 Link Replay trận này: http://127.0.0.1:9400/replay?game_id=8b45f34f-11c9-478d-a30c-33d9dfe8c53e
+
+================================================================================
+  📋 TỔNG KẾT MATCH 7977 — đội tt
+================================================================================
+  Q01    hạng 1/1 | TC 32/96/357
+📋 Log cuộc thi đã lưu tại: /home/ubuntu/Documents/PROCON/deliverables/hexudon-trongtai-20261209/hexudon-tt/client/reports/client_logs/match_7977_tt_20261209_104111_833981+0700_23224.log

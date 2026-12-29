@@ -1,0 +1,15 @@
+{
+  "base_url": "https://hexudon.hairbui76.id.vn",
+  "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+  "token_file": "secrets/token.txt",
+  "timeout_seconds": 15,
+  "poll_seconds": 1,
+  "min_request_interval": 0.35,
+  "deadline_margin_seconds": 2,
+  "output_dir": "runs",
+  "run_name": "baseline",
+  "planner": {
+    "refuelers": 1,
+    "refuel_threshold": 0.25
+  }
+}

@@ -1,0 +1,835 @@
+[
+  {
+    "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+    "group": "practice",
+    "input": "inputs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87.json",
+    "question": "Q01",
+    "sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      199,
+      502
+    ],
+    "semantic_sha256": "1fcfc79e99d613738838d91e2c72bf478927e30c9304e22419e9b15124bc59b4",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.066937996998604,
+        "mean": 0.2066937996998604,
+        "max": 0.24596265199943446,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.012732282995784772,
+        "mean": 0.0012732282995784772,
+        "max": 0.003277693000200088,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.066505318,
+        "mean": 0.20665053179999998,
+        "max": 0.24590283400000001,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "145bdf65-54f2-41ad-a0e0-29783efdf9b3",
+    "group": "practice",
+    "input": "inputs/145bdf65-54f2-41ad-a0e0-29783efdf9b3.json",
+    "question": "Q02",
+    "sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/145bdf65-54f2-41ad-a0e0-29783efdf9b3/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      199,
+      502
+    ],
+    "semantic_sha256": "1fcfc79e99d613738838d91e2c72bf478927e30c9304e22419e9b15124bc59b4",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93",
+    "timing": {
+      "planning_seconds": {
+        "total": 1.9722672290008632,
+        "mean": 0.1972267229000863,
+        "max": 0.2526352000004408,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.011249376000705524,
+        "mean": 0.0011249376000705524,
+        "max": 0.0019232150007155724,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 1.9711424710000007,
+        "mean": 0.19711424710000008,
+        "max": 0.25253533999999966,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+    "group": "practice",
+    "input": "inputs/ca50dfe3-0423-4c4d-be40-7520becda4cf.json",
+    "question": "Q03",
+    "sha256": "b750204ff6889182b0eb174ed3102a3c78f4743691dbded70b79ff431e03cc04",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/ca50dfe3-0423-4c4d-be40-7520becda4cf/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      199,
+      528
+    ],
+    "semantic_sha256": "a802a644368622abd6029fee9742429d3582d1ce44f7794130d68efc792352ae",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "b750204ff6889182b0eb174ed3102a3c78f4743691dbded70b79ff431e03cc04",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.166234374999476,
+        "mean": 0.2166234374999476,
+        "max": 0.2610840490015107,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.011712958998032263,
+        "mean": 0.0011712958998032264,
+        "max": 0.0016279140018014004,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.164317960999999,
+        "mean": 0.2164317960999999,
+        "max": 0.2605803179999997,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "83f54883-4731-472e-bec2-f36f161b1374",
+    "group": "practice",
+    "input": "inputs/83f54883-4731-472e-bec2-f36f161b1374.json",
+    "question": "Q04",
+    "sha256": "dd21e5ad595adf781b99993abc02a9645b6bdeb7a11ba81af269c38f99a2f238",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/83f54883-4731-472e-bec2-f36f161b1374/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      522
+    ],
+    "semantic_sha256": "98df3aaefa8da5f8a91b159f15b173ab3b7282a043c848bd106f0bfdd23d49a5",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "dd21e5ad595adf781b99993abc02a9645b6bdeb7a11ba81af269c38f99a2f238",
+    "timing": {
+      "planning_seconds": {
+        "total": 1.7949343799973576,
+        "mean": 0.17949343799973577,
+        "max": 0.21856923699851905,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.011923977004698827,
+        "mean": 0.0011923977004698826,
+        "max": 0.002452361000905512,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 1.794334627999997,
+        "mean": 0.1794334627999997,
+        "max": 0.21853330599999943,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+    "group": "practice",
+    "input": "inputs/764f35b8-83d2-45f8-99ef-8561a8ceeed3.json",
+    "question": "Q06",
+    "sha256": "8e049fa0f26cb5ea90c2ca00b18eca7066ee834f09ef37eb824ab0175878debd",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/764f35b8-83d2-45f8-99ef-8561a8ceeed3/baseline-v1-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      637
+    ],
+    "semantic_sha256": "e034f93d3b2c6c78a760da98394c9f5428817e523bacae305ccc6b964cb5cc0e",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "8e049fa0f26cb5ea90c2ca00b18eca7066ee834f09ef37eb824ab0175878debd",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.486199745000704,
+        "mean": 0.2486199745000704,
+        "max": 0.29494225300004473,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.013372593997701188,
+        "mean": 0.0013372593997701188,
+        "max": 0.0022782849991926923,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.485568977,
+        "mean": 0.24855689769999997,
+        "max": 0.29483977800000005,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+    "group": "practice",
+    "input": "inputs/66bb1d31-0e5e-44b7-a5db-88cb20e31775.json",
+    "question": "Q07",
+    "sha256": "bb387b9b543b900cc97bdf681fcb2c33bfad77c98bff609f9fa8bc93294a889f",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/66bb1d31-0e5e-44b7-a5db-88cb20e31775/baseline-v1-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      733
+    ],
+    "semantic_sha256": "92de6ec9c6a190ad3fa67436167242c38012e179582fddc89a4be88138e8022f",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "bb387b9b543b900cc97bdf681fcb2c33bfad77c98bff609f9fa8bc93294a889f",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.215451538000707,
+        "mean": 0.2215451538000707,
+        "max": 0.2579349000006914,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.01486430800287053,
+        "mean": 0.001486430800287053,
+        "max": 0.002349135000258684,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.2132198069999998,
+        "mean": 0.22132198069999998,
+        "max": 0.25788112999999946,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+    "group": "practice",
+    "input": "inputs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6.json",
+    "question": "Q08",
+    "sha256": "6955b9acf3a1cdef1d4dd5e6b2f4a612b0515bc3b33001945fe79bfdee0b3a62",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6/baseline-v1-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      586
+    ],
+    "semantic_sha256": "9b35d93b9bc06ec34687ec958af967adb35cf3c182a50d0ef4ed48d31ebf13c3",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "6955b9acf3a1cdef1d4dd5e6b2f4a612b0515bc3b33001945fe79bfdee0b3a62",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.399864555000022,
+        "mean": 0.2399864555000022,
+        "max": 0.3055456799993408,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.014091995002672775,
+        "mean": 0.0014091995002672776,
+        "max": 0.002299024001331418,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.3885986919999986,
+        "mean": 0.23885986919999985,
+        "max": 0.295442993,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+    "group": "practice",
+    "input": "inputs/aedebf80-4659-4b77-ae06-0aa2e272baa5.json",
+    "question": "Q09",
+    "sha256": "212b9f933c2b4167fefa569ae3eb575b6d99db3007b7784ac2dd289a193af58c",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/aedebf80-4659-4b77-ae06-0aa2e272baa5/baseline-v1-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      571
+    ],
+    "semantic_sha256": "f03385a2222df72d478c283f510053bac78e53f497118b53ad2fb23247f777f8",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "212b9f933c2b4167fefa569ae3eb575b6d99db3007b7784ac2dd289a193af58c",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.3517164629956824,
+        "mean": 0.23517164629956824,
+        "max": 0.27438744899882295,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.016177414001504076,
+        "mean": 0.0016177414001504076,
+        "max": 0.002787254001304973,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.3509959969999947,
+        "mean": 0.23509959969999947,
+        "max": 0.2743546729999977,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+    "group": "practice",
+    "input": "inputs/483dd871-8ccf-402d-971b-9f17c4615a8a.json",
+    "question": "Q10",
+    "sha256": "7bdd68539b45ac719b9de1b573f85751cb071207edb1dfc41653c01dc1b628e1",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/483dd871-8ccf-402d-971b-9f17c4615a8a/baseline-v1-seed20261108-repeat02",
+    "score": [
+      15,
+      148,
+      611
+    ],
+    "semantic_sha256": "a4759e7ed3bc67433b67d8bf831f364c5a7158693008b28d8ae090fd234717d7",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "7bdd68539b45ac719b9de1b573f85751cb071207edb1dfc41653c01dc1b628e1",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.6022541399961483,
+        "mean": 0.26022541399961485,
+        "max": 0.3233711949997087,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.017655533001743606,
+        "mean": 0.0017655533001743606,
+        "max": 0.002700356999412179,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.6020273280000055,
+        "mean": 0.26020273280000056,
+        "max": 0.32335139800000334,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "f06e9b26-9e6e-4401-b058-7bceaddf10cb",
+    "group": "mock_test",
+    "input": "inputs/f06e9b26-9e6e-4401-b058-7bceaddf10cb.json",
+    "question": "Q01",
+    "sha256": "6ac32ad7999719bf9bc37c6b20621f170f9965c96fc4f1af7916f35603c55502",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/f06e9b26-9e6e-4401-b058-7bceaddf10cb/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      598
+    ],
+    "semantic_sha256": "4817349b37eed23a98e798e9a02be0f3cc58683e06a524932c33e9fbb0ad10f5",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "6ac32ad7999719bf9bc37c6b20621f170f9965c96fc4f1af7916f35603c55502",
+    "timing": {
+      "planning_seconds": {
+        "total": 3.0268673919963476,
+        "mean": 0.30268673919963474,
+        "max": 0.3889259490006225,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.019957803002398578,
+        "mean": 0.0019957803002398577,
+        "max": 0.003842985999654047,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 3.026366139999997,
+        "mean": 0.3026366139999997,
+        "max": 0.3886416259999983,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "ca4f5676-4ee2-4b07-8503-7074e5489757",
+    "group": "mock_test",
+    "input": "inputs/ca4f5676-4ee2-4b07-8503-7074e5489757.json",
+    "question": "Q02",
+    "sha256": "9017d1594a9e8dd9e463fb5ecedbcc87c375c58afdeeb40230f3fee6c0147b7d",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/ca4f5676-4ee2-4b07-8503-7074e5489757/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      199,
+      604
+    ],
+    "semantic_sha256": "fb85f50329f01a41c413469a68dc1936eeccffd1b61761246920b3c127c594d6",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "9017d1594a9e8dd9e463fb5ecedbcc87c375c58afdeeb40230f3fee6c0147b7d",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.248442176001845,
+        "mean": 0.2248442176001845,
+        "max": 0.2764603340001486,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.015741635999802384,
+        "mean": 0.0015741635999802384,
+        "max": 0.0020433520003280137,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.2471844720000007,
+        "mean": 0.22471844720000006,
+        "max": 0.27630703100000176,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "1addebd7-50bd-4536-8261-b6186b2a9569",
+    "group": "mock_test",
+    "input": "inputs/1addebd7-50bd-4536-8261-b6186b2a9569.json",
+    "question": "Q03",
+    "sha256": "2c9e617d67e8d5b2c4321ea6bdd8a823e500ddac1cf1e4ce9bd15cf04f1e4c05",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/1addebd7-50bd-4536-8261-b6186b2a9569/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      628
+    ],
+    "semantic_sha256": "cd1e586e436d1ce5a1f3b937a51a7d505474ea67060feaf3f4757d3522ddd916",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "2c9e617d67e8d5b2c4321ea6bdd8a823e500ddac1cf1e4ce9bd15cf04f1e4c05",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.798345856994274,
+        "mean": 0.27983458569942743,
+        "max": 0.32468117699863797,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.01906934500038915,
+        "mean": 0.0019069345000389149,
+        "max": 0.004429234000781435,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.793178191999999,
+        "mean": 0.27931781919999993,
+        "max": 0.32466464799999883,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "087d9b9a-9cf5-4838-9fc1-ad49c36a7190",
+    "group": "mock_test",
+    "input": "inputs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190.json",
+    "question": "Q04",
+    "sha256": "6a476b6fa27c059a1d3542b63be1edf83ad61bf98459672e1f76d724fbd61d2a",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190/baseline-v1-seed20261108-repeat02",
+    "score": [
+      20,
+      200,
+      561
+    ],
+    "semantic_sha256": "499f57cbc198316262637a4c9ded70630356203ee1a7300973be7493f3856084",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "6a476b6fa27c059a1d3542b63be1edf83ad61bf98459672e1f76d724fbd61d2a",
+    "timing": {
+      "planning_seconds": {
+        "total": 2.25578975100143,
+        "mean": 0.225578975100143,
+        "max": 0.24829831299939542,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.014020051999978023,
+        "mean": 0.0014020051999978022,
+        "max": 0.0020431989996723132,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 2.2547786640000105,
+        "mean": 0.22547786640000106,
+        "max": 0.2482965950000029,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "2dd1ab59-8954-4a8c-8400-2529e47cafa9",
+    "group": "mock_test",
+    "input": "inputs/2dd1ab59-8954-4a8c-8400-2529e47cafa9.json",
+    "question": "Q05",
+    "sha256": "51070c1d9b5d1cd02e0118766f9d2b600a69deb83f685cb48d59f55c6f880d71",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/2dd1ab59-8954-4a8c-8400-2529e47cafa9/baseline-v1-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      810
+    ],
+    "semantic_sha256": "ac2f5dd28fc8f578adc6a6270aa2ba1a4fb0e6a25fd37205e3521eca48f01997",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "51070c1d9b5d1cd02e0118766f9d2b600a69deb83f685cb48d59f55c6f880d71",
+    "timing": {
+      "planning_seconds": {
+        "total": 3.377910940002039,
+        "mean": 0.3377910940002039,
+        "max": 0.4252650670005096,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.024438236998321372,
+        "mean": 0.002443823699832137,
+        "max": 0.00436352599899692,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 3.2994301219999826,
+        "mean": 0.3299430121999983,
+        "max": 0.4246636709999976,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "de0d6219-87b4-4ecb-ba65-14d640ec31a4",
+    "group": "mock_test",
+    "input": "inputs/de0d6219-87b4-4ecb-ba65-14d640ec31a4.json",
+    "question": "Q06",
+    "sha256": "b23fa12b954ba928fe0b23f07a05cc8e083e88d26e3df6d0a60f2c1acbc9a514",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/de0d6219-87b4-4ecb-ba65-14d640ec31a4/baseline-v1-seed20261108-repeat02",
+    "score": [
+      15,
+      150,
+      676
+    ],
+    "semantic_sha256": "94ae38fdcf0ef8b6ad9528748b2c3ff171ff5dd1cffc9daaaf7c64ca34526432",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "b23fa12b954ba928fe0b23f07a05cc8e083e88d26e3df6d0a60f2c1acbc9a514",
+    "timing": {
+      "planning_seconds": {
+        "total": 3.9855914509989816,
+        "mean": 0.39855914509989815,
+        "max": 0.5790910380001151,
+        "samples": 10
+      },
+      "validation_seconds": {
+        "total": 0.019803923001745716,
+        "mean": 0.0019803923001745715,
+        "max": 0.004148207999605802,
+        "samples": 10
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 3.962661907999994,
+        "mean": 0.3962661907999994,
+        "max": 0.5701032529999992,
+        "samples": 10
+      }
+    },
+    "complete_match": true,
+    "days": 10
+  },
+  {
+    "game_id": "58924333-dcc6-491a-abe4-74b5fe82447f",
+    "group": "mock_test",
+    "input": "inputs/58924333-dcc6-491a-abe4-74b5fe82447f.json",
+    "question": "Q11",
+    "sha256": "fb79e185f81aec63b4c5eb4d5db741f263016137944b74290672007c24612ec0",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/58924333-dcc6-491a-abe4-74b5fe82447f/baseline-v1-seed20261108-repeat02",
+    "score": [
+      16,
+      112,
+      261
+    ],
+    "semantic_sha256": "cb035e865d5b39c64694961c00d7d92b3eb1a75a3c9e96accd79651db5e95a76",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "fb79e185f81aec63b4c5eb4d5db741f263016137944b74290672007c24612ec0",
+    "timing": {
+      "planning_seconds": {
+        "total": 0.9752588000010292,
+        "mean": 0.13932268571443274,
+        "max": 0.1808678659999714,
+        "samples": 7
+      },
+      "validation_seconds": {
+        "total": 0.0082194199985679,
+        "mean": 0.0011742028569382715,
+        "max": 0.0015668389987695264,
+        "samples": 7
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 0.9674678189999923,
+        "mean": 0.13820968842857034,
+        "max": 0.1759866320000043,
+        "samples": 7
+      }
+    },
+    "complete_match": true,
+    "days": 7
+  },
+  {
+    "game_id": "004df232-875a-4ce9-92dd-81cbf8aa8e3b",
+    "group": "mock_test",
+    "input": "inputs/004df232-875a-4ce9-92dd-81cbf8aa8e3b.json",
+    "question": "Q18",
+    "sha256": "fabbcc382702e091961c4223b110e5ad7aa3ba5c2e19267dfd11bdde54efe2e9",
+    "solver": "baseline",
+    "version": "baseline-v1",
+    "seed": 20261108,
+    "repeat": 2,
+    "run": "runs/004df232-875a-4ce9-92dd-81cbf8aa8e3b/baseline-v1-seed20261108-repeat02",
+    "score": [
+      16,
+      109,
+      234
+    ],
+    "semantic_sha256": "3b16bdb13d21c11ff282ab975d83f0209ba472deed4c61b70731d3788752321d",
+    "comparison_config_sha256": "31a8264588cad83e8248ff96d8a3d51623ced3c45c618335ae2c239b56c819b6",
+    "manifest_sha256": "f209c3223f4bfa661365033a883862baea6fc74eb57f125c0fde81ff5fe24e92",
+    "input_sha256": "fabbcc382702e091961c4223b110e5ad7aa3ba5c2e19267dfd11bdde54efe2e9",
+    "timing": {
+      "planning_seconds": {
+        "total": 1.259547902001941,
+        "mean": 0.17993541457170587,
+        "max": 0.22194114600097237,
+        "samples": 7
+      },
+      "validation_seconds": {
+        "total": 0.009186276996842935,
+        "mean": 0.0013123252852632764,
+        "max": 0.002109801000187872,
+        "samples": 7
+      },
+      "submit_seconds": {
+        "total": null,
+        "mean": null,
+        "max": null,
+        "samples": 0
+      },
+      "cpu_seconds": {
+        "total": 1.2587585879999992,
+        "mean": 0.17982265542857132,
+        "max": 0.2219412460000001,
+        "samples": 7
+      }
+    },
+    "complete_match": true,
+    "days": 7
+  }
+]

@@ -1,0 +1,55 @@
+archive db9e1f23d2604ee916c3570183af29d6306418d7e35cccfefd94ec19701dce19 entries 115 files 92 log paths 0 name matches 0
+identical hexa4u/core/hexa4u.cpp d0c14a8715dacf5cbb977eb3cf8894a6648638624a038d7d55c7bbc6e47f2b15
+identical hexa/solver.py ea1e713b8c6f7335c7549802c15b633db4544de7317fb842e7ebcbed164914a3
+identical hexa/game.py dbe52d7eb0152c4a5b58d55a6f6403a1763c6bb0fa7b61e9ea611ccc6d1f174e
+identical hexa/traffic.py b1137349a88d25672c8665b967b59f430b4e37aaa56e910ea9c323c80334c733
+identical hexa4u/bin/hexa4u 74d3e46a7102eb9078dd0651a9ae9543b268f2557048eee9ce20e544ce0fd189
+team counter d85333f0efd15bc70c3c384205c4a05586eef553b24afd161909eca0e1172dd0
+maps ca86be79138540110c4a3cfb8dc21b56298a023416e11fbad42083fced066f9b entries 15
+map vehicles players(flat) grouped(synthetic) brands TC2-ceiling shortest-day(1-based) steps seconds busy jammed
+M13-G1.json 7 4 2 23 138 [3] 64 30.0 1.0 2.0
+M13-G2.json 4 4 2 16 112 [7] 70 45.0 1.0 2.0
+M13-G3.json 5 4 2 24 192 [2] 72 45.0 2.0 9.0
+M13-G4.json 5 4 2 32 320 [9] 66 45.0 2.0 7.0
+M15-G1.json 4 6 3 16 112 [4] 65 45.0 1.0 2.0
+M15-G2.json 5 6 2 24 192 [3] 81 45.0 3.0 7.0
+M15-G3.json 5 6 2 32 320 [6] 65 45.0 2.0 6.0
+M19-G1.json 5 8 3 24 192 [7] 76 45.0 3.0 4.0
+M19-G2.json 5 8 3 24 192 [3] 68 45.0 2.0 3.0
+M19-G3.json 5 8 3 32 320 [2] 66 45.0 4.0 5.0
+M19-G4.json 5 8 3 32 320 [2] 66 45.0 1.0 4.0
+M20-G1.json 5 10 3 18 126 [2, 4, 5] 52 60.0 1.0 3.0
+M20-G2.json 5 10 3 18 126 [4] 48 60.0 1.0 2.0
+M20-G3.json 7 10 3 26 208 [4] 64 60.0 1.0 2.0
+M20-G4.json 7 10 3 26 208 [4, 7] 64 60.0 1.0 2.0
+03ac8035 90fa1063677ab7fec551fbdf3f744f49879346e2c16d2592eb56128b88e51d06 {'TT': {'cells': 184, 'wrong': 137, 'under': 26, 'abs': 157}, 'H': {'cells': 111, 'wrong': 78, 'under': 6, 'abs': 102}, 'TT_grouped': {'cells': 127, 'wrong': 68, 'under': 12, 'abs': 82}}
+0dfba049 7835450ced844f507e30ff1365b012b68844aadfda73b1fc2fc3fc7f6f464a5b {'TT': {'cells': 244, 'wrong': 272, 'under': 106, 'abs': 368}, 'H': {'cells': 195, 'wrong': 200, 'under': 47, 'abs': 266}, 'TT_grouped': {'cells': 216, 'wrong': 228, 'under': 96, 'abs': 278}}
+incoming day index 20f201dd 6 road moves 67 {'TT': {'cells': 186, 'wrong': 42, 'under': 4, 'abs': 45}, 'H': {'cells': 58, 'wrong': 13, 'under': 2, 'abs': 13}, 'TT_grouped': {'cells': 143, 'wrong': 35, 'under': 4, 'abs': 36}}
+H coverage, time only
+start 190 required 30 excluded extras () subsets 31810 maximal 3773
+start 864 required 30 excluded extras () subsets 17936 maximal 1218
+four patrols, relaxed cover False without missing shop False CacheInfo(hits=3688, misses=15728, maxsize=160000, currsize=15728)
+20f201dd 6f3a037c9b39c0dc307c95fd1380a25d3f7c6ba0fb5a893965da28f0ebf12257 {'TT': {'cells': 1079, 'wrong': 499, 'under': 146, 'abs': 528}, 'H': {'cells': 502, 'wrong': 226, 'under': 86, 'abs': 254}, 'TT_grouped': {'cells': 845, 'wrong': 441, 'under': 120, 'abs': 461}}
+427ceecc 0d7aec1afb5eab1adb5c185eb45a0cf533e8986d3b9e11502740d74e86d990a4 {'TT': {'cells': 304, 'wrong': 295, 'under': 86, 'abs': 313}, 'H': {'cells': 230, 'wrong': 271, 'under': 43, 'abs': 305}, 'TT_grouped': {'cells': 272, 'wrong': 272, 'under': 76, 'abs': 290}}
+incoming day index 4f0b2eee 2 road moves 101 {'TT': {'cells': 67, 'wrong': 14, 'under': 14, 'abs': 16}, 'H': {'cells': 34, 'wrong': 14, 'under': 1, 'abs': 19}, 'TT_grouped': {'cells': 63, 'wrong': 10, 'under': 10, 'abs': 12}}
+H coverage, time only
+start 883 required 27 excluded extras (850, 718, 720, 757) subsets 47015 maximal 3653
+four patrols, relaxed cover False without missing shop True CacheInfo(hits=29807, misses=32521, maxsize=160000, currsize=32521)
+witness TT [88, 85, 88, 83]
+witness H [107, 93, 92, 95]
+witness real [103, 100, 93, 90]
+4f0b2eee 79d6be19db134bd5c1832dce01558a7de03221b6044d601022652b79b73935d7 {'TT': {'cells': 370, 'wrong': 374, 'under': 98, 'abs': 393}, 'H': {'cells': 231, 'wrong': 357, 'under': 46, 'abs': 418}, 'TT_grouped': {'cells': 330, 'wrong': 330, 'under': 80, 'abs': 351}}
+684bb957 b514a3112afa9dd85b5afe45dda1189ba0c300910e32bfa83b181dcef01f0859 {'TT': {'cells': 336, 'wrong': 183, 'under': 29, 'abs': 211}, 'H': {'cells': 157, 'wrong': 55, 'under': 9, 'abs': 57}, 'TT_grouped': {'cells': 236, 'wrong': 114, 'under': 13, 'abs': 117}}
+74731af6 4abc144f5f3ca636174cc08b35f440a043619718474970cd8ea503214da17784 {'TT': {'cells': 129, 'wrong': 139, 'under': 48, 'abs': 151}, 'H': {'cells': 95, 'wrong': 140, 'under': 17, 'abs': 176}, 'TT_grouped': {'cells': 114, 'wrong': 121, 'under': 40, 'abs': 133}}
+b5ffaedc 3698210d4d676e2a907da074c262789ae0f127a5b1c3ff65b4084ac18cfa747b {'TT': {'cells': 358, 'wrong': 391, 'under': 85, 'abs': 451}, 'H': {'cells': 142, 'wrong': 134, 'under': 6, 'abs': 158}, 'TT_grouped': {'cells': 262, 'wrong': 272, 'under': 36, 'abs': 286}}
+ba1e493a 15144f71a4f6b2acdb95699a5908ffac28e995e7fbd5e6b7d752374ab76bb839 {'TT': {'cells': 128, 'wrong': 157, 'under': 63, 'abs': 179}, 'H': {'cells': 91, 'wrong': 128, 'under': 23, 'abs': 159}, 'TT_grouped': {'cells': 109, 'wrong': 139, 'under': 61, 'abs': 172}}
+bb9bc009 82498287c1999992d8655abb7728f189a74acfb0e466157e589defc1ea5ee45f {'TT': {'cells': 286, 'wrong': 154, 'under': 58, 'abs': 205}, 'H': {'cells': 133, 'wrong': 65, 'under': 12, 'abs': 98}, 'TT_grouped': {'cells': 199, 'wrong': 91, 'under': 53, 'abs': 117}}
+be595947 0fdba8e9f2686e891e9b06f1fb9db8a18f8c02c76003c635f2401a16766d4e64 {'TT': {'cells': 278, 'wrong': 225, 'under': 140, 'abs': 356}, 'H': {'cells': 217, 'wrong': 253, 'under': 70, 'abs': 509}, 'TT_grouped': {'cells': 217, 'wrong': 177, 'under': 126, 'abs': 294}}
+c5841a87 1fbb19155b61164b19b826d6704bb808a02d2be5158a4ccb094b54e9ab5325a2 {'TT': {'cells': 91, 'wrong': 176, 'under': 63, 'abs': 192}, 'H': {'cells': 46, 'wrong': 127, 'under': 17, 'abs': 146}, 'TT_grouped': {'cells': 82, 'wrong': 150, 'under': 54, 'abs': 157}}
+e4605bc3 fdb6bdc45240c8c3a1656368e12a9dfb2490d1d2f4cc141f5f7f2b9ae6325c6e {'TT': {'cells': 211, 'wrong': 80, 'under': 18, 'abs': 110}, 'H': {'cells': 148, 'wrong': 59, 'under': 6, 'abs': 92}, 'TT_grouped': {'cells': 198, 'wrong': 44, 'under': 23, 'abs': 62}}
+e582d611 296d5614975a53eee2e56064110b703eb5c7cfba45b6c3fe360c6f0b34f3ef52 {'TT': {'cells': 250, 'wrong': 177, 'under': 48, 'abs': 263}, 'H': {'cells': 149, 'wrong': 119, 'under': 17, 'abs': 201}, 'TT_grouped': {'cells': 205, 'wrong': 114, 'under': 37, 'abs': 180}}
+f70bda8e 3e43d34c202f747d782986c1b9b098f82141a55a36cedaada5622cebee55136f {'TT': {'cells': 45, 'wrong': 20, 'under': 9, 'abs': 27}, 'H': {'cells': 36, 'wrong': 15, 'under': 2, 'abs': 18}, 'TT_grouped': {'cells': 36, 'wrong': 15, 'under': 7, 'abs': 21}}
+plans 276 transitions 108 moves 18583 lower abs 12 of 15
+total {'TT': {'cells': 4293, 'wrong': 3279, 'under': 1023, 'abs': 3904}, 'H': {'cells': 2483, 'wrong': 2227, 'under': 407, 'abs': 2959}, 'TT_grouped': {'cells': 3448, 'wrong': 2576, 'under': 834, 'abs': 3001}}
+screen True
+cache 29cb1b30adceae19ac8a01f31593fa4faaabb3c7aac27c78336c31cb3b0229ca

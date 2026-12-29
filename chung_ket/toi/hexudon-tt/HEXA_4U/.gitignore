@@ -1,0 +1,64 @@
+# Local environments and existing backups
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+virtualenvs/
+backup/
+.hexudon-runtime-*.lock
+
+# Generated Python, build, and editor files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Secrets and local credentials
+.local/
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.p12
+*.pfx
+user_config*.json
+
+# Compiled native artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Manual contest tool runtime files (token, live state, answers, debug logs)
+room/config.json
+room/state.json
+room/answer/
+room/logs/
+room/solver/*.exe
+room/solver/greedy
+room/memory/
+# Teammate planner copied only as a local measuring stick; its ideas are ported into our solver instead.
+room/solver/tiepsuc/
+.pytest-tmp*/
+.test-tmp-*/
+.test-cache-*/
+.cover-test-tmp-*/
+.cover-review-test-tmp*/
+.tmp-selector-tests-*/
+.review-history-tmp/
+.task-e-tests-*/

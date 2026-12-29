@@ -1,0 +1,2968 @@
+{
+  "day": 6,
+  "directory": "days/day06",
+  "observation": {
+    "endsAt": 1794152169.0,
+    "day": 6,
+    "agents": [
+      {
+        "kind": 0,
+        "pos": 62,
+        "fuel": 1
+      },
+      {
+        "kind": 0,
+        "pos": 240,
+        "fuel": 4
+      },
+      {
+        "kind": 0,
+        "pos": 365,
+        "fuel": 0
+      },
+      {
+        "kind": 0,
+        "pos": 62,
+        "fuel": 0
+      }
+    ],
+    "others": [
+      {
+        "id": 6,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 77,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "agents": [
+          {
+            "kind": 0,
+            "pos": 404
+          },
+          {
+            "kind": 0,
+            "pos": 345
+          },
+          {
+            "kind": 0,
+            "pos": 64
+          },
+          {
+            "kind": 0,
+            "pos": 27
+          }
+        ]
+      }
+    ],
+    "traffics": [
+      {
+        "pos": 2,
+        "status": 0
+      },
+      {
+        "pos": 7,
+        "status": 0
+      },
+      {
+        "pos": 14,
+        "status": 0
+      },
+      {
+        "pos": 15,
+        "status": 0
+      },
+      {
+        "pos": 21,
+        "status": 0
+      },
+      {
+        "pos": 31,
+        "status": 0
+      },
+      {
+        "pos": 39,
+        "status": 0
+      },
+      {
+        "pos": 41,
+        "status": 0
+      },
+      {
+        "pos": 42,
+        "status": 0
+      },
+      {
+        "pos": 43,
+        "status": 0
+      },
+      {
+        "pos": 46,
+        "status": 0
+      },
+      {
+        "pos": 59,
+        "status": 0
+      },
+      {
+        "pos": 63,
+        "status": 0
+      },
+      {
+        "pos": 66,
+        "status": 0
+      },
+      {
+        "pos": 67,
+        "status": 0
+      },
+      {
+        "pos": 80,
+        "status": 0
+      },
+      {
+        "pos": 84,
+        "status": 0
+      },
+      {
+        "pos": 87,
+        "status": 0
+      },
+      {
+        "pos": 88,
+        "status": 0
+      },
+      {
+        "pos": 89,
+        "status": 0
+      },
+      {
+        "pos": 92,
+        "status": 0
+      },
+      {
+        "pos": 93,
+        "status": 0
+      },
+      {
+        "pos": 98,
+        "status": 0
+      },
+      {
+        "pos": 99,
+        "status": 0
+      },
+      {
+        "pos": 101,
+        "status": 0
+      },
+      {
+        "pos": 103,
+        "status": 0
+      },
+      {
+        "pos": 107,
+        "status": 0
+      },
+      {
+        "pos": 108,
+        "status": 0
+      },
+      {
+        "pos": 112,
+        "status": 0
+      },
+      {
+        "pos": 115,
+        "status": 0
+      },
+      {
+        "pos": 118,
+        "status": 0
+      },
+      {
+        "pos": 125,
+        "status": 0
+      },
+      {
+        "pos": 129,
+        "status": 0
+      },
+      {
+        "pos": 131,
+        "status": 0
+      },
+      {
+        "pos": 132,
+        "status": 0
+      },
+      {
+        "pos": 137,
+        "status": 0
+      },
+      {
+        "pos": 138,
+        "status": 0
+      },
+      {
+        "pos": 143,
+        "status": 0
+      },
+      {
+        "pos": 152,
+        "status": 0
+      },
+      {
+        "pos": 154,
+        "status": 0
+      },
+      {
+        "pos": 156,
+        "status": 0
+      },
+      {
+        "pos": 169,
+        "status": 0
+      },
+      {
+        "pos": 171,
+        "status": 0
+      },
+      {
+        "pos": 173,
+        "status": 0
+      },
+      {
+        "pos": 175,
+        "status": 0
+      },
+      {
+        "pos": 179,
+        "status": 0
+      },
+      {
+        "pos": 184,
+        "status": 0
+      },
+      {
+        "pos": 188,
+        "status": 0
+      },
+      {
+        "pos": 189,
+        "status": 0
+      },
+      {
+        "pos": 195,
+        "status": 0
+      },
+      {
+        "pos": 196,
+        "status": 0
+      },
+      {
+        "pos": 198,
+        "status": 0
+      },
+      {
+        "pos": 199,
+        "status": 0
+      },
+      {
+        "pos": 203,
+        "status": 0
+      },
+      {
+        "pos": 204,
+        "status": 0
+      },
+      {
+        "pos": 205,
+        "status": 0
+      },
+      {
+        "pos": 211,
+        "status": 0
+      },
+      {
+        "pos": 212,
+        "status": 0
+      },
+      {
+        "pos": 213,
+        "status": 0
+      },
+      {
+        "pos": 219,
+        "status": 0
+      },
+      {
+        "pos": 224,
+        "status": 0
+      },
+      {
+        "pos": 227,
+        "status": 0
+      },
+      {
+        "pos": 232,
+        "status": 0
+      },
+      {
+        "pos": 239,
+        "status": 0
+      },
+      {
+        "pos": 245,
+        "status": 0
+      },
+      {
+        "pos": 247,
+        "status": 0
+      },
+      {
+        "pos": 248,
+        "status": 0
+      },
+      {
+        "pos": 253,
+        "status": 0
+      },
+      {
+        "pos": 259,
+        "status": 0
+      },
+      {
+        "pos": 263,
+        "status": 0
+      },
+      {
+        "pos": 267,
+        "status": 0
+      },
+      {
+        "pos": 268,
+        "status": 0
+      },
+      {
+        "pos": 273,
+        "status": 0
+      },
+      {
+        "pos": 275,
+        "status": 0
+      },
+      {
+        "pos": 284,
+        "status": 0
+      },
+      {
+        "pos": 291,
+        "status": 0
+      },
+      {
+        "pos": 292,
+        "status": 0
+      },
+      {
+        "pos": 308,
+        "status": 0
+      },
+      {
+        "pos": 312,
+        "status": 0
+      },
+      {
+        "pos": 336,
+        "status": 0
+      },
+      {
+        "pos": 339,
+        "status": 0
+      },
+      {
+        "pos": 346,
+        "status": 0
+      },
+      {
+        "pos": 348,
+        "status": 0
+      },
+      {
+        "pos": 352,
+        "status": 0
+      },
+      {
+        "pos": 360,
+        "status": 0
+      },
+      {
+        "pos": 361,
+        "status": 0
+      },
+      {
+        "pos": 366,
+        "status": 0
+      },
+      {
+        "pos": 370,
+        "status": 0
+      },
+      {
+        "pos": 373,
+        "status": 0
+      },
+      {
+        "pos": 376,
+        "status": 0
+      },
+      {
+        "pos": 380,
+        "status": 0
+      },
+      {
+        "pos": 393,
+        "status": 0
+      },
+      {
+        "pos": 396,
+        "status": 0
+      },
+      {
+        "pos": 401,
+        "status": 0
+      },
+      {
+        "pos": 403,
+        "status": 0
+      },
+      {
+        "pos": 406,
+        "status": 0
+      },
+      {
+        "pos": 409,
+        "status": 0
+      },
+      {
+        "pos": 412,
+        "status": 0
+      },
+      {
+        "pos": 418,
+        "status": 0
+      },
+      {
+        "pos": 419,
+        "status": 0
+      },
+      {
+        "pos": 422,
+        "status": 0
+      },
+      {
+        "pos": 423,
+        "status": 0
+      },
+      {
+        "pos": 426,
+        "status": 0
+      },
+      {
+        "pos": 431,
+        "status": 0
+      },
+      {
+        "pos": 439,
+        "status": 0
+      },
+      {
+        "pos": 444,
+        "status": 0
+      },
+      {
+        "pos": 450,
+        "status": 0
+      },
+      {
+        "pos": 455,
+        "status": 0
+      },
+      {
+        "pos": 461,
+        "status": 0
+      },
+      {
+        "pos": 465,
+        "status": 0
+      },
+      {
+        "pos": 472,
+        "status": 0
+      },
+      {
+        "pos": 476,
+        "status": 0
+      },
+      {
+        "pos": 477,
+        "status": 0
+      },
+      {
+        "pos": 479,
+        "status": 0
+      },
+      {
+        "pos": 481,
+        "status": 0
+      },
+      {
+        "pos": 491,
+        "status": 0
+      },
+      {
+        "pos": 493,
+        "status": 0
+      },
+      {
+        "pos": 494,
+        "status": 0
+      },
+      {
+        "pos": 498,
+        "status": 0
+      },
+      {
+        "pos": 499,
+        "status": 0
+      },
+      {
+        "pos": 502,
+        "status": 0
+      },
+      {
+        "pos": 511,
+        "status": 0
+      },
+      {
+        "pos": 512,
+        "status": 0
+      },
+      {
+        "pos": 527,
+        "status": 0
+      },
+      {
+        "pos": 530,
+        "status": 0
+      },
+      {
+        "pos": 532,
+        "status": 0
+      },
+      {
+        "pos": 536,
+        "status": 0
+      },
+      {
+        "pos": 539,
+        "status": 0
+      },
+      {
+        "pos": 543,
+        "status": 0
+      },
+      {
+        "pos": 544,
+        "status": 0
+      },
+      {
+        "pos": 549,
+        "status": 0
+      },
+      {
+        "pos": 558,
+        "status": 0
+      },
+      {
+        "pos": 560,
+        "status": 0
+      },
+      {
+        "pos": 574,
+        "status": 0
+      },
+      {
+        "pos": 577,
+        "status": 0
+      },
+      {
+        "pos": 590,
+        "status": 0
+      },
+      {
+        "pos": 597,
+        "status": 0
+      },
+      {
+        "pos": 599,
+        "status": 0
+      },
+      {
+        "pos": 601,
+        "status": 0
+      },
+      {
+        "pos": 604,
+        "status": 0
+      },
+      {
+        "pos": 605,
+        "status": 0
+      },
+      {
+        "pos": 606,
+        "status": 0
+      },
+      {
+        "pos": 607,
+        "status": 0
+      },
+      {
+        "pos": 610,
+        "status": 0
+      },
+      {
+        "pos": 611,
+        "status": 0
+      },
+      {
+        "pos": 613,
+        "status": 0
+      },
+      {
+        "pos": 615,
+        "status": 0
+      },
+      {
+        "pos": 617,
+        "status": 0
+      },
+      {
+        "pos": 620,
+        "status": 0
+      },
+      {
+        "pos": 624,
+        "status": 0
+      }
+    ],
+    "steps_today": 131
+  },
+  "plan": {
+    "valid": true,
+    "score": [
+      16,
+      56,
+      144
+    ],
+    "parts_today": 5,
+    "daily_types": 4,
+    "daily_brands": [
+      4,
+      8,
+      9,
+      12
+    ],
+    "missing_brands": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      15
+    ],
+    "match_brands": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "full_coverage_step": null,
+    "agents": [
+      {
+        "kind": 0,
+        "pos": 38,
+        "fuel": 0
+      },
+      {
+        "kind": 0,
+        "pos": 240,
+        "fuel": 4
+      },
+      {
+        "kind": 0,
+        "pos": 365,
+        "fuel": 0
+      },
+      {
+        "kind": 0,
+        "pos": 62,
+        "fuel": 0
+      }
+    ],
+    "agent_metrics": [
+      {
+        "agent": 0,
+        "kind": 0,
+        "start_pos": 62,
+        "end_pos": 38,
+        "start_fuel": 1,
+        "end_fuel": 0,
+        "move_steps": 2,
+        "wait_steps": 129,
+        "fuel_used": 1,
+        "fuel_received": 0,
+        "servings": 2,
+        "daily_brands": [
+          4,
+          8
+        ]
+      },
+      {
+        "agent": 1,
+        "kind": 0,
+        "start_pos": 240,
+        "end_pos": 240,
+        "start_fuel": 4,
+        "end_fuel": 4,
+        "move_steps": 0,
+        "wait_steps": 131,
+        "fuel_used": 0,
+        "fuel_received": 0,
+        "servings": 1,
+        "daily_brands": [
+          12
+        ]
+      },
+      {
+        "agent": 2,
+        "kind": 0,
+        "start_pos": 365,
+        "end_pos": 365,
+        "start_fuel": 0,
+        "end_fuel": 0,
+        "move_steps": 0,
+        "wait_steps": 131,
+        "fuel_used": 0,
+        "fuel_received": 0,
+        "servings": 1,
+        "daily_brands": [
+          9
+        ]
+      },
+      {
+        "agent": 3,
+        "kind": 0,
+        "start_pos": 62,
+        "end_pos": 62,
+        "start_fuel": 0,
+        "end_fuel": 0,
+        "move_steps": 0,
+        "wait_steps": 131,
+        "fuel_used": 0,
+        "fuel_received": 0,
+        "servings": 1,
+        "daily_brands": [
+          8
+        ]
+      }
+    ],
+    "stock_remaining": {
+      "471": 4,
+      "202": 4,
+      "447": 4,
+      "47": 4,
+      "365": 3,
+      "309": 4,
+      "548": 4,
+      "62": 2,
+      "208": 4,
+      "584": 4,
+      "313": 4,
+      "335": 4,
+      "240": 3,
+      "445": 4,
+      "54": 4,
+      "623": 4,
+      "38": 3,
+      "159": 4,
+      "147": 4,
+      "482": 4
+    },
+    "traffic_counts": {},
+    "actions": [
+      [
+        1,
+        -129
+      ],
+      [
+        -131
+      ],
+      [
+        -131
+      ],
+      [
+        -131
+      ]
+    ],
+    "rendezvous": []
+  },
+  "runtime": {
+    "planning_seconds": 0.028619145001357538,
+    "validation_seconds": 0.00041695999971125275,
+    "submit_seconds": 0.613227038000332,
+    "cpu_seconds": 0.028619524000000007
+  },
+  "submission": {
+    "accepted": true,
+    "response": {
+      "ok": true,
+      "day": 6
+    }
+  },
+  "result": {
+    "valid": true,
+    "score": [
+      16,
+      56,
+      144
+    ],
+    "parts_today": 5,
+    "daily_types": 4,
+    "daily_brands": [
+      4,
+      8,
+      9,
+      12
+    ],
+    "missing_brands": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      10,
+      11,
+      13,
+      14,
+      15
+    ],
+    "match_brands": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "full_coverage_step": null,
+    "agents": [
+      {
+        "kind": 0,
+        "pos": 38,
+        "fuel": 0
+      },
+      {
+        "kind": 0,
+        "pos": 240,
+        "fuel": 4
+      },
+      {
+        "kind": 0,
+        "pos": 365,
+        "fuel": 0
+      },
+      {
+        "kind": 0,
+        "pos": 62,
+        "fuel": 0
+      }
+    ],
+    "agent_metrics": [
+      {
+        "agent": 0,
+        "kind": 0,
+        "start_pos": 62,
+        "end_pos": 38,
+        "start_fuel": 1,
+        "end_fuel": 0,
+        "move_steps": 2,
+        "wait_steps": 129,
+        "fuel_used": 1,
+        "fuel_received": 0,
+        "servings": 2,
+        "daily_brands": [
+          4,
+          8
+        ]
+      },
+      {
+        "agent": 1,
+        "kind": 0,
+        "start_pos": 240,
+        "end_pos": 240,
+        "start_fuel": 4,
+        "end_fuel": 4,
+        "move_steps": 0,
+        "wait_steps": 131,
+        "fuel_used": 0,
+        "fuel_received": 0,
+        "servings": 1,
+        "daily_brands": [
+          12
+        ]
+      },
+      {
+        "agent": 2,
+        "kind": 0,
+        "start_pos": 365,
+        "end_pos": 365,
+        "start_fuel": 0,
+        "end_fuel": 0,
+        "move_steps": 0,
+        "wait_steps": 131,
+        "fuel_used": 0,
+        "fuel_received": 0,
+        "servings": 1,
+        "daily_brands": [
+          9
+        ]
+      },
+      {
+        "agent": 3,
+        "kind": 0,
+        "start_pos": 62,
+        "end_pos": 62,
+        "start_fuel": 0,
+        "end_fuel": 0,
+        "move_steps": 0,
+        "wait_steps": 131,
+        "fuel_used": 0,
+        "fuel_received": 0,
+        "servings": 1,
+        "daily_brands": [
+          8
+        ]
+      }
+    ],
+    "stock_remaining": {
+      "471": 4,
+      "202": 4,
+      "447": 4,
+      "47": 4,
+      "365": 3,
+      "309": 4,
+      "548": 4,
+      "62": 2,
+      "208": 4,
+      "584": 4,
+      "313": 4,
+      "335": 4,
+      "240": 3,
+      "445": 4,
+      "54": 4,
+      "623": 4,
+      "38": 3,
+      "159": 4,
+      "147": 4,
+      "482": 4
+    },
+    "traffic_counts": {},
+    "source": "server_replay",
+    "metrics_source": "simulator_checked_against_replay"
+  },
+  "verification": {
+    "matches": true,
+    "frames": 132
+  },
+  "opponents": [
+    {
+      "id": 6,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "agents": [
+        {
+          "kind": 0,
+          "pos": 404
+        },
+        {
+          "kind": 0,
+          "pos": 345
+        },
+        {
+          "kind": 0,
+          "pos": 64
+        },
+        {
+          "kind": 0,
+          "pos": 27
+        }
+      ]
+    }
+  ]
+}

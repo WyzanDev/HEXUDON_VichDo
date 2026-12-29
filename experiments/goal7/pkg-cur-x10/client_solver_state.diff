@@ -1,0 +1,94 @@
+--- /home/ubuntu/Documents/PROCON/online_pvp_client.py	2026-11-29 21:07:03.019462545 +0700
++++ online_pvp_client.py	2026-12-01 02:13:19.241770158 +0700
+@@ -680,6 +680,9 @@
+ # timeout itself (15 s / 3 s / 1.5 s) and the margin to 0.15 + 2 x that (30.4 s at m85 ksk_v2 -> EMERGENCY_SAFE_WAIT).
+ # HEXUDON_RTT_LEGACY=1 restores the old behaviour (failed requests recorded, margin never capped).
+ RTT_LEGACY = os.environ.get("HEXUDON_RTT_LEGACY", "") == "1"
++# x5b (B2): echo the solver's own solver_state of the submitted plan into the next day's payload, as the offline evaluators do
++# (pvp_package_replay.py / maquy_replay.py: state = data.get('solver_state')). HEXUDON_CLIENT_SOLVER_STATE=0 restores the old payload.
++CLIENT_SOLVER_STATE = os.environ.get("HEXUDON_CLIENT_SOLVER_STATE", "1") != "0"
+ STREAM_MARGIN_FLOOR = 1.0   # with stream-submit the margin is at most max(floor, share x solve_left): the streamed plans are
+ STREAM_MARGIN_SHARE = 0.25  # already on the server, so a large margin only costs solving time
+ 
+@@ -1272,11 +1275,13 @@
+     print("\n[3/4] BẮT ĐẦU 10 NGÀY THI ĐẤU & CẠNH TRANH LƯU LƯỢNG ĐƯỜNG (TRAFFIC)")
+     current_day = 0
+     x_history = []
++    solver_state = None  # x5b: state of the plan submitted on the previous day (None after any fallback)
+ 
+     while current_day < total_days:
+         print(f"\n--- 📅 NGÀY {current_day} / {total_days - 1} (Số bước: {day_steps[current_day]}) ---")
+ 
+         # Lấy day info (vị trí xe, xăng, và bảng traffic mới tính lại)
++        t_day_req = time.time()  # x5b: request send time; the server clock deadline is >= t_day_req + day_deadline_in
+         day_resp = api_request(f"{server}/api/game/day?game_id={game_id}&team_id={team_id}", token=token)
+         day_data = day_resp.get("data") if isinstance(day_resp.get("data"), dict) else day_resp
+ 
+@@ -1312,6 +1317,9 @@
+         solver_deadline_mono = time.monotonic() + solver_budget
+         deadline_epoch = time.time() + solver_budget
+         day_data["deadline_epoch"] = deadline_epoch
++        if isinstance(day_data.get("day_deadline_in"), (int, float)) and day_data["day_deadline_in"] > 0:
++            # x5b: server-clock day end (conservative); the solver watchdog stops 1 s before it
++            day_data["server_deadline_epoch"] = t_day_req + float(day_data["day_deadline_in"])
+         day_data["rtt_p95"] = rtt_p95
+         day_data["effective_margin"] = effective_margin
+ 
+@@ -1324,6 +1332,7 @@
+         t_start = time.monotonic()
+         last_streamed_actions = [None]
+         last_streamed_response = [None]
++        pending_state = None
+         if float(solve_left) <= effective_margin + 0.15:
+             step_limit = day_data.get("step_limit_today")
+             if not isinstance(step_limit, int):
+@@ -1341,6 +1350,7 @@
+                     "day": {"status": 200, "data": day_data},
+                 },
+                 "x_history": x_history,
++                **({"solver_state": solver_state} if CLIENT_SOLVER_STATE else {}),
+             }
+             cmd_to_run = solver_cmd.replace("{time}", f"{solver_budget:.3f}")
+             if "--deadline-epoch" not in cmd_to_run and any(k in cmd_to_run for k in ("maxtime", "hexteam", "hexgen_par", "hexgen", "alpha_adapter")):
+@@ -1351,6 +1361,7 @@
+                              timeout=f"{timeout_limit:.2f}s", deadline_epoch=f"{deadline_epoch:.3f}")
+ 
+                 latest_actions = [None]
++                latest_state = [None]
+                 last_err_lines = []
+                 practice = bool(config_data.get("is_practice") or day_data.get("is_practice"))
+                 streamer = (StreamSubmitter(f"{server}/api/game/actions",
+@@ -1369,6 +1380,7 @@
+                                                 and all(isinstance(action, int) for action in row)
+                                                 for row in candidate)):
+                                     latest_actions[0] = candidate
++                                    latest_state[0] = data.get("solver_state") if isinstance(data.get("solver_state"), dict) else None
+                                     # Solvers stream improving plans; the server keeps the latest valid one.
+                                     if streamer is not None:
+                                         streamer.offer(candidate)
+@@ -1391,6 +1403,7 @@
+ 
+                 if latest_actions[0]:
+                     actions = latest_actions[0]
++                    pending_state = latest_state[0]  # the state that belongs to the plan being submitted
+                     if last_err_lines:
+                         last_err_line = last_err_lines[-1]
+                         print(f"  📊 {last_err_line}")
+@@ -1417,6 +1430,7 @@
+                 step_limit = steps[current_day] if isinstance(steps, list) and current_day < len(steps) else 80
+             actions = [[-step_limit] for _ in agents]
+             client_event("PLAN_REPLACED_SAFE_WAIT", game=game_id, team=team_id, day=current_day)
++            pending_state = None
+ 
+         calc_time = time.monotonic() - t_start
+         print(f"  ✓ Đã tính xong ({calc_time:.3f}s | Kế hoạch: {len(actions)} xe). Đang nộp lệnh lên server...")
+@@ -1472,6 +1486,9 @@
+         elif sub_resp.get("detail"):
+             print(f"  ❌ Server báo lỗi bài nộp ngày {current_day}: {sub_resp.get('detail')}")
+ 
++        accepted = not (submission_status == "REJECTED" or sub_data.get("timed_out") or sub_data.get("valid") is False
++                        or sub_resp.get("error") or sub_resp.get("detail"))
++        solver_state = pending_state if accepted else None  # x5b
+         completed_day = current_day
+         if sub_resp.get("advanced"):
+             next_d = sub_resp.get("next_day")

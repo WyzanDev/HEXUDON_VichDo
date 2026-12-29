@@ -1,0 +1,457 @@
+{
+  "version": "coordinated-v2",
+  "seed": 20261108,
+  "games": 8,
+  "repetitions": 2,
+  "counts_vs_best_reference": {
+    "wins": 7,
+    "ties": 0,
+    "losses": 1
+  },
+  "counts_vs_hybrid_v1": {
+    "wins": 8,
+    "ties": 0,
+    "losses": 0
+  },
+  "all_reference_cases_beaten": false,
+  "valid_offline_days": 160,
+  "rows": [
+    {
+      "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "group": "practice",
+      "input": "inputs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87.json",
+      "question": "Q01",
+      "sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93",
+      "run": "runs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87/coordinated-v2-seed20261108",
+      "score": [
+        20,
+        200,
+        609
+      ],
+      "semantic_sha256": "073ac4e3d093ef4cbe6f8c700ee13c53ca2a172b088faabead3961c81218df0d",
+      "timing": {
+        "planning_seconds": {
+          "total": 17.541128951000246,
+          "mean": 1.7541128951000247,
+          "max": 3.412376676999884,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.011601863002397295,
+          "mean": 0.0011601863002397295,
+          "max": 0.001668730999881518,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 17.518936471,
+          "mean": 1.7518936471,
+          "max": 3.411020901999999,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        20,
+        200,
+        602
+      ],
+      "outcome": "wins",
+      "hybrid_v1": [
+        20,
+        198,
+        578
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    },
+    {
+      "game_id": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "group": "practice",
+      "input": "inputs/ca50dfe3-0423-4c4d-be40-7520becda4cf.json",
+      "question": "Q03",
+      "sha256": "b750204ff6889182b0eb174ed3102a3c78f4743691dbded70b79ff431e03cc04",
+      "run": "runs/ca50dfe3-0423-4c4d-be40-7520becda4cf/coordinated-v2-seed20261108",
+      "score": [
+        20,
+        200,
+        630
+      ],
+      "semantic_sha256": "e401522579f566b92bb716d6c222dd60d1d0afca1ec076870f877c5c8d7a7ece",
+      "timing": {
+        "planning_seconds": {
+          "total": 21.114327088999744,
+          "mean": 2.1114327088999745,
+          "max": 3.1098472029998447,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.012543530000584724,
+          "mean": 0.0012543530000584725,
+          "max": 0.0020208480000292184,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 21.08097426699999,
+          "mean": 2.108097426699999,
+          "max": 3.1016652590000007,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        20,
+        200,
+        562
+      ],
+      "outcome": "wins",
+      "hybrid_v1": [
+        20,
+        199,
+        599
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    },
+    {
+      "game_id": "83f54883-4731-472e-bec2-f36f161b1374",
+      "group": "practice",
+      "input": "inputs/83f54883-4731-472e-bec2-f36f161b1374.json",
+      "question": "Q04",
+      "sha256": "dd21e5ad595adf781b99993abc02a9645b6bdeb7a11ba81af269c38f99a2f238",
+      "run": "runs/83f54883-4731-472e-bec2-f36f161b1374/coordinated-v2-seed20261108",
+      "score": [
+        20,
+        200,
+        627
+      ],
+      "semantic_sha256": "cb8893aaaf0f7500b4b7852facce97e945cd1c21646d9568dbd064e0ae2187e8",
+      "timing": {
+        "planning_seconds": {
+          "total": 22.10479392900106,
+          "mean": 2.210479392900106,
+          "max": 4.091617851000592,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.013285158001053787,
+          "mean": 0.0013285158001053788,
+          "max": 0.0022535059997608187,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 22.052187107999984,
+          "mean": 2.2052187107999983,
+          "max": 4.078455785999999,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        20,
+        200,
+        604
+      ],
+      "outcome": "wins",
+      "hybrid_v1": [
+        20,
+        200,
+        591
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    },
+    {
+      "game_id": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "group": "practice",
+      "input": "inputs/764f35b8-83d2-45f8-99ef-8561a8ceeed3.json",
+      "question": "Q06",
+      "sha256": "8e049fa0f26cb5ea90c2ca00b18eca7066ee834f09ef37eb824ab0175878debd",
+      "run": "runs/764f35b8-83d2-45f8-99ef-8561a8ceeed3/coordinated-v2-seed20261108",
+      "score": [
+        15,
+        150,
+        717
+      ],
+      "semantic_sha256": "1e04607b834a5b51930b2cb1bd6076217322b8c5354c7b4e8ec28fbf64c895db",
+      "timing": {
+        "planning_seconds": {
+          "total": 22.309042709000096,
+          "mean": 2.2309042709000098,
+          "max": 4.4157633499999065,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.013122524997925211,
+          "mean": 0.001312252499792521,
+          "max": 0.002633633000186819,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 22.26140917699999,
+          "mean": 2.226140917699999,
+          "max": 4.404137831,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        15,
+        150,
+        604
+      ],
+      "outcome": "wins",
+      "hybrid_v1": [
+        15,
+        150,
+        701
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    },
+    {
+      "game_id": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "group": "practice",
+      "input": "inputs/66bb1d31-0e5e-44b7-a5db-88cb20e31775.json",
+      "question": "Q07",
+      "sha256": "bb387b9b543b900cc97bdf681fcb2c33bfad77c98bff609f9fa8bc93294a889f",
+      "run": "runs/66bb1d31-0e5e-44b7-a5db-88cb20e31775/coordinated-v2-seed20261108",
+      "score": [
+        15,
+        150,
+        797
+      ],
+      "semantic_sha256": "3cb26e1435cc177c51681ad54d4cd9f9b83f2cab27a2fcb45d03136895014334",
+      "timing": {
+        "planning_seconds": {
+          "total": 28.427443319000304,
+          "mean": 2.8427443319000303,
+          "max": 5.033591023000554,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.01583862500046962,
+          "mean": 0.0015838625000469619,
+          "max": 0.0026866949992836453,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 28.369658696999977,
+          "mean": 2.8369658696999975,
+          "max": 5.029518753999994,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        15,
+        150,
+        639
+      ],
+      "outcome": "wins",
+      "hybrid_v1": [
+        15,
+        150,
+        781
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    },
+    {
+      "game_id": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "group": "practice",
+      "input": "inputs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6.json",
+      "question": "Q08",
+      "sha256": "6955b9acf3a1cdef1d4dd5e6b2f4a612b0515bc3b33001945fe79bfdee0b3a62",
+      "run": "runs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6/coordinated-v2-seed20261108",
+      "score": [
+        15,
+        150,
+        666
+      ],
+      "semantic_sha256": "e62be005d0672cd071bb4c54b565b110cfcb9b3aa9e185a93bee460faea468d6",
+      "timing": {
+        "planning_seconds": {
+          "total": 19.945523671000046,
+          "mean": 1.9945523671000047,
+          "max": 3.626176249999844,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.011741221997908724,
+          "mean": 0.0011741221997908723,
+          "max": 0.0019933999992645113,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 19.888340947000003,
+          "mean": 1.9888340947000003,
+          "max": 3.624256742,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        15,
+        150,
+        694
+      ],
+      "outcome": "losses",
+      "hybrid_v1": [
+        15,
+        150,
+        642
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    },
+    {
+      "game_id": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "group": "practice",
+      "input": "inputs/aedebf80-4659-4b77-ae06-0aa2e272baa5.json",
+      "question": "Q09",
+      "sha256": "212b9f933c2b4167fefa569ae3eb575b6d99db3007b7784ac2dd289a193af58c",
+      "run": "runs/aedebf80-4659-4b77-ae06-0aa2e272baa5/coordinated-v2-seed20261108",
+      "score": [
+        15,
+        150,
+        670
+      ],
+      "semantic_sha256": "d35b2894e0a01d0dc89a3878edfe879ec06d0e2d2ec8be20d533b19d33a294c4",
+      "timing": {
+        "planning_seconds": {
+          "total": 22.679713868000363,
+          "mean": 2.267971386800036,
+          "max": 4.345282199999929,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.014027544998498342,
+          "mean": 0.0014027544998498342,
+          "max": 0.002808507999361609,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 22.66334489199997,
+          "mean": 2.266334489199997,
+          "max": 4.341857403999995,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        15,
+        150,
+        666
+      ],
+      "outcome": "wins",
+      "hybrid_v1": [
+        15,
+        150,
+        646
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    },
+    {
+      "game_id": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "group": "practice",
+      "input": "inputs/483dd871-8ccf-402d-971b-9f17c4615a8a.json",
+      "question": "Q10",
+      "sha256": "7bdd68539b45ac719b9de1b573f85751cb071207edb1dfc41653c01dc1b628e1",
+      "run": "runs/483dd871-8ccf-402d-971b-9f17c4615a8a/coordinated-v2-seed20261108",
+      "score": [
+        15,
+        150,
+        669
+      ],
+      "semantic_sha256": "d7b1ff331448b2c7265e56aa38b718f4121e1039e3b9139ee9a6b2950eb82fec",
+      "timing": {
+        "planning_seconds": {
+          "total": 22.63347135499953,
+          "mean": 2.263347135499953,
+          "max": 5.778432222000447,
+          "samples": 10
+        },
+        "validation_seconds": {
+          "total": 0.013113919000716123,
+          "mean": 0.0013113919000716124,
+          "max": 0.0020398110000314773,
+          "samples": 10
+        },
+        "submit_seconds": {
+          "total": null,
+          "mean": null,
+          "max": null,
+          "samples": 0
+        },
+        "cpu_seconds": {
+          "total": 22.62463770499994,
+          "mean": 2.262463770499994,
+          "max": 5.776903148000002,
+          "samples": 10
+        }
+      },
+      "complete_match": true,
+      "reference_best": [
+        15,
+        150,
+        633
+      ],
+      "outcome": "wins",
+      "hybrid_v1": [
+        15,
+        150,
+        659
+      ],
+      "versus_hybrid_v1": "wins",
+      "reproducible": true
+    }
+  ],
+  "limitations": [
+    "Different hardware, budgets, seeds and harnesses from Reference.",
+    "These are development cases, not an unseen test set.",
+    "No server submission, trained model or future-day rollout."
+  ]
+}

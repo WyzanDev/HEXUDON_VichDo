@@ -1,0 +1,2822 @@
+{
+  "status": "in_progress",
+  "day": 5,
+  "steps_today": 66,
+  "day_deadline_in": 44.49831557273865,
+  "selection_deadline_in": null,
+  "selection_opens_in": null,
+  "agent_selection_time_limit": 60.0,
+  "road_condition": {
+    "2": 0,
+    "7": 0,
+    "14": 0,
+    "15": 0,
+    "21": 0,
+    "31": 0,
+    "39": 0,
+    "41": 0,
+    "42": 0,
+    "43": 0,
+    "46": 0,
+    "59": 0,
+    "63": 0,
+    "66": 0,
+    "67": 0,
+    "80": 0,
+    "84": 0,
+    "87": 0,
+    "88": 0,
+    "89": 0,
+    "92": 0,
+    "93": 0,
+    "98": 0,
+    "99": 0,
+    "101": 0,
+    "103": 0,
+    "107": 0,
+    "108": 0,
+    "112": 0,
+    "115": 0,
+    "118": 0,
+    "125": 0,
+    "129": 0,
+    "131": 0,
+    "132": 0,
+    "137": 0,
+    "138": 0,
+    "143": 0,
+    "152": 0,
+    "154": 0,
+    "156": 0,
+    "169": 0,
+    "171": 0,
+    "173": 0,
+    "175": 0,
+    "179": 0,
+    "184": 0,
+    "188": 0,
+    "189": 0,
+    "195": 0,
+    "196": 0,
+    "198": 0,
+    "199": 0,
+    "203": 0,
+    "204": 0,
+    "205": 0,
+    "211": 0,
+    "212": 0,
+    "213": 0,
+    "219": 0,
+    "224": 0,
+    "227": 0,
+    "232": 0,
+    "239": 0,
+    "245": 0,
+    "247": 0,
+    "248": 0,
+    "253": 0,
+    "259": 0,
+    "263": 0,
+    "267": 0,
+    "268": 0,
+    "273": 0,
+    "275": 0,
+    "284": 0,
+    "291": 0,
+    "292": 0,
+    "308": 0,
+    "312": 0,
+    "336": 0,
+    "339": 0,
+    "346": 0,
+    "348": 0,
+    "352": 0,
+    "360": 0,
+    "361": 0,
+    "366": 0,
+    "370": 0,
+    "373": 0,
+    "376": 0,
+    "380": 0,
+    "393": 0,
+    "396": 0,
+    "401": 0,
+    "403": 0,
+    "406": 0,
+    "409": 0,
+    "412": 0,
+    "418": 0,
+    "419": 0,
+    "422": 0,
+    "423": 0,
+    "426": 0,
+    "431": 0,
+    "439": 0,
+    "444": 0,
+    "450": 0,
+    "455": 0,
+    "461": 0,
+    "465": 0,
+    "472": 0,
+    "476": 0,
+    "477": 0,
+    "479": 0,
+    "481": 0,
+    "491": 0,
+    "493": 0,
+    "494": 0,
+    "498": 0,
+    "499": 0,
+    "502": 0,
+    "511": 0,
+    "512": 0,
+    "527": 0,
+    "530": 0,
+    "532": 0,
+    "536": 0,
+    "539": 0,
+    "543": 0,
+    "544": 0,
+    "549": 0,
+    "558": 0,
+    "560": 0,
+    "574": 0,
+    "577": 0,
+    "590": 0,
+    "597": 0,
+    "599": 0,
+    "601": 0,
+    "604": 0,
+    "605": 0,
+    "606": 0,
+    "607": 0,
+    "610": 0,
+    "611": 0,
+    "613": 0,
+    "615": 0,
+    "617": 0,
+    "620": 0,
+    "624": 0
+  },
+  "teams": {
+    "6": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "7": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "8": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "9": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "10": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "11": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "12": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "13": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "14": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "15": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "16": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "17": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "18": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "19": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "21": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "23": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "24": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "25": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "26": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "47": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "48": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "49": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "50": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "51": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "52": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "53": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 3,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 38,
+          "fuel": 2
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 240,
+          "fuel": 4
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 365,
+          "fuel": 0
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 38,
+          "fuel": 1
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 133,
+      "distinct_types": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "submit_count": 0,
+      "last_submitted_at": null
+    },
+    "54": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "27": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "55": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "57": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "58": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "59": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "60": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "61": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "62": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "63": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "64": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "65": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "66": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "77": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "78": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "79": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "80": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "81": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "82": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "83": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "84": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    },
+    "85": {
+      "types_selected": true,
+      "missed_selection": true,
+      "days_submitted": 0,
+      "agents": [
+        {
+          "agent_id": "0",
+          "type": "patrol",
+          "cell": 404,
+          "fuel": 233
+        },
+        {
+          "agent_id": "1",
+          "type": "patrol",
+          "cell": 345,
+          "fuel": 233
+        },
+        {
+          "agent_id": "2",
+          "type": "patrol",
+          "cell": 64,
+          "fuel": 233
+        },
+        {
+          "agent_id": "3",
+          "type": "patrol",
+          "cell": 27,
+          "fuel": 233
+        }
+      ],
+      "stock": {
+        "471": 4,
+        "202": 4,
+        "447": 4,
+        "47": 4,
+        "365": 4,
+        "309": 4,
+        "548": 4,
+        "62": 4,
+        "208": 4,
+        "584": 4,
+        "313": 4,
+        "335": 4,
+        "240": 4,
+        "445": 4,
+        "54": 4,
+        "623": 4,
+        "38": 4,
+        "159": 4,
+        "147": 4,
+        "482": 4
+      },
+      "total_servings": 0,
+      "distinct_types": []
+    }
+  }
+}

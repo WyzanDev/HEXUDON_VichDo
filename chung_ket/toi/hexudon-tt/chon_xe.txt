@@ -1,0 +1,2 @@
+# Ai chọn xe (pha chọn vai trò): alns hoặc hexa
+alns

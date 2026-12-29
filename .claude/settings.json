@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -m pytest -q)",
+      "Bash(systemctl --user is-active *)",
+      "Bash(systemctl --user is-enabled *)",
+      "Bash(systemctl --user show *)",
+      "Bash(systemctl --user status *)",
+      "mcp__terminal__read_terminal"
+    ]
+  }
+}

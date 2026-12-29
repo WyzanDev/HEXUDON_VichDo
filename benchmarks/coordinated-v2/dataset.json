@@ -1,0 +1,58 @@
+[
+  {
+    "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+    "group": "practice",
+    "input": "inputs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87.json",
+    "question": "Q01",
+    "sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93"
+  },
+  {
+    "game_id": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+    "group": "practice",
+    "input": "inputs/ca50dfe3-0423-4c4d-be40-7520becda4cf.json",
+    "question": "Q03",
+    "sha256": "b750204ff6889182b0eb174ed3102a3c78f4743691dbded70b79ff431e03cc04"
+  },
+  {
+    "game_id": "83f54883-4731-472e-bec2-f36f161b1374",
+    "group": "practice",
+    "input": "inputs/83f54883-4731-472e-bec2-f36f161b1374.json",
+    "question": "Q04",
+    "sha256": "dd21e5ad595adf781b99993abc02a9645b6bdeb7a11ba81af269c38f99a2f238"
+  },
+  {
+    "game_id": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+    "group": "practice",
+    "input": "inputs/764f35b8-83d2-45f8-99ef-8561a8ceeed3.json",
+    "question": "Q06",
+    "sha256": "8e049fa0f26cb5ea90c2ca00b18eca7066ee834f09ef37eb824ab0175878debd"
+  },
+  {
+    "game_id": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+    "group": "practice",
+    "input": "inputs/66bb1d31-0e5e-44b7-a5db-88cb20e31775.json",
+    "question": "Q07",
+    "sha256": "bb387b9b543b900cc97bdf681fcb2c33bfad77c98bff609f9fa8bc93294a889f"
+  },
+  {
+    "game_id": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+    "group": "practice",
+    "input": "inputs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6.json",
+    "question": "Q08",
+    "sha256": "6955b9acf3a1cdef1d4dd5e6b2f4a612b0515bc3b33001945fe79bfdee0b3a62"
+  },
+  {
+    "game_id": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+    "group": "practice",
+    "input": "inputs/aedebf80-4659-4b77-ae06-0aa2e272baa5.json",
+    "question": "Q09",
+    "sha256": "212b9f933c2b4167fefa569ae3eb575b6d99db3007b7784ac2dd289a193af58c"
+  },
+  {
+    "game_id": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+    "group": "practice",
+    "input": "inputs/483dd871-8ccf-402d-971b-9f17c4615a8a.json",
+    "question": "Q10",
+    "sha256": "7bdd68539b45ac719b9de1b573f85751cb071207edb1dfc41653c01dc1b628e1"
+  }
+]

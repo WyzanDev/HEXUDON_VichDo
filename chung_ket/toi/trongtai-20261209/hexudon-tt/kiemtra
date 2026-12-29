@@ -1,0 +1,3 @@
+#!/bin/bash
+# Kiểm tra trước khi thi (chỉ đọc):  ./kiemtra | ./kiemtra 14 | ./kiemtra 14 --url http://IP:PORT
+exec python3 "$(dirname "$(readlink -f "$0")")/client/kiemtra.py" "$@"

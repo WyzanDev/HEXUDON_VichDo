@@ -1,0 +1,9 @@
+#!/bin/bash
+# UI theo dõi match (giao diện battle-royale) lấy dữ liệu từ server trong url.txt:  ./xem 14   rồi mở http://127.0.0.1:8090
+# Dùng bộ vẽ của host trong ~/procon/host (chỉ đọc, không bật host).
+D="$(dirname "$(readlink -f "$0")")"
+M="${1:-14}"; shift || true
+B="$D/btc_ca_bundle.pem"; [ -s "$B" ] && export SSL_CERT_FILE="$B"
+URL="$(grep -v '^\s*#' "$D/url.txt" | grep -m1 .)"
+V="$D/../host/lan/btc_viewer.py"
+exec python3 "$V" --token-file "$D/token.txt" --server "$URL" --match "$M" "$@"

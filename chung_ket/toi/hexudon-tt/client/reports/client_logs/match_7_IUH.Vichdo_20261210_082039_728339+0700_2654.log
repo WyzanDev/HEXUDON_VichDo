@@ -1,0 +1,26 @@
+{"time_epoch": 1796865639.7284741, "event": "SESSION_START", "contest_id": "match_7", "team_id": "IUH.Vichdo"}
+{"time_epoch": 1796865639.7285812, "event": "CONSOLE", "stream": "stdout", "text": "📋 File log để gửi khi cần debug: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_7_IUH.Vichdo_20261210_082039_728339+0700_2654.log"}
+{"time_epoch": 1796865639.728627, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865639.7287455, "event": "HTTP_REQUEST", "request_id": "a9864184542841aab8948c1626c91ca4", "method": "GET", "path": "/api/game/route-probe", "query": {}, "payload": null}
+{"time_epoch": 1796865639.7480278, "event": "HTTP_STATUS", "request_id": "a9864184542841aab8948c1626c91ca4", "http_status": 405, "server_request_id": null}
+{"time_epoch": 1796865639.748093, "event": "HTTP_RESPONSE", "request_id": "a9864184542841aab8948c1626c91ca4", "elapsed_sec": 0.019330055999944307, "response": {"detail": "Method Not Allowed", "error": "Method Not Allowed", "http_status": 405}}
+{"time_epoch": 1796865639.835659, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865639.835697, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865639.835711, "event": "CONSOLE", "stream": "stdout", "text": "  🏁 MATCH 7: 0 câu"}
+{"time_epoch": 1796865639.835733, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865639.8357463, "event": "CONSOLE", "stream": "stdout", "text": "================================================================================"}
+{"time_epoch": 1796865639.8357556, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865639.8357766, "event": "CONSOLE", "stream": "stdout", "text": "\r\u001b[K  ⏳ Match 7 chưa có câu nào; chờ BTC mở · đã chờ 00:00   (Ctrl+C để dừng)"}
+{"time_epoch": 1796865639.8358066, "event": "CONSOLE", "stream": "stdout", "text": ""}
+{"time_epoch": 1796865644.9292972, "event": "CONSOLE", "stream": "stdout", "text": "\r\u001b[K  ⏳ Match 7 chưa có câu nào; chờ BTC mở · đã chờ 00:06   (Ctrl+C để dừng)"}
+{"time_epoch": 1796865644.9293852, "event": "CONSOLE", "stream": "stdout", "text": ""}
+{"time_epoch": 1796865650.0054896, "event": "CONSOLE", "stream": "stdout", "text": "\r\u001b[K  ⏳ Match 7 chưa có câu nào; chờ BTC mở · đã chờ 00:11   (Ctrl+C để dừng)"}
+{"time_epoch": 1796865650.0055428, "event": "CONSOLE", "stream": "stdout", "text": ""}
+{"time_epoch": 1796865650.268987, "event": "CONSOLE", "stream": "stdout", "text": ""}
+{"time_epoch": 1796865650.2690897, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865650.269109, "event": "CONSOLE", "stream": "stdout", "text": "⏹  Dừng chờ (Ctrl+C)."}
+{"time_epoch": 1796865650.269119, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865650.2691395, "event": "SESSION_STOPPED", "reason": "SystemExit"}
+{"time_epoch": 1796865650.2692251, "event": "CONSOLE", "stream": "stdout", "text": "📋 Log cuộc thi đã lưu tại: /home/huy/procon/hexudon-tt/client/reports/client_logs/match_7_IUH.Vichdo_20261210_082039_728339+0700_2654.log"}
+{"time_epoch": 1796865650.2692435, "event": "CONSOLE", "stream": "stdout", "text": "\n"}
+{"time_epoch": 1796865650.2692513, "event": "SESSION_END", "contest_id": "match_7", "team_id": "IUH.Vichdo"}

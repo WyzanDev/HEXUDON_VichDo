@@ -1,0 +1,4 @@
+#!/bin/bash
+# MÁY 2: bật worker HEXA4U cho trọng tài. Để cửa sổ này mở suốt trận.  ./may2   (hoặc ./may2 --port 9000)
+D="$(dirname "$(readlink -f "$0")")"
+exec python3 "$D/trongtai/worker.py" "$@"

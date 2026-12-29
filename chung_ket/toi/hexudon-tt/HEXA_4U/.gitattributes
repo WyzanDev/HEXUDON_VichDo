@@ -1,0 +1,19 @@
+# Preserve exact benchmark fixtures, manifests, scripts and checkpoint bytes on every OS.
+* -text
+*.md diff
+*.txt diff
+*.py diff
+*.json diff
+*.cpp diff
+*.hpp diff
+*.h diff
+*.sh diff
+*.ps1 diff
+*.bat diff
+*.zip binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary

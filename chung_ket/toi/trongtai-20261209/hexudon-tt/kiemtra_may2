@@ -1,0 +1,3 @@
+#!/bin/bash
+# MÁY 1: kiểm tra máy 2 (đọc may2.txt, gọi worker, đo khứ hồi)
+exec python3 "$(dirname "$(readlink -f "$0")")/trongtai/kiemtra_may2.py" "$@"

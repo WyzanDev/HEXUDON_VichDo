@@ -1,0 +1,292 @@
+{
+  "generator": "experiments/goal7/make_holdout.py",
+  "terrain_rule": "spots and starts on plain cells (code 0)",
+  "variants": {
+    "holdout-new-Q01": {
+      "brands": 32,
+      "day_step_permutation": [
+        6,
+        3,
+        9,
+        5,
+        0,
+        7,
+        2,
+        1,
+        4,
+        8
+      ],
+      "days": 10,
+      "label": "new-Q01",
+      "seed": 11925861673667453120,
+      "source_file": "benchmarks/maps-20261114/inputs/d7471f1d-387d-48c4-9c51-066b2003feb6.json",
+      "source_sha256": "76aeed8fd2816e7897fe52fc127f79edd08eaaa3bca711a8762f6aecee6d0085",
+      "spots": 32,
+      "vehicles": 5
+    },
+    "holdout-new-Q02": {
+      "brands": 32,
+      "day_step_permutation": [
+        6,
+        9,
+        7,
+        8,
+        5,
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "days": 10,
+      "label": "new-Q02",
+      "seed": 11134682739099070769,
+      "source_file": "benchmarks/maps-20261114/inputs/aa3bb06f-69be-48a0-abb0-065c92612ca1.json",
+      "source_sha256": "05e4cee73c07e28aebaa432278fd9e5b3ee281d81a74fdeb49af81345c04f36a",
+      "spots": 32,
+      "vehicles": 5
+    },
+    "holdout-new-Q03": {
+      "brands": 32,
+      "day_step_permutation": [
+        6,
+        2,
+        0,
+        3,
+        8,
+        9,
+        7,
+        1,
+        5,
+        4
+      ],
+      "days": 10,
+      "label": "new-Q03",
+      "seed": 406855637612488739,
+      "source_file": "benchmarks/maps-20261114/inputs/bab7743c-ea00-4926-a1cc-ef8233a06b08.json",
+      "source_sha256": "f82c0e00f3b186f62a7c1945696afb2566d6905a861454f4915cc52e6e8f7551",
+      "spots": 32,
+      "vehicles": 5
+    },
+    "holdout-new-Q04": {
+      "brands": 32,
+      "day_step_permutation": [
+        6,
+        4,
+        7,
+        2,
+        1,
+        8,
+        3,
+        0,
+        9,
+        5
+      ],
+      "days": 10,
+      "label": "new-Q04",
+      "seed": 5297838289148370645,
+      "source_file": "benchmarks/maps-20261114/inputs/ff3e79e8-2b70-4b50-b60b-bcd750ff88cd.json",
+      "source_sha256": "5acdedffce50762c834f55ef8215fa81d600af5fe7944304b1ed8e84368fc476",
+      "spots": 32,
+      "vehicles": 5
+    },
+    "holdout-new-Q05": {
+      "brands": 32,
+      "day_step_permutation": [
+        1,
+        9,
+        6,
+        4,
+        7,
+        8,
+        2,
+        3,
+        0,
+        5
+      ],
+      "days": 10,
+      "label": "new-Q05",
+      "seed": 7308819353443496135,
+      "source_file": "benchmarks/maps-20261114/inputs/b501dcef-1270-4e22-aa91-5f41127dd76e.json",
+      "source_sha256": "db955ec73d55b47afb311f5be0251b1cf0f270a8c4dfee26b934399f2463909c",
+      "spots": 32,
+      "vehicles": 5
+    },
+    "holdout-old-Q01": {
+      "brands": 20,
+      "day_step_permutation": [
+        8,
+        6,
+        9,
+        3,
+        2,
+        4,
+        0,
+        7,
+        5,
+        1
+      ],
+      "days": 10,
+      "label": "old-Q01",
+      "seed": 6359743142085141632,
+      "source_file": "benchmarks/comparison-v1/inputs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87.json",
+      "source_sha256": "79eaa1836347d913908c80eb3534f8cf64b66b878eaaf3b752657b0c81f02e93",
+      "spots": 32,
+      "vehicles": 4
+    },
+    "holdout-old-Q03": {
+      "brands": 20,
+      "day_step_permutation": [
+        0,
+        8,
+        3,
+        5,
+        6,
+        9,
+        7,
+        4,
+        1,
+        2
+      ],
+      "days": 10,
+      "label": "old-Q03",
+      "seed": 1077626836459353152,
+      "source_file": "benchmarks/comparison-v1/inputs/ca50dfe3-0423-4c4d-be40-7520becda4cf.json",
+      "source_sha256": "b750204ff6889182b0eb174ed3102a3c78f4743691dbded70b79ff431e03cc04",
+      "spots": 32,
+      "vehicles": 5
+    },
+    "holdout-old-Q04": {
+      "brands": 20,
+      "day_step_permutation": [
+        6,
+        7,
+        5,
+        3,
+        9,
+        2,
+        0,
+        8,
+        1,
+        4
+      ],
+      "days": 10,
+      "label": "old-Q04",
+      "seed": 1326182146647606554,
+      "source_file": "benchmarks/comparison-v1/inputs/83f54883-4731-472e-bec2-f36f161b1374.json",
+      "source_sha256": "dd21e5ad595adf781b99993abc02a9645b6bdeb7a11ba81af269c38f99a2f238",
+      "spots": 30,
+      "vehicles": 4
+    },
+    "holdout-old-Q06": {
+      "brands": 15,
+      "day_step_permutation": [
+        3,
+        0,
+        4,
+        9,
+        1,
+        5,
+        7,
+        2,
+        8,
+        6
+      ],
+      "days": 10,
+      "label": "old-Q06",
+      "seed": 4358968398740262415,
+      "source_file": "benchmarks/comparison-v1/inputs/764f35b8-83d2-45f8-99ef-8561a8ceeed3.json",
+      "source_sha256": "8e049fa0f26cb5ea90c2ca00b18eca7066ee834f09ef37eb824ab0175878debd",
+      "spots": 30,
+      "vehicles": 6
+    },
+    "holdout-old-Q07": {
+      "brands": 15,
+      "day_step_permutation": [
+        4,
+        6,
+        3,
+        0,
+        8,
+        7,
+        2,
+        9,
+        1,
+        5
+      ],
+      "days": 10,
+      "label": "old-Q07",
+      "seed": 9411692424864449690,
+      "source_file": "benchmarks/comparison-v1/inputs/66bb1d31-0e5e-44b7-a5db-88cb20e31775.json",
+      "source_sha256": "bb387b9b543b900cc97bdf681fcb2c33bfad77c98bff609f9fa8bc93294a889f",
+      "spots": 30,
+      "vehicles": 5
+    },
+    "holdout-old-Q08": {
+      "brands": 15,
+      "day_step_permutation": [
+        1,
+        9,
+        3,
+        4,
+        2,
+        0,
+        6,
+        7,
+        8,
+        5
+      ],
+      "days": 10,
+      "label": "old-Q08",
+      "seed": 2684726726588412522,
+      "source_file": "benchmarks/comparison-v1/inputs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6.json",
+      "source_sha256": "6955b9acf3a1cdef1d4dd5e6b2f4a612b0515bc3b33001945fe79bfdee0b3a62",
+      "spots": 30,
+      "vehicles": 5
+    },
+    "holdout-old-Q09": {
+      "brands": 15,
+      "day_step_permutation": [
+        7,
+        4,
+        1,
+        0,
+        3,
+        6,
+        5,
+        2,
+        8,
+        9
+      ],
+      "days": 10,
+      "label": "old-Q09",
+      "seed": 10804381917593893192,
+      "source_file": "benchmarks/comparison-v1/inputs/aedebf80-4659-4b77-ae06-0aa2e272baa5.json",
+      "source_sha256": "212b9f933c2b4167fefa569ae3eb575b6d99db3007b7784ac2dd289a193af58c",
+      "spots": 30,
+      "vehicles": 5
+    },
+    "holdout-old-Q10": {
+      "brands": 15,
+      "day_step_permutation": [
+        0,
+        3,
+        1,
+        2,
+        9,
+        8,
+        6,
+        4,
+        5,
+        7
+      ],
+      "days": 10,
+      "label": "old-Q10",
+      "seed": 8341993031538815237,
+      "source_file": "benchmarks/comparison-v1/inputs/483dd871-8ccf-402d-971b-9f17c4615a8a.json",
+      "source_sha256": "7bdd68539b45ac719b9de1b573f85751cb071207edb1dfc41653c01dc1b628e1",
+      "spots": 30,
+      "vehicles": 5
+    }
+  }
+}

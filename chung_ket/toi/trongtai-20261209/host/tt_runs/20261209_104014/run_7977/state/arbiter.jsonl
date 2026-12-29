@@ -1,0 +1,4 @@
+{"t": "10:41:17", "game": "8b45f34f-11c9-478d-a30c-33d9dfe8c53e", "phase": "select", "src": "fixed", "types": [1, 0, 0, 0, 0]}
+{"t": "10:41:28", "game": "8b45f34f-11c9-478d-a30c-33d9dfe8c53e", "day": 0, "mode": "hexa", "B": 11.67, "elapsed": 10.595, "err": "", "b0": 32, "s0": 126}
+{"t": "10:41:39", "game": "8b45f34f-11c9-478d-a30c-33d9dfe8c53e", "day": 1, "mode": "hexa", "B": 11.66, "elapsed": 10.615, "err": "", "b0": 32, "s0": 120}
+{"t": "10:41:50", "game": "8b45f34f-11c9-478d-a30c-33d9dfe8c53e", "day": 2, "mode": "hexa", "B": 11.65, "elapsed": 10.539, "err": "", "b0": 32, "s0": 111}

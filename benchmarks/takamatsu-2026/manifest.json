@@ -1,0 +1,33 @@
+{
+  "source_revision": "be24aff8c504e137563ad54a06c1292983caf628",
+  "transform": "Copy problem gameplay fields only. Map width/height/cells as map, agentStarts as agents. Set players from the documented match count.",
+  "fixtures": [
+    {
+      "id": "takamatsu-round1-match1",
+      "input": "inputs/round1-match1.json",
+      "input_sha256": "830616f2ae17f0b5078dde501fa44dfca077e00a1eb42bb0d007fff762c92fce",
+      "source_url": "https://raw.githubusercontent.com/KabutoEbi/Procon37_Kyogi/be24aff8c504e137563ad54a06c1292983caf628/match_info/maps/%E6%9C%AC%E9%81%B8%E5%95%8F%E9%A1%8C_1%E6%97%A5%E7%9B%AE/1%E5%9B%9E%E6%88%A6_%E7%AC%AC1%E8%A9%A6%E5%90%88.json",
+      "source_sha256": "204d199292ef139bc422ead25eba983d00c0b7c9c7a5f718e6804014a80d05f4",
+      "players": 10,
+      "players_source": "https://raw.githubusercontent.com/KabutoEbi/Procon37_Kyogi/be24aff8c504e137563ad54a06c1292983caf628/match_info/runtime/match-01/setting.json"
+    },
+    {
+      "id": "takamatsu-semifinal-match1",
+      "input": "inputs/semifinal-match1.json",
+      "input_sha256": "989e99335914c4a108ecd789d4134e4f74af507aee43048a5252c5512452cb9e",
+      "source_url": "https://raw.githubusercontent.com/KabutoEbi/Procon37_Kyogi/be24aff8c504e137563ad54a06c1292983caf628/match_info/maps/%E6%9C%AC%E9%81%B8%E5%95%8F%E9%A1%8C_2%E6%97%A5%E7%9B%AE/%E6%BA%96%E6%B1%BA%E5%8B%9D_%E7%AC%AC1%E8%A9%A6%E5%90%88.json",
+      "source_sha256": "b2fd3363cb4991d2ef91faa91faa214674581b93013a584abe5b2c4633bedaf8",
+      "players": 9,
+      "players_source": "https://raw.githubusercontent.com/KabutoEbi/Procon37_Kyogi/be24aff8c504e137563ad54a06c1292983caf628/match_info/runtime/match-02/setting.json"
+    },
+    {
+      "id": "takamatsu-final-match1",
+      "input": "inputs/final-match1.json",
+      "input_sha256": "613c20be3ff53483f5d3f18ce6de268335b29f972d818d12822c7eeb6fd5630e",
+      "source_url": "https://raw.githubusercontent.com/KabutoEbi/Procon37_Kyogi/be24aff8c504e137563ad54a06c1292983caf628/match_info/maps/%E6%9C%AC%E9%81%B8%E5%95%8F%E9%A1%8C_2%E6%97%A5%E7%9B%AE/%E6%B1%BA%E5%8B%9D_%E7%AC%AC1%E8%A9%A6%E5%90%88.json",
+      "source_sha256": "f42ac3a92255136339098bdb0db0eb544ba780f4d911cf89b92f9fc557f7e333",
+      "players": 10,
+      "players_source": "https://www.kosen-laboratory.com/school-life/kosen-procon-tokyo/"
+    }
+  ]
+}

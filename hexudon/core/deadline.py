@@ -1,0 +1,80 @@
+"""Run a timed planner in a process with simulator-checked checkpoints."""
+from __future__ import annotations
+
+import multiprocessing
+import os
+from pathlib import Path
+import pickle
+import signal
+import tempfile
+import time
+import traceback
+
+from hexudon.solvers.hybrid import HybridPlan
+
+
+def _worker(planner, args, kwargs, folder):
+    if os.name == 'posix':
+        os.setsid()
+    published = folder / 'incumbent'
+    pending = folder / 'pending'
+
+    def checkpoint(candidate, stage):
+        with pending.open('wb') as handle:
+            pickle.dump((candidate, stage), handle)
+        pending.replace(published)
+
+    try:
+        checkpoint(planner(*args, **kwargs, checkpoint=checkpoint), 'complete')
+    except Exception:
+        (folder / 'error').write_text(traceback.format_exc())
+
+
+def _stop(process):
+    if not process.is_alive():
+        return
+    if os.name == 'posix':
+        try:
+            # The worker and its native helpers share a dedicated process group.
+            os.killpg(process.pid, signal.SIGKILL)
+        except ProcessLookupError:
+            process.kill()
+    else:
+        process.kill()
+    process.join()
+
+
+def plan_before(planner, stop_at, fallback, *args, **kwargs):
+    """Return the final plan or the latest fully written checkpoint at cutoff."""
+    context = multiprocessing.get_context('fork' if os.name == 'posix' else 'spawn')
+    stage, error = 'idle', None
+    best = fallback
+    if time.monotonic() < stop_at:
+        with tempfile.TemporaryDirectory(prefix='hexudon-plan-') as temp:
+            folder = Path(temp)
+            process = context.Process(target=_worker, args=(planner, args, kwargs, folder))
+            process.start()
+            try:
+                process.join(max(0, stop_at - time.monotonic()))
+            finally:
+                _stop(process)
+                process.close()
+            published = folder / 'incumbent'
+            if published.exists():
+                with published.open('rb') as handle:
+                    best, stage = pickle.load(handle)
+            failure = folder / 'error'
+            if failure.exists():
+                error = failure.read_text()
+
+    if stage == 'complete':
+        return best
+    diagnostics = dict(getattr(best, 'diagnostics', {}))
+    diagnostics['live_budget'] = {
+        'status': 'planner error' if error else 'planning cutoff',
+        'checkpoint': stage,
+    }
+    if error:
+        diagnostics['live_budget']['error'] = error
+    return HybridPlan(best.actions, best.result, best.rendezvous, diagnostics,
+                      continuation=getattr(best, 'continuation', None))

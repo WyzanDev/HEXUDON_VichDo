@@ -1,0 +1,34 @@
+{
+  "evaluation": {
+    "comparison": "lexicographic score; report CPU/time separately; baseline may finish earlier",
+    "mode": "offline",
+    "opponent_traffic": "zero contribution",
+    "search_cutoff": "fixed work, never wall clock",
+    "state_evolution": "closed_loop_per_solver",
+    "traffic_divisor": "configured players, identical for both solvers"
+  },
+  "output_dir": "runs",
+  "planner": {
+    "refuel_threshold": 0.25,
+    "refuelers": 1,
+    "search": {
+      "alns_iterations": 32,
+      "beam_depth": 6,
+      "beam_width": 4,
+      "branch_factor": 6,
+      "destroy_fraction": 0.2
+    }
+  },
+  "repetitions": 2,
+  "runtime": {
+    "PYTHONHASHSEED": "0",
+    "implementation": "CPython",
+    "python": "3.14.4"
+  },
+  "schema_version": 1,
+  "seed": 20261108,
+  "versions": {
+    "baseline": "baseline-v1",
+    "hybrid": "hybrid-v1"
+  }
+}

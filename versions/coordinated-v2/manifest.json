@@ -1,0 +1,23 @@
+{
+  "version": "coordinated-v2",
+  "status": "experimental; reference acceptance is evaluated separately",
+  "files": {
+    "versions/coordinated-v2/config-snapshot.json": "60bf77faac705b84aae59dfa19f09e5e0fa6e91cd5edd0a1cd5b415b0f6f9fb0",
+    "versions/coordinated-v2/pyproject.toml": "1584ce741d2f05aa8e6f35a6edabb9a0e22e18700065fc149b8eaf41b7e5e1af",
+    "versions/coordinated-v2/requirements-lock.txt": "bcc69ba71ed72174a0db07db6d427ffafe2f16e3ef4469c3b9377bd37ad25b27",
+    "versions/coordinated-v2/requirements.txt": "012fc03b5476eed06412a944e9c6b69c3065d46aaceebbd087e2a0759e3560e0",
+    "versions/coordinated-v2/source/hexudon/__init__.py": "cfaacd3307d62fc086be4c6e8d2203114be4e13ca3d15ce4b0f48c35761d113a",
+    "versions/coordinated-v2/source/hexudon/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "versions/coordinated-v2/source/hexudon/api.py": "b56ef0204a3ee8526edfaeb2e1f93fa8f565eea3deaf80b7e1bfa35d2ad9b152",
+    "versions/coordinated-v2/source/hexudon/cli.py": "51d8e12606a3d08b6c292cab71df3d2a38488e5ca392cfdeabe127dd9b4e39cf",
+    "versions/coordinated-v2/source/hexudon/coordinated.py": "a06ef856a031590fee9f12e4f444eef30362a398799a4a9ff0d6eb9a558e973e",
+    "versions/coordinated-v2/source/hexudon/greedy.py": "1d0aed9f5153c2b7d6c93e9eebaccf1544f6e463abb95810c336cbcb05d06887",
+    "versions/coordinated-v2/source/hexudon/hybrid.py": "45cb24cce6b96762fa12b195d7ae1b6d80a29aaa3b8069084bcac4a930db6e88",
+    "versions/coordinated-v2/source/hexudon/models.py": "16cca5ea64c0725be95b13050c84c778dec4b0b1b48b054a00f8067bb083e3e2",
+    "versions/coordinated-v2/source/hexudon/planning.py": "ca7e6bd2b39009409f3276eb0e16fe62af642b58ad4e4f7aa0a4ffe22d8ea930",
+    "versions/coordinated-v2/source/hexudon/records.py": "a6e64c7e218b2e0ab26ea01dcf4d2966189c34d2eae503d9bfbfaad53643f3d9",
+    "versions/coordinated-v2/source/hexudon/routing.py": "c6978a1cc8e84969520a5cc8901cd7c3e0df418c2c2a235ac9918643827e49ed",
+    "versions/coordinated-v2/source/hexudon/runner.py": "1ae6557ff453eb268ccf99cfe2a87a27336e9e06e87f9827cbf40114201e10e5",
+    "versions/coordinated-v2/source/hexudon/simulator.py": "b5148ac748e5ce7ec74540a1b611c51216bd57b740f3775a7bf1837878811c3d"
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "A_fuel": [
+  "Xăng",
+  "50",
+  "140"
+ ],
+ "B_road": [
+  "Tỉ lệ đường bộ",
+  "10 %",
+  "48 %"
+ ],
+ "C_layout": [
+  "Địa hình",
+  "rải đều",
+  "phân cụm"
+ ],
+ "J_size": [
+  "Kích thước",
+  "nhỏ ~250 ô (8×32, 12×24, 16×16…), 18 quán",
+  "lớn 640-1024 ô (32×32, 24×32, 20×32…), 36 quán"
+ ],
+ "D_brands": [
+  "Quán cùng loại",
+  "mỗi loại 1 quán",
+  "mỗi loại 3 quán"
+ ],
+ "F_agents": [
+  "Số xe",
+  "4",
+  "7"
+ ],
+ "E_stock": [
+  "Kho mỗi quán",
+  "1 phần",
+  "= số xe"
+ ],
+ "G_days": [
+  "Độ dài ngày (bước)",
+  "55-80",
+  "90-140"
+ ],
+ "H_traffic": [
+  "Ngưỡng đông/tắc",
+  "1/2 (dễ tắc)",
+  "4/8 (ít tắc)"
+ ],
+ "K_ndays": [
+  "Số ngày",
+  "4-6",
+  "8-10"
+ ]
+}

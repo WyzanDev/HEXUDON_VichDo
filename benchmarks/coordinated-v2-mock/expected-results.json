@@ -1,0 +1,74 @@
+{
+  "145bdf65-54f2-41ad-a0e0-29783efdf9b3": {
+    "score": [
+      20,
+      200,
+      603
+    ],
+    "semantic_sha256": "6b392a4374acb43996b0dc393e0c8f112c317c4e5045857ef365b28cb813ee4d"
+  },
+  "f06e9b26-9e6e-4401-b058-7bceaddf10cb": {
+    "score": [
+      20,
+      200,
+      706
+    ],
+    "semantic_sha256": "e62b61124cfe3eb55984d178b0a265839eece609ce1fb95efa71000f79d23556"
+  },
+  "ca4f5676-4ee2-4b07-8503-7074e5489757": {
+    "score": [
+      20,
+      200,
+      721
+    ],
+    "semantic_sha256": "aedb0016014fc71031c13e636079d199cb0765ce887031dcf1fc34b1aeac887b"
+  },
+  "1addebd7-50bd-4536-8261-b6186b2a9569": {
+    "score": [
+      20,
+      200,
+      788
+    ],
+    "semantic_sha256": "60f0435e8d99b6f2e6b460232af2a2cb97ef3b2c9176c12fe0b292d1b20e9607"
+  },
+  "087d9b9a-9cf5-4838-9fc1-ad49c36a7190": {
+    "score": [
+      20,
+      200,
+      700
+    ],
+    "semantic_sha256": "248d5cf1b5c6ded8041c40f71ef9ec89506af0eea3f117b191c7487d68a731cc"
+  },
+  "2dd1ab59-8954-4a8c-8400-2529e47cafa9": {
+    "score": [
+      15,
+      150,
+      901
+    ],
+    "semantic_sha256": "28f3e37eac82ce1a1bfecb4008c28d9a23cf3d7aa81e3fbb3f6622c9cc8812fe"
+  },
+  "de0d6219-87b4-4ecb-ba65-14d640ec31a4": {
+    "score": [
+      15,
+      150,
+      824
+    ],
+    "semantic_sha256": "c0a6f2da6fb8991a74b4507d919cbdf69cab2ab663155a3977585826f9541194"
+  },
+  "58924333-dcc6-491a-abe4-74b5fe82447f": {
+    "score": [
+      16,
+      112,
+      310
+    ],
+    "semantic_sha256": "55e44d39c956e055dd92261ec71f2460af01ee17982e954d1842f097f3a207db"
+  },
+  "004df232-875a-4ce9-92dd-81cbf8aa8e3b": {
+    "score": [
+      16,
+      112,
+      301
+    ],
+    "semantic_sha256": "fc45d9acce41ac988fd691c2421541424b8f68f40b6f67f99f14faa582adf8a4"
+  }
+}

@@ -1,0 +1,620 @@
+{
+  "matches": [
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "run": "runs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "145bdf65-54f2-41ad-a0e0-29783efdf9b3",
+      "run": "runs/145bdf65-54f2-41ad-a0e0-29783efdf9b3/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "run": "runs/ca50dfe3-0423-4c4d-be40-7520becda4cf/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "83f54883-4731-472e-bec2-f36f161b1374",
+      "run": "runs/83f54883-4731-472e-bec2-f36f161b1374/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "run": "runs/764f35b8-83d2-45f8-99ef-8561a8ceeed3/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "run": "runs/66bb1d31-0e5e-44b7-a5db-88cb20e31775/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1517,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "run": "runs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1480,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "run": "runs/aedebf80-4659-4b77-ae06-0aa2e272baa5/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1577,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "run": "runs/483dd871-8ccf-402d-971b-9f17c4615a8a/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1504,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "f06e9b26-9e6e-4401-b058-7bceaddf10cb",
+      "run": "runs/f06e9b26-9e6e-4401-b058-7bceaddf10cb/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "ca4f5676-4ee2-4b07-8503-7074e5489757",
+      "run": "runs/ca4f5676-4ee2-4b07-8503-7074e5489757/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1912,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "1addebd7-50bd-4536-8261-b6186b2a9569",
+      "run": "runs/1addebd7-50bd-4536-8261-b6186b2a9569/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "087d9b9a-9cf5-4838-9fc1-ad49c36a7190",
+      "run": "runs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "2dd1ab59-8954-4a8c-8400-2529e47cafa9",
+      "run": "runs/2dd1ab59-8954-4a8c-8400-2529e47cafa9/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1582,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "de0d6219-87b4-4ecb-ba65-14d640ec31a4",
+      "run": "runs/de0d6219-87b4-4ecb-ba65-14d640ec31a4/baseline-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "58924333-dcc6-491a-abe4-74b5fe82447f",
+      "run": "runs/58924333-dcc6-491a-abe4-74b5fe82447f/baseline-v1-seed20261108",
+      "verified_days": 7,
+      "verified_team_frames": 730,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 1,
+      "game_id": "004df232-875a-4ce9-92dd-81cbf8aa8e3b",
+      "run": "runs/004df232-875a-4ce9-92dd-81cbf8aa8e3b/baseline-v1-seed20261108",
+      "verified_days": 7,
+      "verified_team_frames": 912,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "run": "runs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "145bdf65-54f2-41ad-a0e0-29783efdf9b3",
+      "run": "runs/145bdf65-54f2-41ad-a0e0-29783efdf9b3/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "run": "runs/ca50dfe3-0423-4c4d-be40-7520becda4cf/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "83f54883-4731-472e-bec2-f36f161b1374",
+      "run": "runs/83f54883-4731-472e-bec2-f36f161b1374/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "run": "runs/764f35b8-83d2-45f8-99ef-8561a8ceeed3/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "run": "runs/66bb1d31-0e5e-44b7-a5db-88cb20e31775/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1517,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "run": "runs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1480,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "run": "runs/aedebf80-4659-4b77-ae06-0aa2e272baa5/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1577,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "run": "runs/483dd871-8ccf-402d-971b-9f17c4615a8a/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1504,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "f06e9b26-9e6e-4401-b058-7bceaddf10cb",
+      "run": "runs/f06e9b26-9e6e-4401-b058-7bceaddf10cb/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "ca4f5676-4ee2-4b07-8503-7074e5489757",
+      "run": "runs/ca4f5676-4ee2-4b07-8503-7074e5489757/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1912,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "1addebd7-50bd-4536-8261-b6186b2a9569",
+      "run": "runs/1addebd7-50bd-4536-8261-b6186b2a9569/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "087d9b9a-9cf5-4838-9fc1-ad49c36a7190",
+      "run": "runs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "2dd1ab59-8954-4a8c-8400-2529e47cafa9",
+      "run": "runs/2dd1ab59-8954-4a8c-8400-2529e47cafa9/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1582,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "de0d6219-87b4-4ecb-ba65-14d640ec31a4",
+      "run": "runs/de0d6219-87b4-4ecb-ba65-14d640ec31a4/baseline-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "58924333-dcc6-491a-abe4-74b5fe82447f",
+      "run": "runs/58924333-dcc6-491a-abe4-74b5fe82447f/baseline-v1-seed20261108-repeat02",
+      "verified_days": 7,
+      "verified_team_frames": 730,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "baseline",
+      "repeat": 2,
+      "game_id": "004df232-875a-4ce9-92dd-81cbf8aa8e3b",
+      "run": "runs/004df232-875a-4ce9-92dd-81cbf8aa8e3b/baseline-v1-seed20261108-repeat02",
+      "verified_days": 7,
+      "verified_team_frames": 912,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "run": "runs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "145bdf65-54f2-41ad-a0e0-29783efdf9b3",
+      "run": "runs/145bdf65-54f2-41ad-a0e0-29783efdf9b3/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "run": "runs/ca50dfe3-0423-4c4d-be40-7520becda4cf/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "83f54883-4731-472e-bec2-f36f161b1374",
+      "run": "runs/83f54883-4731-472e-bec2-f36f161b1374/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "run": "runs/764f35b8-83d2-45f8-99ef-8561a8ceeed3/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "run": "runs/66bb1d31-0e5e-44b7-a5db-88cb20e31775/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1517,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "run": "runs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1480,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "run": "runs/aedebf80-4659-4b77-ae06-0aa2e272baa5/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1577,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "run": "runs/483dd871-8ccf-402d-971b-9f17c4615a8a/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1504,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "f06e9b26-9e6e-4401-b058-7bceaddf10cb",
+      "run": "runs/f06e9b26-9e6e-4401-b058-7bceaddf10cb/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "ca4f5676-4ee2-4b07-8503-7074e5489757",
+      "run": "runs/ca4f5676-4ee2-4b07-8503-7074e5489757/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1912,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "1addebd7-50bd-4536-8261-b6186b2a9569",
+      "run": "runs/1addebd7-50bd-4536-8261-b6186b2a9569/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "087d9b9a-9cf5-4838-9fc1-ad49c36a7190",
+      "run": "runs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "2dd1ab59-8954-4a8c-8400-2529e47cafa9",
+      "run": "runs/2dd1ab59-8954-4a8c-8400-2529e47cafa9/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1582,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "de0d6219-87b4-4ecb-ba65-14d640ec31a4",
+      "run": "runs/de0d6219-87b4-4ecb-ba65-14d640ec31a4/hybrid-v1-seed20261108",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "58924333-dcc6-491a-abe4-74b5fe82447f",
+      "run": "runs/58924333-dcc6-491a-abe4-74b5fe82447f/hybrid-v1-seed20261108",
+      "verified_days": 7,
+      "verified_team_frames": 730,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 1,
+      "game_id": "004df232-875a-4ce9-92dd-81cbf8aa8e3b",
+      "run": "runs/004df232-875a-4ce9-92dd-81cbf8aa8e3b/hybrid-v1-seed20261108",
+      "verified_days": 7,
+      "verified_team_frames": 912,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "c57bfe4b-55ef-416f-893f-1ccaf86a8b87",
+      "run": "runs/c57bfe4b-55ef-416f-893f-1ccaf86a8b87/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "145bdf65-54f2-41ad-a0e0-29783efdf9b3",
+      "run": "runs/145bdf65-54f2-41ad-a0e0-29783efdf9b3/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "ca50dfe3-0423-4c4d-be40-7520becda4cf",
+      "run": "runs/ca50dfe3-0423-4c4d-be40-7520becda4cf/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "83f54883-4731-472e-bec2-f36f161b1374",
+      "run": "runs/83f54883-4731-472e-bec2-f36f161b1374/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "764f35b8-83d2-45f8-99ef-8561a8ceeed3",
+      "run": "runs/764f35b8-83d2-45f8-99ef-8561a8ceeed3/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "66bb1d31-0e5e-44b7-a5db-88cb20e31775",
+      "run": "runs/66bb1d31-0e5e-44b7-a5db-88cb20e31775/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1517,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6",
+      "run": "runs/777d23b7-18c9-498d-a2b0-fb5e6bcfd0d6/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1480,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "aedebf80-4659-4b77-ae06-0aa2e272baa5",
+      "run": "runs/aedebf80-4659-4b77-ae06-0aa2e272baa5/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1577,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "483dd871-8ccf-402d-971b-9f17c4615a8a",
+      "run": "runs/483dd871-8ccf-402d-971b-9f17c4615a8a/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1504,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "f06e9b26-9e6e-4401-b058-7bceaddf10cb",
+      "run": "runs/f06e9b26-9e6e-4401-b058-7bceaddf10cb/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1726,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "ca4f5676-4ee2-4b07-8503-7074e5489757",
+      "run": "runs/ca4f5676-4ee2-4b07-8503-7074e5489757/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1912,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "1addebd7-50bd-4536-8261-b6186b2a9569",
+      "run": "runs/1addebd7-50bd-4536-8261-b6186b2a9569/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1544,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "087d9b9a-9cf5-4838-9fc1-ad49c36a7190",
+      "run": "runs/087d9b9a-9cf5-4838-9fc1-ad49c36a7190/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1565,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "2dd1ab59-8954-4a8c-8400-2529e47cafa9",
+      "run": "runs/2dd1ab59-8954-4a8c-8400-2529e47cafa9/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1582,
+      "verified_agents_per_frame": 5
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "de0d6219-87b4-4ecb-ba65-14d640ec31a4",
+      "run": "runs/de0d6219-87b4-4ecb-ba65-14d640ec31a4/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 10,
+      "verified_team_frames": 1242,
+      "verified_agents_per_frame": 6
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "58924333-dcc6-491a-abe4-74b5fe82447f",
+      "run": "runs/58924333-dcc6-491a-abe4-74b5fe82447f/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 7,
+      "verified_team_frames": 730,
+      "verified_agents_per_frame": 4
+    },
+    {
+      "solver": "hybrid",
+      "repeat": 2,
+      "game_id": "004df232-875a-4ce9-92dd-81cbf8aa8e3b",
+      "run": "runs/004df232-875a-4ce9-92dd-81cbf8aa8e3b/hybrid-v1-seed20261108-repeat02",
+      "verified_days": 7,
+      "verified_team_frames": 912,
+      "verified_agents_per_frame": 4
+    }
+  ],
+  "matches_count": 68,
+  "days": 656,
+  "all_passed": true,
+  "kind": "offline replay self-consistency, not server acceptance"
+}

@@ -1,0 +1,135 @@
+== match 11 game b2b8cf8a teams=4 file=10_082956_409924+0700_3044.log
+   1. id 20 PTIT.SonicBusters      TC1=23 TC2=138 TC3=541 rt=36 days=6 miss=False
+   2. id 13 HUTECH.01              TC1=23 TC2=138 TC3=541 rt=162 days=6 miss=False
+   3. id 15 IUH.Vichdo             TC1=23 TC2=138 TC3=539 rt=134 days=6 miss=False
+   4. id 12 HUIT.SkyNova           TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=False
+== match 11 game 435903a6 teams=4 file=10_083420_582834+0700_3340.log
+   1. id 15 IUH.Vichdo             TC1=16 TC2=112 TC3=160 rt=55 days=7 miss=False
+   2. id 20 PTIT.SonicBusters      TC1=16 TC2=112 TC3=156 rt=57 days=7 miss=False
+   3. id 13 HUTECH.01              TC1=16 TC2=112 TC3=156 rt=294 days=7 miss=False
+   4. id 12 HUIT.SkyNova           TC1=16 TC2=112 TC3=151 rt=69 days=7 miss=False
+== match 11 game ba12b3e8 teams=4 file=10_084121_665396+0700_4165.log
+   1. id 20 PTIT.SonicBusters      TC1=24 TC2=192 TC3=407 rt=129 days=8 miss=False
+   2. id 13 HUTECH.01              TC1=24 TC2=192 TC3=407 rt=336 days=8 miss=False
+   3. id 15 IUH.Vichdo             TC1=24 TC2=192 TC3=406 rt=141 days=8 miss=False
+   4. id 12 HUIT.SkyNova           TC1=24 TC2=192 TC3=400 rt=101 days=8 miss=False
+== match 11 game 1a2cfb3e teams=4 file=10_084911_955922+0700_5113.log
+   1. id 15 IUH.Vichdo             TC1=32 TC2=319 TC3=448 rt=308 days=10 miss=False
+   2. id 20 PTIT.SonicBusters      TC1=32 TC2=319 TC3=441 rt=185 days=10 miss=False
+   3. id 13 HUTECH.01              TC1=32 TC2=319 TC3=420 rt=426 days=10 miss=False
+   4. id 12 HUIT.SkyNova           TC1=32 TC2=318 TC3=443 rt=156 days=10 miss=False
+== match 19 game 1e4346be teams=8 file=10_101454_173886+0700_9257.log
+   1. id 11 HCMUTE.AlwaysYou       TC1=24 TC2=192 TC3=446 rt=21 days=8 miss=False
+   2. id 14 IUH.Brainiac           TC1=24 TC2=192 TC3=446 rt=321 days=8 miss=False
+   3. id 19 PTIT.DeepThink         TC1=24 TC2=192 TC3=445 rt=54 days=8 miss=False
+   4. id 15 IUH.Vichdo             TC1=24 TC2=192 TC3=445 rt=60 days=8 miss=False
+   5. id 10 HCMUE.Platinum         TC1=24 TC2=192 TC3=445 rt=162 days=8 miss=False
+   6. id  5 FPTU CT.BanhXeo        TC1=24 TC2=192 TC3=445 rt=226 days=8 miss=False
+   7. id  7 HaUI.DopamineRush      TC1=24 TC2=192 TC3=442 rt=100 days=8 miss=False
+   8. id 20 PTIT.SonicBusters      TC1=24 TC2=192 TC3=442 rt=131 days=8 miss=False
+== match 19 game daec7f25 teams=8 file=0_102240_357650+0700_10251.log
+   1. id  7 HaUI.DopamineRush      TC1=24 TC2=192 TC3=430 rt=300 days=8 miss=False
+   2. id 14 IUH.Brainiac           TC1=24 TC2=192 TC3=430 rt=325 days=8 miss=False
+   3. id 15 IUH.Vichdo             TC1=24 TC2=192 TC3=429 rt=217 days=8 miss=False
+   4. id 20 PTIT.SonicBusters      TC1=24 TC2=192 TC3=429 rt=257 days=8 miss=False
+   5. id 11 HCMUTE.AlwaysYou       TC1=24 TC2=192 TC3=428 rt=18 days=8 miss=False
+   6. id 19 PTIT.DeepThink         TC1=24 TC2=192 TC3=425 rt=21 days=8 miss=False
+   7. id  5 FPTU CT.BanhXeo        TC1=24 TC2=192 TC3=425 rt=188 days=8 miss=False
+   8. id 10 HCMUE.Platinum         TC1=24 TC2=192 TC3=425 rt=196 days=8 miss=False
+== match 19 game 2ba7ba37 teams=8 file=0_103024_153460+0700_11157.log
+   1. id 15 IUH.Vichdo             TC1=32 TC2=320 TC3=543 rt=248 days=10 miss=False
+   2. id 14 IUH.Brainiac           TC1=32 TC2=320 TC3=543 rt=411 days=10 miss=False
+   3. id 19 PTIT.DeepThink         TC1=32 TC2=320 TC3=540 rt=104 days=10 miss=False
+   4. id  7 HaUI.DopamineRush      TC1=32 TC2=320 TC3=532 rt=254 days=10 miss=False
+   5. id  5 FPTU CT.BanhXeo        TC1=32 TC2=320 TC3=522 rt=338 days=10 miss=False
+   6. id 20 PTIT.SonicBusters      TC1=32 TC2=320 TC3=521 rt=168 days=10 miss=False
+   7. id 11 HCMUTE.AlwaysYou       TC1=32 TC2=320 TC3=495 rt=39 days=10 miss=False
+   8. id 10 HCMUE.Platinum         TC1=32 TC2=320 TC3=489 rt=201 days=10 miss=False
+== match 19 game 509dac28 teams=8 file=0_103939_213566+0700_12319.log
+   1. id 14 IUH.Brainiac           TC1=32 TC2=318 TC3=396 rt=374 days=10 miss=False
+   2. id  7 HaUI.DopamineRush      TC1=32 TC2=317 TC3=397 rt=330 days=10 miss=False
+   3. id 15 IUH.Vichdo             TC1=32 TC2=317 TC3=394 rt=299 days=10 miss=False
+   4. id 19 PTIT.DeepThink         TC1=32 TC2=317 TC3=392 rt=140 days=10 miss=False
+   5. id  5 FPTU CT.BanhXeo        TC1=32 TC2=315 TC3=384 rt=380 days=10 miss=False
+   6. id 10 HCMUE.Platinum         TC1=32 TC2=313 TC3=355 rt=265 days=10 miss=False
+   7. id 11 HCMUTE.AlwaysYou       TC1=32 TC2=312 TC3=343 rt=31 days=10 miss=False
+   8. id 20 PTIT.SonicBusters      TC1=32 TC2=309 TC3=367 rt=256 days=10 miss=False
+== match 20 game 00b5fda6 teams=10 file=0_105450_615166+0700_13794.log
+   1. id 22 UET.TLE Speedrun       TC1=18 TC2=125 TC3=157 rt=221 days=7 miss=False
+   2. id  8 HaUI.HIT-HK            TC1=18 TC2=124 TC3=168 rt=83 days=7 miss=False
+   3. id  7 HaUI.DopamineRush      TC1=18 TC2=124 TC3=164 rt=385 days=7 miss=False
+   4. id 19 PTIT.DeepThink         TC1=18 TC2=124 TC3=163 rt=172 days=7 miss=False
+   5. id 21 UET.The Agents         TC1=18 TC2=124 TC3=163 rt=339 days=7 miss=False
+   6. id 14 IUH.Brainiac           TC1=18 TC2=124 TC3=162 rt=402 days=7 miss=False
+   7. id 11 HCMUTE.AlwaysYou       TC1=18 TC2=124 TC3=159 rt=7 days=7 miss=False
+   8. id 15 IUH.Vichdo             TC1=18 TC2=124 TC3=156 rt=289 days=7 miss=False
+   9. id  1 BKDN.PROCON            TC1=18 TC2=123 TC3=153 rt=35 days=7 miss=False
+  10. id 18 PKA.M10isGOAT          TC1=18 TC2=120 TC3=150 rt=350 days=7 miss=False
+== match 20 game 600eeb6a teams=10 file=0_110420_659708+0700_14624.log
+   1. id 14 IUH.Brainiac           TC1=18 TC2=120 TC3=149 rt=401 days=7 miss=False
+   2. id 22 UET.TLE Speedrun       TC1=18 TC2=120 TC3=123 rt=254 days=7 miss=False
+   3. id 19 PTIT.DeepThink         TC1=18 TC2=118 TC3=145 rt=87 days=7 miss=False
+   4. id 21 UET.The Agents         TC1=18 TC2=118 TC3=145 rt=356 days=7 miss=False
+   5. id  1 BKDN.PROCON            TC1=18 TC2=117 TC3=143 rt=36 days=7 miss=False
+   6. id  8 HaUI.HIT-HK            TC1=18 TC2=116 TC3=148 rt=118 days=7 miss=False
+   7. id 15 IUH.Vichdo             TC1=18 TC2=116 TC3=145 rt=233 days=7 miss=False
+   8. id  7 HaUI.DopamineRush      TC1=18 TC2=115 TC3=146 rt=151 days=7 miss=False
+   9. id 18 PKA.M10isGOAT          TC1=18 TC2=114 TC3=138 rt=299 days=7 miss=False
+  10. id 11 HCMUTE.AlwaysYou       TC1=18 TC2=112 TC3=137 rt=7 days=7 miss=False
+== match 20 game 3795681f teams=10 file=0_111351_501564+0700_15503.log
+   1. id 14 IUH.Brainiac           TC1=26 TC2=195 TC3=222 rt=459 days=8 miss=False
+   2. id 18 PKA.M10isGOAT          TC1=26 TC2=194 TC3=221 rt=408 days=8 miss=False
+   3. id 15 IUH.Vichdo             TC1=26 TC2=192 TC3=233 rt=412 days=8 miss=False
+   4. id  1 BKDN.PROCON            TC1=26 TC2=192 TC3=231 rt=42 days=8 miss=False
+   5. id 21 UET.The Agents         TC1=26 TC2=192 TC3=227 rt=419 days=8 miss=False
+   6. id 19 PTIT.DeepThink         TC1=26 TC2=190 TC3=223 rt=164 days=8 miss=False
+   7. id  8 HaUI.HIT-HK            TC1=26 TC2=183 TC3=212 rt=86 days=8 miss=False
+   8. id  7 HaUI.DopamineRush      TC1=26 TC2=178 TC3=217 rt=212 days=8 miss=False
+   9. id 22 UET.TLE Speedrun       TC1=26 TC2=158 TC3=168 rt=328 days=8 miss=False
+  10. id 11 HCMUTE.AlwaysYou       TC1=26 TC2=153 TC3=177 rt=16 days=8 miss=False
+== match 20 game d966d315 teams=10 file=0_112451_526736+0700_16607.log
+   1. id 15 IUH.Vichdo             TC1=26 TC2=203 TC3=265 rt=455 days=8 miss=False
+   2. id 21 UET.The Agents         TC1=26 TC2=202 TC3=262 rt=399 days=8 miss=False
+   3. id 19 PTIT.DeepThink         TC1=26 TC2=202 TC3=253 rt=233 days=8 miss=False
+   4. id 18 PKA.M10isGOAT          TC1=26 TC2=202 TC3=245 rt=408 days=8 miss=False
+   5. id  8 HaUI.HIT-HK            TC1=26 TC2=201 TC3=261 rt=90 days=8 miss=False
+   6. id 14 IUH.Brainiac           TC1=26 TC2=201 TC3=257 rt=457 days=8 miss=False
+   7. id  7 HaUI.DopamineRush      TC1=26 TC2=200 TC3=253 rt=380 days=8 miss=False
+   8. id 22 UET.TLE Speedrun       TC1=26 TC2=197 TC3=229 rt=347 days=8 miss=False
+   9. id  1 BKDN.PROCON            TC1=26 TC2=191 TC3=228 rt=152 days=8 miss=False
+  10. id 11 HCMUTE.AlwaysYou       TC1=26 TC2=175 TC3=225 rt=16 days=8 miss=False
+== match 7 game 40da70bd teams=4 file=10_080133_254416+0700_1557.log
+   1. id  9 HCMUE.Codex            TC1=25 TC2=150 TC3=539 rt=76 days=6 miss=False
+   2. id 20 PTIT.SonicBusters      TC1=25 TC2=150 TC3=537 rt=82 days=6 miss=False
+   3. id  1 BKDN.PROCON            TC1=25 TC2=150 TC3=522 rt=121 days=6 miss=False
+   4. id 15 IUH.Vichdo             TC1=25 TC2=74 TC3=197 rt=105 days=4 miss=True
+== match 7 game 632cd70a teams=4 file=10_080457_292378+0700_1893.log
+   1. id  1 BKDN.PROCON            TC1=22 TC2=132 TC3=491 rt=32 days=6 miss=False
+   2. id 15 IUH.Vichdo             TC1=22 TC2=132 TC3=489 rt=156 days=6 miss=False
+   3. id 20 PTIT.SonicBusters      TC1=22 TC2=132 TC3=487 rt=78 days=6 miss=False
+   4. id  9 HCMUE.Codex            TC1=22 TC2=132 TC3=473 rt=61 days=6 miss=False
+== match 2 game 45233f77 teams=24 file=9_164102_197226+0700_15510.log
+   1. id 15 IUH.Vichdo             TC1=25 TC2=150 TC3=588 rt=103 days=6 miss=False
+   2. id  5 FPTU CT.BanhXeo        TC1=25 TC2=150 TC3=587 rt=114 days=6 miss=False
+   3. id 14 IUH.Brainiac           TC1=25 TC2=150 TC3=586 rt=158 days=6 miss=False
+   4. id 24 VKU.PhoenixPA          TC1=25 TC2=150 TC3=582 rt=92 days=6 miss=False
+   5. id  1 BKDN.PROCON            TC1=25 TC2=27 TC3=83 rt=12 days=1 miss=True
+   6. id  2 CTU.ctu.edu.vn         TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+   7. id  3 DAU.First Procon       TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+   8. id  4 DAU.Second Procon      TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+   9. id  6 FPTU CT.PizzaHuTieu    TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  10. id  7 HaUI.DopamineRush      TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  11. id  8 HaUI.HIT-HK            TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  12. id  9 HCMUE.Codex            TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  13. id 10 HCMUE.Platinum         TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=False
+  14. id 11 HCMUTE.AlwaysYou       TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  15. id 12 HUIT.SkyNova           TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  16. id 13 HUTECH.01              TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  17. id 16 USTH.Nguyễn Ngọc Hiếu  TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  18. id 17 PKA.CR7isGOAT          TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  19. id 18 PKA.M10isGOAT          TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  20. id 19 PTIT.DeepThink         TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  21. id 20 PTIT.SonicBusters      TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  22. id 21 UET.The Agents         TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  23. id 22 UET.TLE Speedrun       TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True
+  24. id 23 UMT.Fenila::Solitude   TC1=0 TC2=0 TC3=0 rt=0 days=0 miss=True

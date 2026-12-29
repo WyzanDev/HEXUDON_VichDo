@@ -1,0 +1,50 @@
+simulator.py 824ce062043292368d0c737b36ba5e73491ab558ba39656193b198a64dbf486b
+hex_grid.py c9e89aff6aa68dfebc3c2f4b3211671f4fdadec8233a07224093753b69f5ddb2
+20f201dd index 6 steps 69 previous 242 fuel limit 121 daySeconds 45.0
+huy (1, 0, 0, 0, 0) (747, 864, 864, 864, 190) (0, 98, 98, 75, 85) day 31 38 match 32 319 794
+luc (1, 0, 0, 0, 0) (363, 864, 864, 864, 864) (0, 64, 46, 58, 63) day 27 35 match 32 314 785
+ban (0, 0, 1, 0, 0) (198, 864, 865, 89, 864) (52, 120, 0, 71, 120) day 32 34 match 32 320 791
+vu (1, 0, 0, 0, 0) (833, 965, 747, 864, 767) (0, 60, 53, 2, 76) day 32 36 match 32 320 805
+missing cell 174
+actual
+direct, original order, best insertion (time only) [(43, 69, 108), (43, 68, 92), (43, 68, 115), (32, 67, 77)]
+pair 1 2 required 13 time-feasible partitions 0
+pair 1 3 required 13 time-feasible partitions 0
+pair 1 4 required 17 time-feasible partitions 0
+pair 2 3 required 12 time-feasible partitions 0
+pair 2 4 required 16 time-feasible partitions 0
+pair 3 4 required 16 time-feasible partitions 0
+start 190 required 30 excluded extras () subsets 35170 maximal 4292
+start 864 required 30 excluded extras () subsets 22237 maximal 1611
+four patrols, relaxed cover False without missing shop True CacheInfo(hits=5152, misses=17745, maxsize=160000, currsize=17745)
+TT
+direct, original order, best insertion (time only) [(43, 76, 116), (43, 67, 87), (43, 68, 117), (31, 74, 82)]
+start 190 required 30 excluded extras () subsets 19736 maximal 2139
+start 864 required 30 excluded extras () subsets 15376 maximal 1144
+four patrols, relaxed cover False without missing shop False CacheInfo(hits=2180, misses=12984, maxsize=160000, currsize=12984)
+clear
+direct, original order, best insertion (time only) [(40, 58, 89), (40, 60, 78), (40, 62, 98), (26, 58, 65)]
+4f0b2eee index 2 steps 89 previous 255 fuel limit 64 daySeconds 45.0
+huy (1, 0, 0, 0, 0) (883, 883, 883, 883, 883) (0, 64, 64, 64, 64) day 31 42 match 32 319 857
+luc (1, 0, 0, 0, 0) (959, 959, 959, 959, 959) (0, 64, 64, 64, 64) day 31 37 match 32 319 833
+ban (0, 0, 0, 1, 0) (384, 384, 384, 384, 384) (64, 64, 64, 0, 64) day 31 42 match 32 319 837
+vu (0, 1, 0, 0, 0) (883, 794, 959, 959, 883) (47, 0, 18, 18, 53) day 32 42 match 32 320 875
+missing cell 959
+actual
+direct, original order, best insertion (time only) [(33, 84, 142), (33, 64, 123), (33, 89, 141), (33, 85, 115)]
+pair 1 2 required 12 time-feasible partitions 0
+pair 1 3 required 16 time-feasible partitions 0
+pair 1 4 required 15 time-feasible partitions 0
+pair 2 3 required 11 time-feasible partitions 0
+pair 2 4 required 14 time-feasible partitions 0
+pair 3 4 required 15 time-feasible partitions 0
+start 883 required 27 excluded extras (850, 718, 720, 757) subsets 51045 maximal 4357
+four patrols, relaxed cover False without missing shop True CacheInfo(hits=113312, misses=118175, maxsize=160000, currsize=118175)
+TT
+direct, original order, best insertion (time only) [(25, 78, 120), (25, 60, 102), (25, 78, 118), (25, 79, 100)]
+start 883 required 27 excluded extras (850, 718, 720, 757) subsets 182773 maximal 10794
+four patrols, relaxed cover True without missing shop True CacheInfo(hits=32, misses=614, maxsize=160000, currsize=614)
+all shops, time only [(88, (883, 850, 718, 494, 526, 496, 432, 536, 570, 571, 540, 638, 959)), (85, (883, 757, 720, 384, 303, 179, 148, 183)), (88, (883, 901, 964, 705, 740, 7, 3, 33)), (83, (883, 101, 311, 250, 381, 351))]
+same orders with actual roads [103, 100, 93, 90]
+clear
+direct, original order, best insertion (time only) [(20, 73, 108), (20, 57, 92), (20, 73, 108), (20, 62, 85)]

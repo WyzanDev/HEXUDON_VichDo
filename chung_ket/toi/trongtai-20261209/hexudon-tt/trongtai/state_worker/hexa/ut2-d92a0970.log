@@ -1,0 +1,32 @@
+tables 0.034 fuel paths off cap 0
+frontier on weight 6.0 steps left 1109 brands not taken 32
+posv 0.241 weight 0.50 tables [steps 213 spot values 28..30] [steps 235 spot values 30..31]
+init 1.007 score 320224086.7674
+refresh init 1.007 now 320224086.7674 rebuilt 320224086.7674 kept
+epoch 0 2.323 score 320224095.4308 c1 32 c2 32 c3 0.9543 iters 1553 lastImp +0.88 lastC2 +0.00 nImp 17 pathmodes 0/0/0
+opol searches 57 skipped 1 better 57 wins 15 refill 57
+opolx searches 0 skipped 53 better 0 wins 0
+refresh epoch 2.323 now 320224095.4308 rebuilt 320224095.4308 kept
+epoch 1 3.638 score 320224097.9351 c1 32 c2 32 c3 0.9794 iters 1497 lastImp +0.55 lastC2 +0.00 nImp 5 pathmodes 0/0/0
+opol searches 113 skipped 1 better 108 wins 25 refill 113
+opolx searches 0 skipped 119 better 0 wins 0
+refresh epoch 3.639 now 320224097.9351 rebuilt 320224097.9351 kept
+epoch 2 4.943 score 320224098.6945 c1 32 c2 32 c3 0.9869 iters 1499 lastImp +0.17 lastC2 +0.00 nImp 4 pathmodes 0/0/0
+opol searches 169 skipped 1 better 151 wins 31 refill 169
+opolx searches 0 skipped 170 better 0 wins 0
+prefix score 321122084.9776 day0 servings 126
+init 5.418 score 321152093.9267
+refresh init 5.450 now 321152093.9267 rebuilt 321152094.4507 taken
+refresh init 5.479 now 321152094.4507 rebuilt 321152094.4507 kept
+epoch 0 6.356 score 321152095.0673 c1 32 c2 192 c3 0.9507 iters 490 lastImp +0.63 lastC2 +0.00 nImp 8 pathmodes 0/0/0
+opol searches 182 skipped 1 better 159 wins 31 refill 182
+opolx searches 0 skipped 190 better 0 wins 0
+refresh epoch 6.388 now 321152095.0673 rebuilt 321152095.0673 kept
+rollout off 6.388 reserve 1.94 window brands 32/32 of 32
+epoch 1 7.232 score 321152095.3488 c1 32 c2 192 c3 0.9535 iters 530 lastImp +0.17 lastC2 +0.00 nImp 3 pathmodes 0/0/0
+opol searches 202 skipped 1 better 172 wins 31 refill 202
+opolx searches 0 skipped 204 better 0 wins 0
+refresh epoch 7.265 now 321152095.3488 rebuilt 321152095.3488 kept
+epoch 2 8.056 score 321152095.5170 c1 32 c2 192 c3 0.9552 iters 671 lastImp +0.44 lastC2 +0.00 nImp 4 pathmodes 0/0/0
+opol searches 233 skipped 1 better 185 wins 31 refill 233
+opolx searches 0 skipped 225 better 0 wins 0
